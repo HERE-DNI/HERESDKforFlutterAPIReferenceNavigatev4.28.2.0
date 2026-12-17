@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
+  <meta name="description" content="API docs for the MapPolylineSolidMultiColorRepresentation.withOutline constructor from Class MapPolylineSolidMultiColorRepresentation from the mapview library, for the Dart programming language.">
+  <title>MapPolylineSolidMultiColorRepresentation.withOutline constructor - MapPolylineSolidMultiColorRepresentation - mapview library - Dart API</title>
+
+
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  
+  <link rel="stylesheet" href="../../static-assets/github.css?v1">
+  <link rel="stylesheet" href="../../static-assets/styles.css?v1">
+  <link rel="icon" href="../../static-assets/favicon.png?v1">
+
+  
+</head>
+
+
+<body data-base-href="../../" data-using-base-href="false" class="light-theme">
+
+<div id="overlay-under-drawer"></div>
+
+<header id="title">
+  <span id="sidenav-left-toggle" class="material-symbols-outlined" role="button" tabindex="0">menu</span>
+  <ol class="breadcrumbs gt-separated dark hidden-xs">
+    <li><a href="../../index.html">here_sdk</a></li>
+    <li><a href="../../mapview/mapview-library.html">mapview.dart</a></li>
+    <li><a href="../../mapview/MapPolylineSolidMultiColorRepresentation-class.html">MapPolylineSolidMultiColorRepresentation</a></li>
+    <li class="self-crumb">MapPolylineSolidMultiColorRepresentation.withOutline factory constructor</li>
+  </ol>
+  <div class="self-name">MapPolylineSolidMultiColorRepresentation.withOutline</div>
+  <form class="search navbar-right" role="search">
+    <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+  <div class="toggle" id="theme-button" title="Toggle brightness">
+    <label for="theme">
+      <input type="checkbox" id="theme" value="light-theme">
+      <span id="dark-theme-button" class="material-symbols-outlined">
+        dark_mode
+      </span>
+      <span id="light-theme-button" class="material-symbols-outlined">
+        light_mode
+      </span>
+    </label>
+  </div>
+</header>
+<main>
+
+  <div
+      id="dartdoc-main-content"
+      class="main-content"
+      data-above-sidebar="mapview&#47;MapPolylineSolidMultiColorRepresentation-class-sidebar.html"
+      data-below-sidebar="">
+      <div>
+<h1><span class="kind-constructor">MapPolylineSolidMultiColorRepresentation.withOutline</span> constructor 
+</h1></div>
+
+    <section class="multi-line-signature">
+      
+      <span class="name ">MapPolylineSolidMultiColorRepresentation.withOutline</span>(<wbr><ol class="parameter-list"> <li><span class="parameter" id="withOutline-param-lineWidth"><span class="type-annotation"><a href="../../mapview/MapMeasureDependentRenderSize-class.html">MapMeasureDependentRenderSize</a></span> <span class="parameter-name">lineWidth</span>, </span></li>
+<li><span class="parameter" id="withOutline-param-outlineWidth"><span class="type-annotation"><a href="../../mapview/MapMeasureDependentRenderSize-class.html">MapMeasureDependentRenderSize</a></span> <span class="parameter-name">outlineWidth</span>, </span></li>
+<li><span class="parameter" id="withOutline-param-outlineColor"><span class="type-annotation"><a href="https://api.flutter.dev/flutter/dart-ui/Color-class.html">Color</a></span> <span class="parameter-name">outlineColor</span>, </span></li>
+<li><span class="parameter" id="withOutline-param-capShape"><span class="type-annotation"><a href="../../mapview/LineCap.html">LineCap</a></span> <span class="parameter-name">capShape</span>, </span></li>
+<li><span class="parameter" id="withOutline-param-colorStops"><span class="type-annotation">List<span class="signature">&lt;<wbr><span class="type-parameter">double</span>&gt;</span></span> <span class="parameter-name">colorStops</span>, </span></li>
+<li><span class="parameter" id="withOutline-param-colorIndices"><span class="type-annotation">List<span class="signature">&lt;<wbr><span class="type-parameter">int</span>&gt;</span></span> <span class="parameter-name">colorIndices</span>, </span></li>
+<li><span class="parameter" id="withOutline-param-colors"><span class="type-annotation">List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="https://api.flutter.dev/flutter/dart-ui/Color-class.html">Color</a></span>&gt;</span></span> <span class="parameter-name">colors</span>, </span></li>
+<li><span class="parameter" id="withOutline-param-gradientLength"><span class="type-annotation">double</span> <span class="parameter-name">gradientLength</span>, </span></li>
+</ol>)
+    </section>
+
+    
+<section class="desc markdown">
+  <p>Creates a representation for a multicolored line with an outline.</p>
+<p>Color segment is defined by color stops. Color stop is specified as a polyline
+length ratio (0.0 - start of the polyline, 1.0 - end of the polyline).
+Color stop represents a color change starting at that exact point up until
+the next color stop.</p>
+<p>Progress color <code>MapPolyline.progressColor</code> overrides any of the multiple color.</p>
+<p>The total width of the polyline is <code>line width + 2 * outline width</code>.</p>
+<p>At map measures smaller than smallest map measure in the <code>lineWidth</code>
+and <code>outlineWidth</code>, the value is constant and equal to the width given for
+the smallest map measure in the <code>lineWidth</code> and <code>outlineWidth</code>.</p>
+<p>At map measures bigger than biggest map measure in the <code>lineWidth</code>
+and <code>outlineWidth</code>, the value is constant and equal to the width given for
+the biggest map measure in the <code>lineWidth</code> and <code>outlineWidth</code>.</p>
+<p>At map measures between two nearest given map measure is
+linearly interpolated between width values given for these map measures.</p>
+<p>For <a href="../../mapview/MapMeasureKind.html">MapMeasureKind</a> only <a href="../../mapview/MapMeasureKind.html">MapMeasureKind.zoomLevel</a> is supported.</p>
+<p>For <a href="../../mapview/RenderSizeUnit.html">RenderSizeUnit</a> only <a href="../../mapview/RenderSizeUnit.html">RenderSizeUnit.pixels</a> is supported.</p>
+<p><code>lineWidth</code> must not be 0 (<code>lineWidth.sizes</code> with all values set to 0.0).</p>
+<p><strong>Note:</strong> This is a <strong>beta</strong> release of this feature and may contain bugs or exhibit unexpected behaviour. Related APIs are subject to change without a deprecation process.</p>
+<ul>
+<li>
+<p><code>lineWidth</code> The width of the polyline depending on the map measure.</p>
+</li>
+<li>
+<p><code>outlineWidth</code> The width of the outline on one side of the polyline depending on the map measure.</p>
+</li>
+<li>
+<p><code>outlineColor</code> The outline color of the polyline.</p>
+</li>
+<li>
+<p><code>capShape</code> The cap shape applied to both ends of the polyline.</p>
+</li>
+<li>
+<p><code>colorStops</code> List containing color stop values indicating a change of color on a polyline.
+Color stops must be in the range of [0.0, 1.0].
+First color stop value in the list must be 0.0 and last color stop value in the list must be 1.0.
+Color stop values must be sorted in ascending order (e.g. 0.0, 0.2, 0.3, 1.0). Duplicate values are not allowed.
+Color stops number must be equal to the number of color indices + 1.
+Maximum size is 16384 color stops.
+An empty list is not allowed.</p>
+</li>
+<li>
+<p><code>colorIndices</code> List of color indices (from the color list) corresponding to the color stops.
+Value range is: [0, (color list size - 1)]. Values outside of the range are not allowed.
+Number of color indices must be equal to the number of color stop - 1.
+Maximum size is 16384 color indices.</p>
+</li>
+<li>
+<p><code>colors</code> List of colors.
+Maximum size is 1024 colors.
+An empty list is not allowed.</p>
+</li>
+<li>
+<p><code>gradientLength</code> Multiple color segment gradient length.</p>
+</li>
+</ul>
+<p>Colors of two adjacent color segments can be blended to have a nicer visual appeal. Blending produces color
+gradient of specific length which is part of the color segment being blended.</p>
+<p>Start of the segment is blended with a color from the previous segment.
+Blending length is specified as a ratio of the smallest color segment length (from the list of color stops).
+E.g. a value of '0.1' means 10% of the length of the smallest segment will be blended with a color from its previous segment.
+For this smallest segment gradient length is applied as-is, for all other segments it is scaled proportionally based on the
+smallest segment's size to other segment size ratio.</p>
+<p>Length of '0.0' is the default value which means blending will not be applied.
+Valid value range is [0.0, 1.0]. Out of range values are not supported.</p>
+<p>Throws <a href="../../mapview/MapPolylineRepresentationInstantiationException-class.html">MapPolylineRepresentationInstantiationException</a>. In case of invalid input parameters.</p>
+</section>
+
+
+    
+<section class="summary source-code" id="source">
+  <h2><span>Implementation</span></h2>
+  <pre class="language-dart"><code class="language-dart">factory MapPolylineSolidMultiColorRepresentation.withOutline(MapMeasureDependentRenderSize lineWidth, MapMeasureDependentRenderSize outlineWidth, ui.Color outlineColor, LineCap capShape, List&lt;double&gt; colorStops, List&lt;int&gt; colorIndices, List&lt;ui.Color&gt; colors, double gradientLength) =&gt; $prototype.withOutline(lineWidth, outlineWidth, outlineColor, capShape, colorStops, colorIndices, colors, gradientLength);</code></pre>
+</section>
+
+
+  </div> <!-- /.main-content -->
+
+  <div id="dartdoc-sidebar-left" class="sidebar sidebar-offcanvas-left">
+    <!-- The search input and breadcrumbs below are only responsively visible at low resolutions. -->
+<header id="header-search-sidebar" class="hidden-l">
+  <form class="search-sidebar" role="search">
+    <input type="text" id="search-sidebar" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+</header>
+
+<ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
+    <li><a href="../../index.html">here_sdk</a></li>
+    <li><a href="../../mapview/mapview-library.html">mapview</a></li>
+    <li><a href="../../mapview/MapPolylineSolidMultiColorRepresentation-class.html">MapPolylineSolidMultiColorRepresentation</a></li>
+    <li class="self-crumb">MapPolylineSolidMultiColorRepresentation.withOutline factory constructor</li>
+</ol>
+
+
+    <h5>MapPolylineSolidMultiColorRepresentation class</h5>
+    <div id="dartdoc-sidebar-left-content"></div>
+  </div><!--/.sidebar-offcanvas-left-->
+
+  <div id="dartdoc-sidebar-right" class="sidebar sidebar-offcanvas-right">
+  </div><!--/.sidebar-offcanvas-->
+
+</main>
+
+<footer>
+  <span class="no-break">
+    here_sdk
+      4.28.2
+  </span>
+
+  
+</footer>
+
+
+
+<script src="../../static-assets/highlight.pack.js?v1"></script>
+<script src="../../static-assets/docs.dart.js"></script>
+
+
+
+</body>
+
+</html>
+

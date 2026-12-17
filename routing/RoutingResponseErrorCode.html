@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
+  <meta name="description" content="API docs for the RoutingResponseErrorCode enum from the routing library, for the Dart programming language.">
+  <title>RoutingResponseErrorCode enum - routing library - Dart API</title>
+
+
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  
+  <link rel="stylesheet" href="../static-assets/github.css?v1">
+  <link rel="stylesheet" href="../static-assets/styles.css?v1">
+  <link rel="icon" href="../static-assets/favicon.png?v1">
+
+  
+</head>
+
+
+<body data-base-href="../" data-using-base-href="false" class="light-theme">
+
+<div id="overlay-under-drawer"></div>
+
+<header id="title">
+  <span id="sidenav-left-toggle" class="material-symbols-outlined" role="button" tabindex="0">menu</span>
+  <ol class="breadcrumbs gt-separated dark hidden-xs">
+    <li><a href="../index.html">here_sdk</a></li>
+    <li><a href="../routing/routing-library.html">routing.dart</a></li>
+    <li class="self-crumb">RoutingResponseErrorCode enum</li>
+  </ol>
+  <div class="self-name">RoutingResponseErrorCode</div>
+  <form class="search navbar-right" role="search">
+    <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+  <div class="toggle" id="theme-button" title="Toggle brightness">
+    <label for="theme">
+      <input type="checkbox" id="theme" value="light-theme">
+      <span id="dark-theme-button" class="material-symbols-outlined">
+        dark_mode
+      </span>
+      <span id="light-theme-button" class="material-symbols-outlined">
+        light_mode
+      </span>
+    </label>
+  </div>
+</header>
+<main>
+
+<div
+    id="dartdoc-main-content"
+    class="main-content"
+    data-above-sidebar="routing&#47;routing-library-sidebar.html"
+    data-below-sidebar="routing&#47;RoutingResponseErrorCode-enum-sidebar.html">
+    <div>
+
+      <h1>
+        <span class="kind-enum">RoutingResponseErrorCode</span>
+        enum 
+ 
+
+      </h1>
+    </div>
+
+    
+<section class="desc markdown">
+  <p>Represents the error code of the routing response error.</p>
+</section>
+
+
+
+      <section class="summary offset-anchor" id="values">
+        <h2>Values</h2>
+
+        <dl class="properties">
+            <dt id="unknown" class="constant">
+    <span class="name ">unknown</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>Unknown error.</p>
+  
+
+</dd>
+
+            <dt id="malformedRequest" class="constant">
+    <span class="name ">malformedRequest</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The request query is malformed, or one of the provided parameters cannot be parsed or validated.</p>
+  
+
+</dd>
+
+            <dt id="invalidVehicleModeCombination" class="constant">
+    <span class="name ">invalidVehicleModeCombination</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The request combines vehicle-specific options with a transport mode that does not support them.</p>
+  
+
+</dd>
+
+            <dt id="invalidAvoidCombination" class="constant">
+    <span class="name ">invalidAvoidCombination</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The request uses an avoidance option that is not supported for the selected transport mode or vehicle type.</p>
+  
+
+</dd>
+
+            <dt id="invalidModeCombination" class="constant">
+    <span class="name ">invalidModeCombination</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The mode combination is invalid.</p>
+  
+
+</dd>
+
+            <dt id="invalidReturns" class="constant">
+    <span class="name ">invalidReturns</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The <code>return</code> parameter contains an unsupported value or a value that cannot be used with the requested calculation.</p>
+  
+
+</dd>
+
+            <dt id="tooManyAlternatives" class="constant">
+    <span class="name ">tooManyAlternatives</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The requested number of alternative routes exceeds the maximum allowed value.</p>
+  
+
+</dd>
+
+            <dt id="invalidExcludeCountry" class="constant">
+    <span class="name ">invalidExcludeCountry</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The <a href="../routing/AvoidanceOptions/countries.html">AvoidanceOptions.countries</a> contains an invalid country code.</p>
+  
+
+</dd>
+
+            <dt id="missingSpanDependency" class="constant">
+    <span class="name ">missingSpanDependency</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>A requested <code>spans</code> value requires a matching <code>return</code> value that was not requested.</p>
+  
+
+</dd>
+
+            <dt id="invalidDepartureArrivalTimeCombination" class="constant">
+    <span class="name ">invalidDepartureArrivalTimeCombination</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The request specifies both <a href="../routing/RouteOptions/departureTime.html">RouteOptions.departureTime</a> and <a href="../routing/RouteOptions/arrivalTime.html">RouteOptions.arrivalTime</a>, but only one of them can be used.</p>
+  
+
+</dd>
+
+            <dt id="invalidAxleWeightCombination" class="constant">
+    <span class="name ">invalidAxleWeightCombination</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The request specifies both <a href="../transport/VehicleSpecification/weightPerAxleInKilograms.html">VehicleSpecification.weightPerAxleInKilograms</a> and <a href="../transport/VehicleSpecification/weightPerAxleGroup.html">VehicleSpecification.weightPerAxleGroup</a>,
+which are mutually exclusive.</p>
+  
+
+</dd>
+
+            <dt id="invalidRadiusCombination" class="constant">
+    <span class="name ">invalidRadiusCombination</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>A waypoint specifies both <a href="../routing/Waypoint/radiusInMeters.html">Waypoint.radiusInMeters</a> and <code>snapRadius</code>, which cannot be used together.</p>
+  
+
+</dd>
+
+            <dt id="invalidOccupancyParametersCombination" class="constant">
+    <span class="name ">invalidOccupancyParametersCombination</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The request combines HOV or HOT lane occupancy parameters in an unsupported way.</p>
+  
+
+</dd>
+
+            <dt id="invalidRadiusPenalty" class="constant">
+    <span class="name ">invalidRadiusPenalty</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>A waypoint <code>radiusPenalty</code> value is outside the allowed range for the specified <a href="../routing/Waypoint/radiusInMeters.html">Waypoint.radiusInMeters</a>.</p>
+  
+
+</dd>
+
+            <dt id="invalidSnapRadiusWithRadiusPenalty" class="constant">
+    <span class="name ">invalidSnapRadiusWithRadiusPenalty</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>A waypoint specifies both <code>radiusPenalty</code> and <code>snapRadius</code>, which cannot be used together.</p>
+  
+
+</dd>
+
+            <dt id="invalidVehicleWeight" class="constant">
+    <span class="name ">invalidVehicleWeight</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>One of the vehicle weight parameters exceeds the limit allowed for the selected transport mode.</p>
+  
+
+</dd>
+
+            <dt id="invalidStateInExcludeState" class="constant">
+    <span class="name ">invalidStateInExcludeState</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The <code>exclude[states]</code> parameter contains an invalid state code.</p>
+  
+
+</dd>
+
+            <dt id="invalidCountryInExcludeState" class="constant">
+    <span class="name ">invalidCountryInExcludeState</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The country-code part of an <code>exclude[states]</code> entry is invalid.</p>
+  
+
+</dd>
+
+            <dt id="invalidEvTransportMode" class="constant">
+    <span class="name ">invalidEvTransportMode</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>EV parameters are not supported for the selected transport mode.</p>
+  
+
+</dd>
+
+            <dt id="invalidFuelTransportMode" class="constant">
+    <span class="name ">invalidFuelTransportMode</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>Fuel parameters are not supported for the selected transport mode.</p>
+  
+
+</dd>
+
+            <dt id="invalidStateCodeNotAvailableInMapData" class="constant">
+    <span class="name ">invalidStateCodeNotAvailableInMapData</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The requested state in <code>exclude[states]</code> is not available in the map data and cannot be avoided.</p>
+  
+
+</dd>
+
+            <dt id="invalidEv" class="constant">
+    <span class="name ">invalidEv</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>One or more EV parameters are missing, invalid, or combined in an unsupported way.</p>
+  
+
+</dd>
+
+            <dt id="invalidTransportModeWithSpeedCap" class="constant">
+    <span class="name ">invalidTransportModeWithSpeedCap</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p><a href="../routing/RouteOptions/speedCapInMetersPerSecond.html">RouteOptions.speedCapInMetersPerSecond</a> is not supported for the selected transport mode.</p>
+  
+
+</dd>
+
+            <dt id="invalidScooterModeCombination" class="constant">
+    <span class="name ">invalidScooterModeCombination</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>Scooter-specific parameters can only be used with <a href="../transport/TransportMode.html">TransportMode.scooter</a>.</p>
+  
+
+</dd>
+
+            <dt id="invalidSpeedCap" class="constant">
+    <span class="name ">invalidSpeedCap</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p><a href="../routing/RouteOptions/speedCapInMetersPerSecond.html">RouteOptions.speedCapInMetersPerSecond</a> is out of the allowed range.</p>
+  
+
+</dd>
+
+            <dt id="hybridConsumptionParametersNotAllowed" class="constant">
+    <span class="name ">hybridConsumptionParametersNotAllowed</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>EV and fuel consumption parameters cannot be used in the same request.</p>
+  
+
+</dd>
+
+            <dt id="invalidFuel" class="constant">
+    <span class="name ">invalidFuel</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>One or more fuel parameters are missing, invalid, or combined in an unsupported way.</p>
+  
+
+</dd>
+
+            <dt id="missingParametersForConsumption" class="constant">
+    <span class="name ">missingParametersForConsumption</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>Consumption-based routing or consumption spans require valid EV or fuel parameters.</p>
+  
+
+</dd>
+
+            <dt id="invalidTransportModeDriverScheduleCombination" class="constant">
+    <span class="name ">invalidTransportModeDriverScheduleCombination</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>Driver schedule parameters are not supported for the selected transport mode.</p>
+  
+
+</dd>
+
+            <dt id="invalidMakeReachableCombinationTransportMode" class="constant">
+    <span class="name ">invalidMakeReachableCombinationTransportMode</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p><a href="../routing/ElectricVehicleOptions/ensureReachability.html">ElectricVehicleOptions.ensureReachability</a> is only supported for car and truck routes.</p>
+  
+
+</dd>
+
+            <dt id="invalidMakeReachableCombinationRoutingMode" class="constant">
+    <span class="name ">invalidMakeReachableCombinationRoutingMode</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p><a href="../routing/ElectricVehicleOptions/ensureReachability.html">ElectricVehicleOptions.ensureReachability</a> can only be used with <a href="../routing/OptimizationMode.html">OptimizationMode.fastest</a>.</p>
+  
+
+</dd>
+
+            <dt id="invalidMakeReachableCombinationAvoidanceOptions" class="constant">
+    <span class="name ">invalidMakeReachableCombinationAvoidanceOptions</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p><a href="../routing/ElectricVehicleOptions/ensureReachability.html">ElectricVehicleOptions.ensureReachability</a> is not allowed with <a href="../routing/AvoidanceOptions-class.html">AvoidanceOptions</a>.</p>
+  
+
+</dd>
+
+            <dt id="notImplemented" class="constant">
+    <span class="name ">notImplemented</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The request uses a supported API parameter or option whose requested behavior is not implemented by this service.</p>
+  
+
+</dd>
+
+            <dt id="invalidMakeReachableCombinationArrivalTime" class="constant">
+    <span class="name ">invalidMakeReachableCombinationArrivalTime</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p><a href="../routing/ElectricVehicleOptions/ensureReachability.html">ElectricVehicleOptions.ensureReachability</a> cannot be used together with <a href="../routing/RouteOptions/arrivalTime.html">RouteOptions.arrivalTime</a>.</p>
+  
+
+</dd>
+
+            <dt id="avoidDifficultTurnNotSupported" class="constant">
+    <span class="name ">avoidDifficultTurnNotSupported</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p><code>avoid[features]=difficultTurns</code> is only supported for truck routes and is not supported for light trucks or buses.</p>
+  
+
+</dd>
+
+            <dt id="invalidAvoidZoneIdentifier" class="constant">
+    <span class="name ">invalidAvoidZoneIdentifier</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>A routing zone identifier or routing zone category in the request is invalid or unknown.</p>
+  
+
+</dd>
+
+            <dt id="tooManyPenalizedSegments" class="constant">
+    <span class="name ">tooManyPenalizedSegments</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The total number of avoided and ignored restriction segments exceeds the maximum allowed value.</p>
+  
+
+</dd>
+
+            <dt id="invalidNumberImportPoints" class="constant">
+    <span class="name ">invalidNumberImportPoints</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The number of route import points is outside the allowed range.</p>
+  
+
+</dd>
+
+            <dt id="invalidImportVia" class="constant">
+    <span class="name ">invalidImportVia</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The requested import via index is outside the valid range of tracepoint indexes.</p>
+  
+
+</dd>
+
+            <dt id="tooManyAvoidAreas" class="constant">
+    <span class="name ">tooManyAvoidAreas</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The request contains more avoid areas than the maximum allowed value.</p>
+  
+
+</dd>
+
+            <dt id="invalidTrailerAxleCount" class="constant">
+    <span class="name ">invalidTrailerAxleCount</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p><a href="../transport/VehicleSpecification/trailerAxleCount.html">VehicleSpecification.trailerAxleCount</a> must be valid for the specified axle count,
+and <a href="../transport/VehicleSpecification/trailerCount.html">VehicleSpecification.trailerCount</a> must be specified.</p>
+  
+
+</dd>
+
+            <dt id="tooManyAvoidPolygons" class="constant">
+    <span class="name ">tooManyAvoidPolygons</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The request contains more complex avoid polygons than the maximum allowed value.</p>
+  
+
+</dd>
+
+            <dt id="tooManyVertices" class="constant">
+    <span class="name ">tooManyVertices</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p><a href="../routing/AvoidanceOptions/avoidPolygonAreasOptions.html">AvoidanceOptions.avoidPolygonAreasOptions</a> or <a href="../routing/AvoidanceOptions/avoidCorridorAreasOptions.html">AvoidanceOptions.avoidCorridorAreasOptions</a> contains more vertices than the maximum allowed value.</p>
+  
+
+</dd>
+
+            <dt id="notEnoughVertices" class="constant">
+    <span class="name ">notEnoughVertices</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p><a href="../routing/AvoidanceOptions/avoidPolygonAreasOptions.html">AvoidanceOptions.avoidPolygonAreasOptions</a> or <a href="../routing/AvoidanceOptions/avoidCorridorAreasOptions.html">AvoidanceOptions.avoidCorridorAreasOptions</a> contains fewer vertices than the minimum required value.</p>
+  
+
+</dd>
+
+            <dt id="polygonSelfIntersection" class="constant">
+    <span class="name ">polygonSelfIntersection</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p><a href="../routing/AvoidanceOptions/avoidPolygonAreasOptions.html">AvoidanceOptions.avoidPolygonAreasOptions</a> intersects itself and cannot be used.</p>
+  
+
+</dd>
+
+            <dt id="invalidCoordinateValue" class="constant">
+    <span class="name ">invalidCoordinateValue</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>A coordinate value is outside the valid latitude or longitude range.</p>
+  
+
+</dd>
+
+            <dt id="tooManyIgnoreRestrictionAreas" class="constant">
+    <span class="name ">tooManyIgnoreRestrictionAreas</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The request contains more <code>ignoreRestrictions[areas]</code> entries than the maximum allowed value.</p>
+  
+
+</dd>
+
+            <dt id="ignoreRestrictionAreaTooBig" class="constant">
+    <span class="name ">ignoreRestrictionAreaTooBig</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>An <code>ignoreRestrictions[areas]</code> entry is larger than the maximum allowed bounding box size.</p>
+  
+
+</dd>
+
+            <dt id="tooManyIgnoreRestrictionSegments" class="constant">
+    <span class="name ">tooManyIgnoreRestrictionSegments</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The request contains more segments derived from <code>ignoreRestrictions[areas]</code> than the maximum allowed value.</p>
+  
+
+</dd>
+
+            <dt id="invalidTransportModeWithSpeedCapPerFc" class="constant">
+    <span class="name ">invalidTransportModeWithSpeedCapPerFc</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p><code>vehicle[speedCapPerFc]</code> is not supported for the selected transport mode.</p>
+  
+
+</dd>
+
+            <dt id="invalidRangeForRangeTypeConsumption" class="constant">
+    <span class="name ">invalidRangeForRangeTypeConsumption</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>A consumption range value exceeds the maximum allowed EV or fuel consumption range.</p>
+  
+
+</dd>
+
+            <dt id="invalidCustomDatasetIndex" class="constant">
+    <span class="name ">invalidCustomDatasetIndex</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The requested custom dataset index is invalid.</p>
+  
+
+</dd>
+
+            <dt id="tooManyChargingStationsToExclude" class="constant">
+    <span class="name ">tooManyChargingStationsToExclude</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The request excludes more charging stations than the maximum allowed value.</p>
+  
+
+</dd>
+
+            <dt id="invalidLastTraveledSectionIndex" class="constant">
+    <span class="name ">invalidLastTraveledSectionIndex</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p><code>rerouting[lastTraveledSectionIndex]</code> is greater than the last section index available in the route handle.</p>
+  
+
+</dd>
+
+            <dt id="invalidOptionsForTollCalculation" class="constant">
+    <span class="name ">invalidOptionsForTollCalculation</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The toll calculation request is invalid for the selected transport mode or toll options.</p>
+  
+
+</dd>
+
+            <dt id="failedReadingRequestPayloadType" class="constant">
+    <span class="name ">failedReadingRequestPayloadType</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The service could not read the request payload content type.</p>
+  
+
+</dd>
+
+            <dt id="failedReadingRequestPayload" class="constant">
+    <span class="name ">failedReadingRequestPayload</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The service could not read the request payload body.</p>
+  
+
+</dd>
+
+            <dt id="invalidRequestPayload" class="constant">
+    <span class="name ">invalidRequestPayload</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The request payload body is present but is not valid for this endpoint.</p>
+  
+
+</dd>
+
+            <dt id="unsupportedRequestPayloadType" class="constant">
+    <span class="name ">unsupportedRequestPayloadType</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The request payload content type is not supported by this endpoint.</p>
+  
+
+</dd>
+
+            <dt id="japanRoutingNotAllowed" class="constant">
+    <span class="name ">japanRoutingNotAllowed</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The credentials used for the request are not allowed to calculate routes or isolines in Japan.</p>
+  
+
+</dd>
+
+            <dt id="routingFeatureNotAllowed" class="constant">
+    <span class="name ">routingFeatureNotAllowed</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The credentials used for the request are not entitled to use one or more requested routing features.</p>
+  
+
+</dd>
+
+            <dt id="invalidRouteHandle" class="constant">
+    <span class="name ">invalidRouteHandle</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The route handle is invalid or expired; calculate the route again to obtain a new route handle.</p>
+  
+
+</dd>
+
+            <dt id="invalidMakeReachableCombinationRouteHandle" class="constant">
+    <span class="name ">invalidMakeReachableCombinationRouteHandle</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p><a href="../routing/ElectricVehicleOptions/ensureReachability.html">ElectricVehicleOptions.ensureReachability</a> is not supported when calculating a route from a route handle.</p>
+  
+
+</dd>
+
+            <dt id="evOptionsNotProvidedForEvRouteHandle" class="constant">
+    <span class="name ">evOptionsNotProvidedForEvRouteHandle</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>EV options are required to decode or recalculate this EV route handle.</p>
+  
+
+</dd>
+
+            <dt id="invalidEvDriverScheduleCombination" class="constant">
+    <span class="name ">invalidEvDriverScheduleCombination</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>EV parameters cannot be used together with <code>driver[schedule]</code>.</p>
+  
+
+</dd>
+
+            <dt id="pedestrianOptionsNotSupported" class="constant">
+    <span class="name ">pedestrianOptionsNotSupported</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>Pedestrian-specific parameters can only be used with <a href="../transport/TransportMode.html">TransportMode.pedestrian</a>.</p>
+  
+
+</dd>
+
+            <dt id="routingZonesNotSupportedForPedestrian" class="constant">
+    <span class="name ">routingZonesNotSupportedForPedestrian</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p><code>return=routingZones</code> is not supported with <a href="../transport/TransportMode.html">TransportMode.pedestrian</a>.</p>
+  
+
+</dd>
+
+            <dt id="avoidingRoutingZonesNotSupportedForPedestrian" class="constant">
+    <span class="name ">avoidingRoutingZonesNotSupportedForPedestrian</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>Avoiding routing zones is not supported with <a href="../transport/TransportMode.html">TransportMode.pedestrian</a>.</p>
+  
+
+</dd>
+
+            <dt id="avoidingTruckRoadTypesNotSupportedForPedestrian" class="constant">
+    <span class="name ">avoidingTruckRoadTypesNotSupportedForPedestrian</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p><a href="../routing/AvoidanceOptions/avoidedTruckRoadTypes.html">AvoidanceOptions.avoidedTruckRoadTypes</a> is not supported with <a href="../transport/TransportMode.html">TransportMode.pedestrian</a>.</p>
+  
+
+</dd>
+
+            <dt id="customizationNotSupported" class="constant">
+    <span class="name ">customizationNotSupported</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The referenced route customization could not be found or is not available to this request.</p>
+  
+
+</dd>
+
+            <dt id="internalError" class="constant">
+    <span class="name ">internalError</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The service encountered an internal error while processing the request.</p>
+  
+
+</dd>
+
+            <dt id="tooManyRequests" class="constant">
+    <span class="name ">tooManyRequests</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>A downstream internal service is rate limited; retry the request later.</p>
+  
+
+</dd>
+
+            <dt id="tooComplexRequest" class="constant">
+    <span class="name ">tooComplexRequest</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The request is too complex to calculate within the service limits;
+reduce the request complexity and try again.</p>
+  
+
+</dd>
+
+            <dt id="matchingLocationFailed" class="constant">
+    <span class="name ">matchingLocationFailed</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The approach path location could not be matched to the road network;
+check that the supplied coordinates or encoded location are correct.</p>
+  
+
+</dd>
+
+            <dt id="failedToCreateApproachPath" class="constant">
+    <span class="name ">failedToCreateApproachPath</span>
+  <span class="signature">&#8594; const <a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>
+  
+
+</dt>
+<dd>
+  <p>The service matched the approach path location but could not calculate usable road paths leading to or from it.</p>
+  
+
+</dd>
+
+        </dl>
+      </section>
+
+    
+  <section
+      class="summary offset-anchor inherited"
+      id="instance-properties">
+    <h2>Properties</h2>
+    <dl class="properties">
+        <dt id="hashCode" class="property inherited">
+  <span class="name"><a href="../routing/RoutingResponseErrorCode/hashCode.html">hashCode</a></span>
+  <span class="signature">&#8594; int</span>
+  
+
+</dt>
+<dd class="inherited">
+  The hash code for this object.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="index" class="property inherited">
+  <span class="name"><a href="../routing/RoutingResponseErrorCode/index.html">index</a></span>
+  <span class="signature">&#8594; int</span>
+  
+
+</dt>
+<dd class="inherited">
+  A numeric identifier for the enumerated value.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="runtimeType" class="property inherited">
+  <span class="name"><a href="../routing/RoutingResponseErrorCode/runtimeType.html">runtimeType</a></span>
+  <span class="signature">&#8594; Type</span>
+  
+
+</dt>
+<dd class="inherited">
+  A representation of the runtime type of the object.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor inherited"
+      id="instance-methods">
+    <h2>Methods</h2>
+    <dl class="callables">
+        <dt id="noSuchMethod" class="callable inherited">
+  <span class="name"><a href="../routing/RoutingResponseErrorCode/noSuchMethod.html">noSuchMethod</a></span><span class="signature">(<wbr><span class="parameter" id="noSuchMethod-param-invocation"><span class="type-annotation">Invocation</span> <span class="parameter-name">invocation</span></span>)
+    <span class="returntype parameter">&#8594; dynamic</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  Invoked when a nonexistent method or property is accessed.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="toString" class="callable inherited">
+  <span class="name"><a href="../routing/RoutingResponseErrorCode/toString.html">toString</a></span><span class="signature">(<wbr>)
+    <span class="returntype parameter">&#8594; String</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  A string representation of this object.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor inherited"
+      id="operators">
+    <h2>Operators</h2>
+    <dl class="callables">
+        <dt id="operator ==" class="callable inherited">
+  <span class="name"><a href="../routing/RoutingResponseErrorCode/operator_equals.html">operator ==</a></span><span class="signature">(<wbr><span class="parameter" id="==-param-other"><span class="type-annotation">Object</span> <span class="parameter-name">other</span></span>)
+    <span class="returntype parameter">&#8594; bool</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  The equality operator.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+    
+    
+
+  <section class="summary offset-anchor" id="constants">
+    <h2>Constants</h2>
+
+    <dl class="properties">
+        <dt id="values" class="constant">
+    <span class="name "><a href="../routing/RoutingResponseErrorCode/values-constant.html">values</a></span>
+  <span class="signature">&#8594; const List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../routing/RoutingResponseErrorCode.html">RoutingResponseErrorCode</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  A constant List of the values in this enum, in order of their declaration.
+  
+
+</dd>
+
+    </dl>
+  </section>
+</div><!-- /.main-content -->
+
+<div id="dartdoc-sidebar-left" class="sidebar sidebar-offcanvas-left">
+  <!-- The search input and breadcrumbs below are only responsively visible at low resolutions. -->
+<header id="header-search-sidebar" class="hidden-l">
+  <form class="search-sidebar" role="search">
+    <input type="text" id="search-sidebar" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+</header>
+
+<ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
+    <li><a href="../index.html">here_sdk</a></li>
+    <li><a href="../routing/routing-library.html">routing</a></li>
+    <li class="self-crumb">RoutingResponseErrorCode enum</li>
+</ol>
+
+
+  <h5>routing library</h5>
+  <div id="dartdoc-sidebar-left-content"></div>
+</div>
+
+<div id="dartdoc-sidebar-right" class="sidebar sidebar-offcanvas-right">
+</div><!-- /.sidebar-offcanvas -->
+
+</main>
+
+<footer>
+  <span class="no-break">
+    here_sdk
+      4.28.2
+  </span>
+
+  
+</footer>
+
+
+
+<script src="../static-assets/highlight.pack.js?v1"></script>
+<script src="../static-assets/docs.dart.js"></script>
+
+
+
+</body>
+
+</html>
+

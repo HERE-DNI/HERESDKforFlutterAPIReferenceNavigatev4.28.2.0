@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
+  <meta name="description" content="API docs for the VehicleRestriction class from the transport library, for the Dart programming language.">
+  <title>VehicleRestriction class - transport library - Dart API</title>
+
+
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  
+  <link rel="stylesheet" href="../static-assets/github.css?v1">
+  <link rel="stylesheet" href="../static-assets/styles.css?v1">
+  <link rel="icon" href="../static-assets/favicon.png?v1">
+
+  
+</head>
+
+
+<body data-base-href="../" data-using-base-href="false" class="light-theme">
+
+<div id="overlay-under-drawer"></div>
+
+<header id="title">
+  <span id="sidenav-left-toggle" class="material-symbols-outlined" role="button" tabindex="0">menu</span>
+  <ol class="breadcrumbs gt-separated dark hidden-xs">
+    <li><a href="../index.html">here_sdk</a></li>
+    <li><a href="../transport/transport-library.html">transport.dart</a></li>
+    <li class="self-crumb">VehicleRestriction class</li>
+  </ol>
+  <div class="self-name">VehicleRestriction</div>
+  <form class="search navbar-right" role="search">
+    <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+  <div class="toggle" id="theme-button" title="Toggle brightness">
+    <label for="theme">
+      <input type="checkbox" id="theme" value="light-theme">
+      <span id="dark-theme-button" class="material-symbols-outlined">
+        dark_mode
+      </span>
+      <span id="light-theme-button" class="material-symbols-outlined">
+        light_mode
+      </span>
+    </label>
+  </div>
+</header>
+<main>
+
+<div
+    id="dartdoc-main-content"
+    class="main-content"
+    data-above-sidebar="transport&#47;transport-library-sidebar.html"
+    data-below-sidebar="transport&#47;VehicleRestriction-class-sidebar.html">
+    <div>
+<h1><span class="kind-class">VehicleRestriction</span> class 
+ 
+</h1></div>
+
+    
+<section class="desc markdown">
+  <p>Represents a vehicle restriction.</p>
+<p>Any non <code>null</code> property adds more details to the restriction.
+A general truck restriction is represented with <code>null</code> values for
+properties <code>restriction</code> and
+<code>hazmatRestriction</code>.</p>
+<p><strong>Note:</strong> This is a <strong>beta</strong> release of this feature and may contain bugs or exhibit unexpected behaviour. Related APIs are subject to change without a deprecation process.</p>
+</section>
+
+
+
+    
+  <section class="summary offset-anchor" id="constructors">
+    <h2>Constructors</h2>
+
+    <dl class="constructor-summary-list">
+        <dt id="VehicleRestriction" class="callable">
+          <span class="name"><a href="../transport/VehicleRestriction/VehicleRestriction.html">VehicleRestriction</a></span><span class="signature">(<span class="parameter" id="-param-restriction"><span class="type-annotation"><a href="../transport/SpecificRestriction-class.html">SpecificRestriction</a>?</span> <span class="parameter-name">restriction</span></span>)</span>
+        </dt>
+        <dd>
+          Creates an unconditional restriction.
+        </dd>
+        <dt id="VehicleRestriction.generalRestriction" class="callable">
+          <span class="name"><a href="../transport/VehicleRestriction/VehicleRestriction.generalRestriction.html">VehicleRestriction.generalRestriction</a></span><span class="signature">()</span>
+        </dt>
+        <dd>
+          Creates an uncoditional general restriction.
+        </dd>
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor"
+      id="instance-properties">
+    <h2>Properties</h2>
+    <dl class="properties">
+        <dt id="appliesToDelivery" class="property">
+  <span class="name"><a href="../transport/VehicleRestriction/appliesToDelivery.html">appliesToDelivery</a></span>
+  <span class="signature">&#8596; bool</span>
+  
+
+</dt>
+<dd>
+  Flag indicating whether this restriction applies to delivery vehicles.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="axleCount" class="property">
+  <span class="name"><a href="../transport/VehicleRestriction/axleCount.html">axleCount</a></span>
+  <span class="signature">&#8596; <a href="../core/IntegerRange-class.html">IntegerRange</a>?</span>
+  
+
+</dt>
+<dd>
+  The axle count for which the current restriction applies.
+Can be used in conjunction with <a href="../transport/RestrictionType.html">RestrictionType.weightPerAxleCount</a>
+to specify restriction based on weight per number of axles.
+The <code>axleCount</code> considers total number of axles on the whole vehicle (truck + trailers).
+This can be used to limit the weight per axle for the whole truck.
+If <code>axleCount</code> is null, the restriction is general and applies regardless of axle count.
+If the upper limit of the <code>axleCount</code> range is 0 or <code>null</code> then it means the restriction applies
+for values &gt;= lower limit, i.e. the upper limit of range if infinite or unbound.
+When a user taps the icon, the allowed <code>axleCount</code> range can be retrieved directly
+from <code>VehicleRestriction.axleCount</code>.
+Examples:
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="axleCountInGroup" class="property">
+  <span class="name"><a href="../transport/VehicleRestriction/axleCountInGroup.html">axleCountInGroup</a></span>
+  <span class="signature">&#8596; <a href="../core/IntegerRange-class.html">IntegerRange</a>?</span>
+  
+
+</dt>
+<dd>
+  Number of axles in a group for which the current restriction applies.
+<code>axleCountInGroup</code> is a set of axles close together: single, tandem (2), triple (3), etc.
+Can be used in conjunction with <a href="../transport/RestrictionType.html">RestrictionType.weightPerAxleGroup</a>
+to specify restriction based on weight per axle group.
+The <code>axleCountInGroup</code> considers number of axles in a specific axle group (usually rear axles on the truck or trailer).
+This can be used to limit weight for a tandem/triple rear axle group.
+If the upper limit of the <code>axleCountInGroup</code> range is 0 or <code>null</code> then it means the restriction applies
+for values &gt;= lower limit, i.e. the upper limit of range if infinite or unbound.
+Examples:
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="hashCode" class="property">
+  <span class="name"><a href="../transport/VehicleRestriction/hashCode.html">hashCode</a></span>
+  <span class="signature">&#8594; int</span>
+  
+
+</dt>
+<dd>
+  The hash code for this object.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="hazmatRestriction" class="property">
+  <span class="name"><a href="../transport/VehicleRestriction/hazmatRestriction.html">hazmatRestriction</a></span>
+  <span class="signature">&#8596; <a href="../transport/HazardousMaterialRestriction-class.html">HazardousMaterialRestriction</a>?</span>
+  
+
+</dt>
+<dd>
+  Restriction on transport of hazardous materials and max allowed tunnel category.
+For example, (FLAMMABLE, TunnelCategory.D) means, a restriction applying for trucks
+carrying flammable materials are not allowed to enter tunnels category D and E -
+(TunnelCategory.B and TunnelCategory.C allowed).
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="restriction" class="property">
+  <span class="name"><a href="../transport/VehicleRestriction/restriction.html">restriction</a></span>
+  <span class="signature">&#8596; <a href="../transport/SpecificRestriction-class.html">SpecificRestriction</a>?</span>
+  
+
+</dt>
+<dd>
+  A <code>SpecificRestriction</code> defines what type of restriction applies (weight, height, etc.)
+and the range of allowed values.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="runtimeType" class="property inherited">
+  <span class="name"><a href="../transport/VehicleRestriction/runtimeType.html">runtimeType</a></span>
+  <span class="signature">&#8594; Type</span>
+  
+
+</dt>
+<dd class="inherited">
+  A representation of the runtime type of the object.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="timeRestriction" class="property">
+  <span class="name"><a href="../transport/VehicleRestriction/timeRestriction.html">timeRestriction</a></span>
+  <span class="signature">&#8596; <a href="../transport/TimeRestriction-class.html">TimeRestriction</a>?</span>
+  
+
+</dt>
+<dd>
+  Restriction applies during specific time.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="trailerCount" class="property">
+  <span class="name"><a href="../transport/VehicleRestriction/trailerCount.html">trailerCount</a></span>
+  <span class="signature">&#8596; <a href="../core/IntegerRange-class.html">IntegerRange</a>?</span>
+  
+
+</dt>
+<dd>
+  Number of trailers for which the restriction applies.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="truckCategory" class="property">
+  <span class="name"><a href="../transport/VehicleRestriction/truckCategory.html">truckCategory</a></span>
+  <span class="signature">&#8596; <a href="../transport/TruckCategory.html">TruckCategory</a>?</span>
+  
+
+</dt>
+<dd>
+  Restriction applies to a specific truck category.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="weather" class="property">
+  <span class="name"><a href="../transport/VehicleRestriction/weather.html">weather</a></span>
+  <span class="signature">&#8596; <a href="../navigation/WeatherType.html">WeatherType</a>?</span>
+  
+
+</dt>
+<dd>
+  Type of weather in which restriction applies.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor inherited"
+      id="instance-methods">
+    <h2>Methods</h2>
+    <dl class="callables">
+        <dt id="noSuchMethod" class="callable inherited">
+  <span class="name"><a href="../transport/VehicleRestriction/noSuchMethod.html">noSuchMethod</a></span><span class="signature">(<wbr><span class="parameter" id="noSuchMethod-param-invocation"><span class="type-annotation">Invocation</span> <span class="parameter-name">invocation</span></span>)
+    <span class="returntype parameter">&#8594; dynamic</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  Invoked when a nonexistent method or property is accessed.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="toString" class="callable inherited">
+  <span class="name"><a href="../transport/VehicleRestriction/toString.html">toString</a></span><span class="signature">(<wbr>)
+    <span class="returntype parameter">&#8594; String</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  A string representation of this object.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor"
+      id="operators">
+    <h2>Operators</h2>
+    <dl class="callables">
+        <dt id="operator ==" class="callable">
+  <span class="name"><a href="../transport/VehicleRestriction/operator_equals.html">operator ==</a></span><span class="signature">(<wbr><span class="parameter" id="==-param-other"><span class="type-annotation">Object</span> <span class="parameter-name">other</span></span>)
+    <span class="returntype parameter">&#8594; bool</span>
+  </span>
+  
+
+</dt>
+<dd>
+  The equality operator.
+  
+
+</dd>
+
+    </dl>
+  </section>
+    
+    
+    
+
+
+  </div> <!-- /.main-content -->
+
+  <div id="dartdoc-sidebar-left" class="sidebar sidebar-offcanvas-left">
+    <!-- The search input and breadcrumbs below are only responsively visible at low resolutions. -->
+<header id="header-search-sidebar" class="hidden-l">
+  <form class="search-sidebar" role="search">
+    <input type="text" id="search-sidebar" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+</header>
+
+<ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
+    <li><a href="../index.html">here_sdk</a></li>
+    <li><a href="../transport/transport-library.html">transport</a></li>
+    <li class="self-crumb">VehicleRestriction class</li>
+</ol>
+
+
+    <h5>transport library</h5>
+    <div id="dartdoc-sidebar-left-content"></div>
+  </div>
+
+  <div id="dartdoc-sidebar-right" class="sidebar sidebar-offcanvas-right">
+  </div><!--/.sidebar-offcanvas-->
+
+</main>
+
+<footer>
+  <span class="no-break">
+    here_sdk
+      4.28.2
+  </span>
+
+  
+</footer>
+
+
+
+<script src="../static-assets/highlight.pack.js?v1"></script>
+<script src="../static-assets/docs.dart.js"></script>
+
+
+
+</body>
+
+</html>
+

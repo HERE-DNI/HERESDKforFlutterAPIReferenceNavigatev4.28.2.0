@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
+  <meta name="description" content="API docs for the CatalogConfiguration class from the core.engine library, for the Dart programming language.">
+  <title>CatalogConfiguration class - core.engine library - Dart API</title>
+
+
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  
+  <link rel="stylesheet" href="../static-assets/github.css?v1">
+  <link rel="stylesheet" href="../static-assets/styles.css?v1">
+  <link rel="icon" href="../static-assets/favicon.png?v1">
+
+  
+</head>
+
+
+<body data-base-href="../" data-using-base-href="false" class="light-theme">
+
+<div id="overlay-under-drawer"></div>
+
+<header id="title">
+  <span id="sidenav-left-toggle" class="material-symbols-outlined" role="button" tabindex="0">menu</span>
+  <ol class="breadcrumbs gt-separated dark hidden-xs">
+    <li><a href="../index.html">here_sdk</a></li>
+    <li><a href="../core.engine/core.engine-library.html">core.engine.dart</a></li>
+    <li class="self-crumb">CatalogConfiguration class</li>
+  </ol>
+  <div class="self-name">CatalogConfiguration</div>
+  <form class="search navbar-right" role="search">
+    <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+  <div class="toggle" id="theme-button" title="Toggle brightness">
+    <label for="theme">
+      <input type="checkbox" id="theme" value="light-theme">
+      <span id="dark-theme-button" class="material-symbols-outlined">
+        dark_mode
+      </span>
+      <span id="light-theme-button" class="material-symbols-outlined">
+        light_mode
+      </span>
+    </label>
+  </div>
+</header>
+<main>
+
+<div
+    id="dartdoc-main-content"
+    class="main-content"
+    data-above-sidebar="core.engine&#47;core.engine-library-sidebar.html"
+    data-below-sidebar="core.engine&#47;CatalogConfiguration-class-sidebar.html">
+    <div>
+<h1><span class="kind-class">CatalogConfiguration</span> class 
+ 
+</h1></div>
+
+    
+<section class="desc markdown">
+  <p>Using this class you can configure in the <a href="../core.engine/SDKOptions-class.html">SDKOptions</a>,
+how the <a href="../core.engine/SDKNativeEngine-class.html">SDKNativeEngine</a> should access, use and store the data for the desired catalog.</p>
+<p>Using this class, you can access default catalogs on the HERE platform and also custom catalogs
+such as for self-hosted or BYOD (bring your own data) use cases.</p>
+<p>For information on how the user can identify a catalog on the HERE platform, see <a href="../core.engine/DesiredCatalog-class.html">DesiredCatalog</a>
+For further information about catalogs and related concepts see <a href="../core.engine/CatalogIdentifier-class.html">CatalogIdentifier</a>.</p>
+<p><strong>Note:</strong>
+This API is only applicable for the Navigate license.</p>
+</section>
+
+
+
+    
+  <section class="summary offset-anchor" id="constructors">
+    <h2>Constructors</h2>
+
+    <dl class="constructor-summary-list">
+        <dt id="CatalogConfiguration" class="callable">
+          <span class="name"><a href="../core.engine/CatalogConfiguration/CatalogConfiguration.html">CatalogConfiguration</a></span><span class="signature">(<span class="parameter" id="-param-catalog"><span class="type-annotation"><a href="../core.engine/DesiredCatalog-class.html">DesiredCatalog</a></span> <span class="parameter-name">catalog</span></span>)</span>
+        </dt>
+        <dd>
+          
+        </dd>
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor"
+      id="instance-properties">
+    <h2>Properties</h2>
+    <dl class="properties">
+        <dt id="allowDownload" class="property">
+  <span class="name"><a href="../core.engine/CatalogConfiguration/allowDownload.html">allowDownload</a></span>
+  <span class="signature">&#8596; bool</span>
+  
+
+</dt>
+<dd>
+  A flag to indicate if the data for this catalog is allowed to be stored in persistent storage for use with offline maps.
+The storage path is specified in <a href="../core.engine/SDKOptions/persistentMapStoragePath.html">SDKOptions.persistentMapStoragePath</a>.
+If set to false, the data is not stored in persistent storage and is only retained in the cache for a limited time (see <a href="../core.engine/CatalogConfiguration/cacheExpirationPeriod.html">CatalogConfiguration.cacheExpirationPeriod</a>).
+Defaults to <code>true</code>.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="cacheExpirationPeriod" class="property">
+  <span class="name"><a href="../core.engine/CatalogConfiguration/cacheExpirationPeriod.html">cacheExpirationPeriod</a></span>
+  <span class="signature">&#8596; Duration?</span>
+  
+
+</dt>
+<dd>
+  Expiration time in seconds for how long the catalog data is retained in the
+map cache before it is removed. Cache path is specified by <a href="../core.engine/SDKOptions/cachePath.html">SDKOptions.cachePath</a>.
+If not set, the cache will be deleted on a Least Recently Used (LRU) basis.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="catalog" class="property">
+  <span class="name"><a href="../core.engine/CatalogConfiguration/catalog.html">catalog</a></span>
+  <span class="signature">&#8596; <a href="../core.engine/DesiredCatalog-class.html">DesiredCatalog</a></span>
+  
+
+</dt>
+<dd>
+  The identifier for the desired catalog to be accessed on the HERE platform.
+See <a href="../core.engine/DesiredCatalog-class.html">DesiredCatalog</a>.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="hashCode" class="property">
+  <span class="name"><a href="../core.engine/CatalogConfiguration/hashCode.html">hashCode</a></span>
+  <span class="signature">&#8594; int</span>
+  
+
+</dt>
+<dd>
+  The hash code for this object.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="patchHrn" class="property">
+  <span class="name"><a href="../core.engine/CatalogConfiguration/patchHrn.html">patchHrn</a></span>
+  <span class="signature">&#8596; String?</span>
+  
+
+</dt>
+<dd>
+  Some catalogs may have additional modifications to their data
+contained in an entirely separate catalog, called the patch catalog.
+This field indicates the HERE Resource Name (HRN) for the patch catalog.
+When this field is present, the catalog's data as referenced by
+<a href="../core.engine/CatalogConfiguration/catalog.html">CatalogConfiguration.catalog</a> is merged with data from the patch catalog.
+If this field is <code>null</code>, then incremental updates are disabled.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="runtimeType" class="property inherited">
+  <span class="name"><a href="../core.engine/CatalogConfiguration/runtimeType.html">runtimeType</a></span>
+  <span class="signature">&#8594; Type</span>
+  
+
+</dt>
+<dd class="inherited">
+  A representation of the runtime type of the object.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor inherited"
+      id="instance-methods">
+    <h2>Methods</h2>
+    <dl class="callables">
+        <dt id="noSuchMethod" class="callable inherited">
+  <span class="name"><a href="../core.engine/CatalogConfiguration/noSuchMethod.html">noSuchMethod</a></span><span class="signature">(<wbr><span class="parameter" id="noSuchMethod-param-invocation"><span class="type-annotation">Invocation</span> <span class="parameter-name">invocation</span></span>)
+    <span class="returntype parameter">&#8594; dynamic</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  Invoked when a nonexistent method or property is accessed.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="toString" class="callable inherited">
+  <span class="name"><a href="../core.engine/CatalogConfiguration/toString.html">toString</a></span><span class="signature">(<wbr>)
+    <span class="returntype parameter">&#8594; String</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  A string representation of this object.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor"
+      id="operators">
+    <h2>Operators</h2>
+    <dl class="callables">
+        <dt id="operator ==" class="callable">
+  <span class="name"><a href="../core.engine/CatalogConfiguration/operator_equals.html">operator ==</a></span><span class="signature">(<wbr><span class="parameter" id="==-param-other"><span class="type-annotation">Object</span> <span class="parameter-name">other</span></span>)
+    <span class="returntype parameter">&#8594; bool</span>
+  </span>
+  
+
+</dt>
+<dd>
+  The equality operator.
+  
+
+</dd>
+
+    </dl>
+  </section>
+    
+    
+  <section class="summary offset-anchor" id="static-methods">
+    <h2>Static Methods</h2>
+    <dl class="callables">
+        <dt id="getDefault" class="callable">
+  <span class="name"><a href="../core.engine/CatalogConfiguration/getDefault.html">getDefault</a></span><span class="signature">(<wbr><span class="parameter" id="getDefault-param-catalogType"><span class="type-annotation"><a href="../core.engine/CatalogType.html">CatalogType</a></span> <span class="parameter-name">catalogType</span></span>)
+    <span class="returntype parameter">&#8594; <a href="../core.engine/CatalogConfiguration-class.html">CatalogConfiguration</a></span>
+  </span>
+  
+
+</dt>
+<dd>
+  Gets the default catalog configuration for the specified catalog type.
+  
+
+</dd>
+
+    </dl>
+  </section>
+    
+
+
+  </div> <!-- /.main-content -->
+
+  <div id="dartdoc-sidebar-left" class="sidebar sidebar-offcanvas-left">
+    <!-- The search input and breadcrumbs below are only responsively visible at low resolutions. -->
+<header id="header-search-sidebar" class="hidden-l">
+  <form class="search-sidebar" role="search">
+    <input type="text" id="search-sidebar" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+</header>
+
+<ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
+    <li><a href="../index.html">here_sdk</a></li>
+    <li><a href="../core.engine/core.engine-library.html">core.engine</a></li>
+    <li class="self-crumb">CatalogConfiguration class</li>
+</ol>
+
+
+    <h5>core.engine library</h5>
+    <div id="dartdoc-sidebar-left-content"></div>
+  </div>
+
+  <div id="dartdoc-sidebar-right" class="sidebar sidebar-offcanvas-right">
+  </div><!--/.sidebar-offcanvas-->
+
+</main>
+
+<footer>
+  <span class="no-break">
+    here_sdk
+      4.28.2
+  </span>
+
+  
+</footer>
+
+
+
+<script src="../static-assets/highlight.pack.js?v1"></script>
+<script src="../static-assets/docs.dart.js"></script>
+
+
+
+</body>
+
+</html>
+

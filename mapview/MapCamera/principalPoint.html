@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
+  <meta name="description" content="API docs for the principalPoint property from the MapCamera class, for the Dart programming language.">
+  <title>principalPoint property - MapCamera class - mapview library - Dart API</title>
+
+
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  
+  <link rel="stylesheet" href="../../static-assets/github.css?v1">
+  <link rel="stylesheet" href="../../static-assets/styles.css?v1">
+  <link rel="icon" href="../../static-assets/favicon.png?v1">
+
+  
+</head>
+
+
+<body data-base-href="../../" data-using-base-href="false" class="light-theme">
+
+<div id="overlay-under-drawer"></div>
+
+<header id="title">
+  <span id="sidenav-left-toggle" class="material-symbols-outlined" role="button" tabindex="0">menu</span>
+  <ol class="breadcrumbs gt-separated dark hidden-xs">
+    <li><a href="../../index.html">here_sdk</a></li>
+    <li><a href="../../mapview/mapview-library.html">mapview.dart</a></li>
+    <li><a href="../../mapview/MapCamera-class.html">MapCamera</a></li>
+    <li class="self-crumb">principalPoint property</li>
+  </ol>
+  <div class="self-name">principalPoint</div>
+  <form class="search navbar-right" role="search">
+    <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+  <div class="toggle" id="theme-button" title="Toggle brightness">
+    <label for="theme">
+      <input type="checkbox" id="theme" value="light-theme">
+      <span id="dark-theme-button" class="material-symbols-outlined">
+        dark_mode
+      </span>
+      <span id="light-theme-button" class="material-symbols-outlined">
+        light_mode
+      </span>
+    </label>
+  </div>
+</header>
+<main>
+
+<div
+    id="dartdoc-main-content"
+    class="main-content"
+    data-above-sidebar="mapview&#47;MapCamera-class-sidebar.html"
+    data-below-sidebar="">
+    <div>
+<h1><span class="kind-property">principalPoint</span> property 
+</h1></div>
+
+
+        
+  <section id="getter">
+
+    <section class="multi-line-signature">
+      
+      <span class="returntype"><a href="../../core/Point2D-class.html">Point2D</a></span>
+      <span class="name ">principalPoint</span>
+      
+
+    </section>
+
+    
+<section class="desc markdown">
+  <p>The pixel point where the target is placed within the map view.
+By default, the principal point is located at the center of the map view.
+It is set in pixels relative to the map view's origin top-left <code>(0, 0)</code>.</p>
+<p>The valid range for the principal point is: <code>0 &lt;= x &lt;= width</code> and <code>0 &lt;= y &lt;= height</code>,
+where <code>width</code> and <code>height</code> are the dimensions of the map view in pixels.</p>
+<p>The value of the principal point is adjusted when the dimensions of the
+map view change, so that it stays in the same point relative to width
+and height. Meaning that when a principal point is set to bottom
+middle of the map view, it will stay in the bottom middle regardless
+of the changes to dimensions and orientation of the view.</p>
+<p>Note: The principal point affects all programmatic map transformations (rotate, orbit, tilt and zoom)
+and the two-finger-pan gesture to tilt the map. Other gestures, like pinch-rotate,
+are not affected.
+Gets the pixel point that determines where the target is placed within the map view.</p>
+</section>
+
+    
+<section class="summary source-code" id="source">
+  <h2><span>Implementation</span></h2>
+  <pre class="language-dart"><code class="language-dart">Point2D get principalPoint;</code></pre>
+</section>
+
+  </section>
+
+
+        
+  <section id="setter">
+
+    <section class="multi-line-signature">
+      
+      <span class="returntype">void</span>
+      <span class="name ">principalPoint=</span><span class="signature">(<wbr><span class="parameter" id="principalPoint=-param-value"><span class="type-annotation"><a href="../../core/Point2D-class.html">Point2D</a></span> <span class="parameter-name">value</span></span>)</span>
+      
+
+    </section>
+
+    
+<section class="desc markdown">
+  <p>The pixel point where the target is placed within the map view.
+By default, the principal point is located at the center of the map view.
+It is set in pixels relative to the map view's origin top-left <code>(0, 0)</code>.</p>
+<p>The valid range for the principal point is: <code>0 &lt;= x &lt;= width</code> and <code>0 &lt;= y &lt;= height</code>,
+where <code>width</code> and <code>height</code> are the dimensions of the map view in pixels.</p>
+<p>The value of the principal point is adjusted when the dimensions of the
+map view change, so that it stays in the same point relative to width
+and height. Meaning that when a principal point is set to bottom
+middle of the map view, it will stay in the bottom middle regardless
+of the changes to dimensions and orientation of the view.</p>
+<p>Note: The principal point affects all programmatic map transformations (rotate, orbit, tilt and zoom)
+and the two-finger-pan gesture to tilt the map. Other gestures, like pinch-rotate,
+are not affected.
+Sets the pixel point that determines where the target appears within the map view.</p>
+<p>This instantly moves the map to render the current target coordinates
+at the new principal point.</p>
+<p>Values outside the map view's dimensions will be rejected silently
+and the current principal point is kept.</p>
+</section>
+
+    
+<section class="summary source-code" id="source">
+  <h2><span>Implementation</span></h2>
+  <pre class="language-dart"><code class="language-dart">set principalPoint(Point2D value);</code></pre>
+</section>
+
+  </section>
+
+</div> <!-- /.main-content -->
+
+<div id="dartdoc-sidebar-left" class="sidebar sidebar-offcanvas-left">
+  <!-- The search input and breadcrumbs below are only responsively visible at low resolutions. -->
+<header id="header-search-sidebar" class="hidden-l">
+  <form class="search-sidebar" role="search">
+    <input type="text" id="search-sidebar" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+</header>
+
+<ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
+    <li><a href="../../index.html">here_sdk</a></li>
+    <li><a href="../../mapview/mapview-library.html">mapview</a></li>
+    <li><a href="../../mapview/MapCamera-class.html">MapCamera</a></li>
+    <li class="self-crumb">principalPoint property</li>
+</ol>
+
+
+  <h5>MapCamera class</h5>
+  <div id="dartdoc-sidebar-left-content"></div>
+</div><!--/.sidebar-offcanvas-->
+
+<div id="dartdoc-sidebar-right" class="sidebar sidebar-offcanvas-right">
+</div><!--/.sidebar-offcanvas-->
+
+</main>
+
+<footer>
+  <span class="no-break">
+    here_sdk
+      4.28.2
+  </span>
+
+  
+</footer>
+
+
+
+<script src="../../static-assets/highlight.pack.js?v1"></script>
+<script src="../../static-assets/docs.dart.js"></script>
+
+
+
+</body>
+
+</html>
+

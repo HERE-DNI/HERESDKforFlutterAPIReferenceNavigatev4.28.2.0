@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
+  <meta name="description" content="API docs for the Location class from the core library, for the Dart programming language.">
+  <title>Location class - core library - Dart API</title>
+
+
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  
+  <link rel="stylesheet" href="../static-assets/github.css?v1">
+  <link rel="stylesheet" href="../static-assets/styles.css?v1">
+  <link rel="icon" href="../static-assets/favicon.png?v1">
+
+  
+</head>
+
+
+<body data-base-href="../" data-using-base-href="false" class="light-theme">
+
+<div id="overlay-under-drawer"></div>
+
+<header id="title">
+  <span id="sidenav-left-toggle" class="material-symbols-outlined" role="button" tabindex="0">menu</span>
+  <ol class="breadcrumbs gt-separated dark hidden-xs">
+    <li><a href="../index.html">here_sdk</a></li>
+    <li><a href="../core/core-library.html">core.dart</a></li>
+    <li class="self-crumb">Location class</li>
+  </ol>
+  <div class="self-name">Location</div>
+  <form class="search navbar-right" role="search">
+    <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+  <div class="toggle" id="theme-button" title="Toggle brightness">
+    <label for="theme">
+      <input type="checkbox" id="theme" value="light-theme">
+      <span id="dark-theme-button" class="material-symbols-outlined">
+        dark_mode
+      </span>
+      <span id="light-theme-button" class="material-symbols-outlined">
+        light_mode
+      </span>
+    </label>
+  </div>
+</header>
+<main>
+
+<div
+    id="dartdoc-main-content"
+    class="main-content"
+    data-above-sidebar="core&#47;core-library-sidebar.html"
+    data-below-sidebar="core&#47;Location-class-sidebar.html">
+    <div>
+<h1><span class="kind-class">Location</span> class 
+ 
+</h1></div>
+
+    
+<section class="desc markdown">
+  <p>Describes a location in the world at a given time.</p>
+</section>
+
+
+
+    
+  <section class="summary offset-anchor" id="constructors">
+    <h2>Constructors</h2>
+
+    <dl class="constructor-summary-list">
+        <dt id="Location.withCoordinates" class="callable">
+          <span class="name"><a href="../core/Location/Location.withCoordinates.html">Location.withCoordinates</a></span><span class="signature">(<span class="parameter" id="withCoordinates-param-coordinates"><span class="type-annotation"><a href="../core/GeoCoordinates-class.html">GeoCoordinates</a></span> <span class="parameter-name">coordinates</span></span>)</span>
+        </dt>
+        <dd>
+          Creates a new Location instance from the provided GeoCoordinates value.
+timestamp is initialized with <code>January 1, 1970, 00:00:00 GMT</code> value.
+The rest of the fields will be initialized to null.
+        </dd>
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor"
+      id="instance-properties">
+    <h2>Properties</h2>
+    <dl class="properties">
+        <dt id="bearingAccuracyInDegrees" class="property">
+  <span class="name"><a href="../core/Location/bearingAccuracyInDegrees.html">bearingAccuracyInDegrees</a></span>
+  <span class="signature">&#8596; double?</span>
+  
+
+</dt>
+<dd>
+  Estimated bearing accuracy for this location, in degrees.
+If it cannot be determined, the value is <code>null</code>.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="bearingInDegrees" class="property">
+  <span class="name"><a href="../core/Location/bearingInDegrees.html">bearingInDegrees</a></span>
+  <span class="signature">&#8596; double?</span>
+  
+
+</dt>
+<dd>
+  Bearing (also known as course) is the device's horizontal direction of travel.
+Starts at 0 in the geographical north and rotates around the compass in a clockwise
+direction. This means for going north it is equal to 0, for northeast it is 45,
+for east it is 90 and so on. Note that this may be different from the orientation of
+the device. If it cannot be determined, the value is <code>null</code>. Otherwise, it is
+guaranteed to be in the range [0, 360).
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="coordinates" class="property">
+  <span class="name"><a href="../core/Location/coordinates.html">coordinates</a></span>
+  <span class="signature">&#8596; <a href="../core/GeoCoordinates-class.html">GeoCoordinates</a></span>
+  
+
+</dt>
+<dd>
+  The geographic coordinates of the location.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="gnssTime" class="property">
+  <span class="name"><a href="../core/Location/gnssTime.html">gnssTime</a></span>
+  <span class="signature">&#8596; Duration?</span>
+  
+
+</dt>
+<dd>
+  Optional gnss time at which the location was determined.
+It is a time interval from the Unix time epoch in milliseconds.
+If it cannot be determined, the value is <code>null</code>.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="hashCode" class="property">
+  <span class="name"><a href="../core/Location/hashCode.html">hashCode</a></span>
+  <span class="signature">&#8594; int</span>
+  
+
+</dt>
+<dd>
+  The hash code for this object.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="horizontalAccuracyInMeters" class="property">
+  <span class="name"><a href="../core/Location/horizontalAccuracyInMeters.html">horizontalAccuracyInMeters</a></span>
+  <span class="signature">&#8596; double?</span>
+  
+
+</dt>
+<dd>
+  The estimated horizontal accuracy. The actual location will lie within this radius of uncertainty.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="locationTechnology" class="property">
+  <span class="name"><a href="../core/Location/locationTechnology.html">locationTechnology</a></span>
+  <span class="signature">&#8596; <a href="../core/LocationTechnology.html">LocationTechnology</a>?</span>
+  
+
+</dt>
+<dd>
+  Optional technology or provider of this location.
+If it cannot be determined, the value is <code>null</code>.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="pitchInDegrees" class="property">
+  <span class="name"><a href="../core/Location/pitchInDegrees.html">pitchInDegrees</a></span>
+  <span class="signature">&#8596; double?</span>
+  
+
+</dt>
+<dd>
+  Pitch of this location, in degrees.
+If it cannot be determined, the value is <code>null</code>.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="runtimeType" class="property inherited">
+  <span class="name"><a href="../core/Location/runtimeType.html">runtimeType</a></span>
+  <span class="signature">&#8594; Type</span>
+  
+
+</dt>
+<dd class="inherited">
+  A representation of the runtime type of the object.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="source" class="property">
+  <span class="name"><a href="../core/Location/source.html">source</a></span>
+  <span class="signature">&#8596; <a href="../core/LocationSource.html">LocationSource</a>?</span>
+  
+
+</dt>
+<dd>
+  Optional source of this location.
+If it cannot be determined, the value is <code>null</code>.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="speedAccuracyInMetersPerSecond" class="property">
+  <span class="name"><a href="../core/Location/speedAccuracyInMetersPerSecond.html">speedAccuracyInMetersPerSecond</a></span>
+  <span class="signature">&#8596; double?</span>
+  
+
+</dt>
+<dd>
+  Estimated speed accuracy of this location, in meters per second.
+If it cannot be determined, the value is <code>null</code>.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="speedInMetersPerSecond" class="property">
+  <span class="name"><a href="../core/Location/speedInMetersPerSecond.html">speedInMetersPerSecond</a></span>
+  <span class="signature">&#8596; double?</span>
+  
+
+</dt>
+<dd>
+  Current speed of the device. If it cannot be determined, the value is <code>null</code>.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="time" class="property">
+  <span class="name"><a href="../core/Location/time.html">time</a></span>
+  <span class="signature">&#8596; DateTime?</span>
+  
+
+</dt>
+<dd>
+  The time at which the location was determined.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="timestampSinceBoot" class="property">
+  <span class="name"><a href="../core/Location/timestampSinceBoot.html">timestampSinceBoot</a></span>
+  <span class="signature">&#8596; Duration?</span>
+  
+
+</dt>
+<dd>
+  The time at which the location was determined, relative to device
+boot time. This time is monotonic and not affected by leap time or other system
+time adjustments, so this is the recommended basis for general purpose interval timing
+between location updates.
+If it cannot be determined, the value is <code>null</code>.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="verticalAccuracyInMeters" class="property">
+  <span class="name"><a href="../core/Location/verticalAccuracyInMeters.html">verticalAccuracyInMeters</a></span>
+  <span class="signature">&#8596; double?</span>
+  
+
+</dt>
+<dd>
+  Estimated vertical accuracy.
+Given that the received Location contains the altitude, the real value of the altitude
+is estimated to lie within the following range:
+[altitude - vertical accuracy, altitude + vertical accuracy].
+For example, when the altitude is equal to 50 and the vertical accuracy
+is 8, then the actual value is most likely in the range [42, 58].
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor inherited"
+      id="instance-methods">
+    <h2>Methods</h2>
+    <dl class="callables">
+        <dt id="noSuchMethod" class="callable inherited">
+  <span class="name"><a href="../core/Location/noSuchMethod.html">noSuchMethod</a></span><span class="signature">(<wbr><span class="parameter" id="noSuchMethod-param-invocation"><span class="type-annotation">Invocation</span> <span class="parameter-name">invocation</span></span>)
+    <span class="returntype parameter">&#8594; dynamic</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  Invoked when a nonexistent method or property is accessed.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="toString" class="callable inherited">
+  <span class="name"><a href="../core/Location/toString.html">toString</a></span><span class="signature">(<wbr>)
+    <span class="returntype parameter">&#8594; String</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  A string representation of this object.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor"
+      id="operators">
+    <h2>Operators</h2>
+    <dl class="callables">
+        <dt id="operator ==" class="callable">
+  <span class="name"><a href="../core/Location/operator_equals.html">operator ==</a></span><span class="signature">(<wbr><span class="parameter" id="==-param-other"><span class="type-annotation">Object</span> <span class="parameter-name">other</span></span>)
+    <span class="returntype parameter">&#8594; bool</span>
+  </span>
+  
+
+</dt>
+<dd>
+  The equality operator.
+  
+
+</dd>
+
+    </dl>
+  </section>
+    
+    
+    
+
+
+  </div> <!-- /.main-content -->
+
+  <div id="dartdoc-sidebar-left" class="sidebar sidebar-offcanvas-left">
+    <!-- The search input and breadcrumbs below are only responsively visible at low resolutions. -->
+<header id="header-search-sidebar" class="hidden-l">
+  <form class="search-sidebar" role="search">
+    <input type="text" id="search-sidebar" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+</header>
+
+<ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
+    <li><a href="../index.html">here_sdk</a></li>
+    <li><a href="../core/core-library.html">core</a></li>
+    <li class="self-crumb">Location class</li>
+</ol>
+
+
+    <h5>core library</h5>
+    <div id="dartdoc-sidebar-left-content"></div>
+  </div>
+
+  <div id="dartdoc-sidebar-right" class="sidebar sidebar-offcanvas-right">
+  </div><!--/.sidebar-offcanvas-->
+
+</main>
+
+<footer>
+  <span class="no-break">
+    here_sdk
+      4.28.2
+  </span>
+
+  
+</footer>
+
+
+
+<script src="../static-assets/highlight.pack.js?v1"></script>
+<script src="../static-assets/docs.dart.js"></script>
+
+
+
+</body>
+
+</html>
+

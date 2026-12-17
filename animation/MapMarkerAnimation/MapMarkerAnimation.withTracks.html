@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
+  <meta name="description" content="API docs for the MapMarkerAnimation.withTracks constructor from Class MapMarkerAnimation from the animation library, for the Dart programming language.">
+  <title>MapMarkerAnimation.withTracks constructor - MapMarkerAnimation - animation library - Dart API</title>
+
+
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  
+  <link rel="stylesheet" href="../../static-assets/github.css?v1">
+  <link rel="stylesheet" href="../../static-assets/styles.css?v1">
+  <link rel="icon" href="../../static-assets/favicon.png?v1">
+
+  
+</head>
+
+
+<body data-base-href="../../" data-using-base-href="false" class="light-theme">
+
+<div id="overlay-under-drawer"></div>
+
+<header id="title">
+  <span id="sidenav-left-toggle" class="material-symbols-outlined" role="button" tabindex="0">menu</span>
+  <ol class="breadcrumbs gt-separated dark hidden-xs">
+    <li><a href="../../index.html">here_sdk</a></li>
+    <li><a href="../../animation/animation-library.html">animation.dart</a></li>
+    <li><a href="../../animation/MapMarkerAnimation-class.html">MapMarkerAnimation</a></li>
+    <li class="self-crumb">MapMarkerAnimation.withTracks factory constructor</li>
+  </ol>
+  <div class="self-name">MapMarkerAnimation.withTracks</div>
+  <form class="search navbar-right" role="search">
+    <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+  <div class="toggle" id="theme-button" title="Toggle brightness">
+    <label for="theme">
+      <input type="checkbox" id="theme" value="light-theme">
+      <span id="dark-theme-button" class="material-symbols-outlined">
+        dark_mode
+      </span>
+      <span id="light-theme-button" class="material-symbols-outlined">
+        light_mode
+      </span>
+    </label>
+  </div>
+</header>
+<main>
+
+  <div
+      id="dartdoc-main-content"
+      class="main-content"
+      data-above-sidebar="animation&#47;MapMarkerAnimation-class-sidebar.html"
+      data-below-sidebar="">
+      <div>
+<h1><span class="kind-constructor">MapMarkerAnimation.withTracks</span> constructor 
+</h1></div>
+
+    <section class="multi-line-signature">
+      
+      <span class="name ">MapMarkerAnimation.withTracks</span>(<wbr><ol class="parameter-list single-line"> <li><span class="parameter" id="withTracks-param-tracks"><span class="type-annotation">List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../../animation/MapItemKeyFrameTrack-class.html">MapItemKeyFrameTrack</a></span>&gt;</span></span> <span class="parameter-name">tracks</span>, </span></li>
+<li><span class="parameter" id="withTracks-param-repeatCount"><span class="type-annotation">int</span> <span class="parameter-name">repeatCount</span></span></li>
+</ol>)
+    </section>
+
+    
+<section class="desc markdown">
+  <p>Creates an animation based on multiple keyframe tracks.</p>
+<p>Allows combining multiple property animations (e.g. scale and opacity)
+into a single animation that plays them simultaneously.</p>
+<ul>
+<li>
+<p><code>tracks</code> List of keyframe tracks for the animation. Must not be empty.</p>
+</li>
+<li>
+<p><code>repeatCount</code> Number of times to play the animation.
+0 means repeat infinitely, 1 means play once, N means play N times.
+Negative values are treated as 1.
+The duration of one iteration is determined by the longest track.
+Shorter tracks hold their final value until the iteration ends.
+When repeating, all tracks restart together from their first keyframe
+without interpolation from the previous iteration's last keyframe.</p>
+</li>
+</ul>
+<p>Throws <a href="../../animation/MapMarkerAnimationInstantiationException-class.html">MapMarkerAnimationInstantiationException</a>. If the list of tracks is empty or any of the specified keyframe tracks
+cannot be used to create animation of a marker.</p>
+</section>
+
+
+    
+<section class="summary source-code" id="source">
+  <h2><span>Implementation</span></h2>
+  <pre class="language-dart"><code class="language-dart">factory MapMarkerAnimation.withTracks(List&lt;MapItemKeyFrameTrack&gt; tracks, int repeatCount) =&gt; $prototype.withTracks(tracks, repeatCount);</code></pre>
+</section>
+
+
+  </div> <!-- /.main-content -->
+
+  <div id="dartdoc-sidebar-left" class="sidebar sidebar-offcanvas-left">
+    <!-- The search input and breadcrumbs below are only responsively visible at low resolutions. -->
+<header id="header-search-sidebar" class="hidden-l">
+  <form class="search-sidebar" role="search">
+    <input type="text" id="search-sidebar" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+</header>
+
+<ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
+    <li><a href="../../index.html">here_sdk</a></li>
+    <li><a href="../../animation/animation-library.html">animation</a></li>
+    <li><a href="../../animation/MapMarkerAnimation-class.html">MapMarkerAnimation</a></li>
+    <li class="self-crumb">MapMarkerAnimation.withTracks factory constructor</li>
+</ol>
+
+
+    <h5>MapMarkerAnimation class</h5>
+    <div id="dartdoc-sidebar-left-content"></div>
+  </div><!--/.sidebar-offcanvas-left-->
+
+  <div id="dartdoc-sidebar-right" class="sidebar sidebar-offcanvas-right">
+  </div><!--/.sidebar-offcanvas-->
+
+</main>
+
+<footer>
+  <span class="no-break">
+    here_sdk
+      4.28.2
+  </span>
+
+  
+</footer>
+
+
+
+<script src="../../static-assets/highlight.pack.js?v1"></script>
+<script src="../../static-assets/docs.dart.js"></script>
+
+
+
+</body>
+
+</html>
+

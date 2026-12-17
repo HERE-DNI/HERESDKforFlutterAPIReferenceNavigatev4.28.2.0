@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
+  <meta name="description" content="API docs for the getInstalledRegions method from the MapDownloader class, for the Dart programming language.">
+  <title>getInstalledRegions method - MapDownloader class - maploader library - Dart API</title>
+
+
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  
+  <link rel="stylesheet" href="../../static-assets/github.css?v1">
+  <link rel="stylesheet" href="../../static-assets/styles.css?v1">
+  <link rel="icon" href="../../static-assets/favicon.png?v1">
+
+  
+</head>
+
+
+<body data-base-href="../../" data-using-base-href="false" class="light-theme">
+
+<div id="overlay-under-drawer"></div>
+
+<header id="title">
+  <span id="sidenav-left-toggle" class="material-symbols-outlined" role="button" tabindex="0">menu</span>
+  <ol class="breadcrumbs gt-separated dark hidden-xs">
+    <li><a href="../../index.html">here_sdk</a></li>
+    <li><a href="../../maploader/maploader-library.html">maploader.dart</a></li>
+    <li><a href="../../maploader/MapDownloader-class.html">MapDownloader</a></li>
+    <li class="self-crumb">getInstalledRegions abstract method</li>
+  </ol>
+  <div class="self-name">getInstalledRegions</div>
+  <form class="search navbar-right" role="search">
+    <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+  <div class="toggle" id="theme-button" title="Toggle brightness">
+    <label for="theme">
+      <input type="checkbox" id="theme" value="light-theme">
+      <span id="dark-theme-button" class="material-symbols-outlined">
+        dark_mode
+      </span>
+      <span id="light-theme-button" class="material-symbols-outlined">
+        light_mode
+      </span>
+    </label>
+  </div>
+</header>
+<main>
+
+<div
+    id="dartdoc-main-content"
+    class="main-content"
+    data-above-sidebar="maploader&#47;MapDownloader-class-sidebar.html"
+    data-below-sidebar="">
+    <div>
+<h1><span class="kind-method">getInstalledRegions</span> abstract method 
+</h1></div>
+
+    <section class="multi-line-signature">
+      
+
+<span class="returntype">List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../../maploader/InstalledRegion-class.html">InstalledRegion</a></span>&gt;</span></span>
+<span class="name ">getInstalledRegions</span>(<wbr>)
+
+      
+
+    </section>
+    
+<section class="desc markdown">
+  <p>Method to get a list of map regions that are currently installed on the device.</p>
+<p>Throws if it's not possible to return list of installed regions.
+Returned list contains:</p>
+<ul>
+<li>successfully downloaded regions, indicated by <a href="../../maploader/InstalledRegionStatus.html">InstalledRegionStatus.installed</a> in <a href="../../maploader/InstalledRegion/status.html">InstalledRegion.status</a>;</li>
+<li>regions, that are in the download process, indicated by <a href="../../maploader/InstalledRegionStatus.html">InstalledRegionStatus.pending</a> in <a href="../../maploader/InstalledRegion/status.html">InstalledRegion.status</a>;</li>
+<li>regions, which were failed to be downloaded, indicated by <a href="../../maploader/InstalledRegionStatus.html">InstalledRegionStatus.pending</a> in <a href="../../maploader/InstalledRegion/status.html">InstalledRegion.status</a>.
+Note: precise Japan content is stored in separate catalog on the HERE platform, and when corresponding region is downloaded, then the status of siblings and parent regions is
+set to the <a href="../../maploader/InstalledRegionStatus.html">InstalledRegionStatus.pending</a> in <a href="../../maploader/InstalledRegion/status.html">InstalledRegion.status</a>. Precise Japan content is available as an additional offering, please contact sales team for more information.</li>
+</ul>
+<p>Returns <code>List&lt;InstalledRegion&gt;</code>. List of IDs of regions that are installed on the device</p>
+<p>Throws <a href="../../maploader/MapLoaderExceptionException-class.html">MapLoaderExceptionException</a>. Specifies reason, why list of installed regions is not returned.</p>
+</section>
+
+
+    
+<section class="summary source-code" id="source">
+  <h2><span>Implementation</span></h2>
+  <pre class="language-dart"><code class="language-dart">List&lt;InstalledRegion&gt; getInstalledRegions();</code></pre>
+</section>
+
+
+  </div> <!-- /.main-content -->
+
+  <div id="dartdoc-sidebar-left" class="sidebar sidebar-offcanvas-left">
+    <!-- The search input and breadcrumbs below are only responsively visible at low resolutions. -->
+<header id="header-search-sidebar" class="hidden-l">
+  <form class="search-sidebar" role="search">
+    <input type="text" id="search-sidebar" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+</header>
+
+<ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
+    <li><a href="../../index.html">here_sdk</a></li>
+    <li><a href="../../maploader/maploader-library.html">maploader</a></li>
+    <li><a href="../../maploader/MapDownloader-class.html">MapDownloader</a></li>
+    <li class="self-crumb">getInstalledRegions abstract method</li>
+</ol>
+
+
+    <h5>MapDownloader class</h5>
+    <div id="dartdoc-sidebar-left-content"></div>
+  </div><!--/.sidebar-offcanvas-->
+
+  <div id="dartdoc-sidebar-right" class="sidebar sidebar-offcanvas-right">
+</div><!--/.sidebar-offcanvas-->
+
+</main>
+
+<footer>
+  <span class="no-break">
+    here_sdk
+      4.28.2
+  </span>
+
+  
+</footer>
+
+
+
+<script src="../../static-assets/highlight.pack.js?v1"></script>
+<script src="../../static-assets/docs.dart.js"></script>
+
+
+
+</body>
+
+</html>
+

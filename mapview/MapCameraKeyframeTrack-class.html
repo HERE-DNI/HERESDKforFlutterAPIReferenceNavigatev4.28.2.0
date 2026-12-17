@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
+  <meta name="description" content="API docs for the MapCameraKeyframeTrack class from the mapview library, for the Dart programming language.">
+  <title>MapCameraKeyframeTrack class - mapview library - Dart API</title>
+
+
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  
+  <link rel="stylesheet" href="../static-assets/github.css?v1">
+  <link rel="stylesheet" href="../static-assets/styles.css?v1">
+  <link rel="icon" href="../static-assets/favicon.png?v1">
+
+  
+</head>
+
+
+<body data-base-href="../" data-using-base-href="false" class="light-theme">
+
+<div id="overlay-under-drawer"></div>
+
+<header id="title">
+  <span id="sidenav-left-toggle" class="material-symbols-outlined" role="button" tabindex="0">menu</span>
+  <ol class="breadcrumbs gt-separated dark hidden-xs">
+    <li><a href="../index.html">here_sdk</a></li>
+    <li><a href="../mapview/mapview-library.html">mapview.dart</a></li>
+    <li class="self-crumb">MapCameraKeyframeTrack class</li>
+  </ol>
+  <div class="self-name">MapCameraKeyframeTrack</div>
+  <form class="search navbar-right" role="search">
+    <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+  <div class="toggle" id="theme-button" title="Toggle brightness">
+    <label for="theme">
+      <input type="checkbox" id="theme" value="light-theme">
+      <span id="dark-theme-button" class="material-symbols-outlined">
+        dark_mode
+      </span>
+      <span id="light-theme-button" class="material-symbols-outlined">
+        light_mode
+      </span>
+    </label>
+  </div>
+</header>
+<main>
+
+<div
+    id="dartdoc-main-content"
+    class="main-content"
+    data-above-sidebar="mapview&#47;mapview-library-sidebar.html"
+    data-below-sidebar="mapview&#47;MapCameraKeyframeTrack-class-sidebar.html">
+    <div>
+<h1><span class="kind-class">MapCameraKeyframeTrack</span> class 
+    <a href="https://dart.dev/language/class-modifiers#abstract" class="feature feature-abstract" title="This type can not be directly constructed.">abstract</a>
+ 
+</h1></div>
+
+    
+<section class="desc markdown">
+  <p>Stores keyframes for interpolation of a camera property using a specific easing function
+and interpolation mode.</p>
+<p>Can only hold keyframes of a single type.</p>
+</section>
+
+
+
+    
+  <section class="summary offset-anchor" id="constructors">
+    <h2>Constructors</h2>
+
+    <dl class="constructor-summary-list">
+        <dt id="MapCameraKeyframeTrack" class="callable">
+          <span class="name"><a href="../mapview/MapCameraKeyframeTrack/MapCameraKeyframeTrack.html">MapCameraKeyframeTrack</a></span><span class="signature">()</span>
+        </dt>
+        <dd>
+          
+        </dd>
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor"
+      id="instance-properties">
+    <h2>Properties</h2>
+    <dl class="properties">
+        <dt id="hashCode" class="property inherited">
+  <span class="name"><a href="../mapview/MapCameraKeyframeTrack/hashCode.html">hashCode</a></span>
+  <span class="signature">&#8594; int</span>
+  
+
+</dt>
+<dd class="inherited">
+  The hash code for this object.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="interpolationMode" class="property">
+  <span class="name"><a href="../mapview/MapCameraKeyframeTrack/interpolationMode.html">interpolationMode</a></span>
+  <span class="signature">&#8594; <a href="../animation/KeyframeInterpolationMode.html">KeyframeInterpolationMode</a></span>
+  
+
+</dt>
+<dd>
+  Interpolation mode affects the shape of the spline going through all keyframes.
+Gets the interpolation mode for the between key frames in the track.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="runtimeType" class="property inherited">
+  <span class="name"><a href="../mapview/MapCameraKeyframeTrack/runtimeType.html">runtimeType</a></span>
+  <span class="signature">&#8594; Type</span>
+  
+
+</dt>
+<dd class="inherited">
+  A representation of the runtime type of the object.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor"
+      id="instance-methods">
+    <h2>Methods</h2>
+    <dl class="callables">
+        <dt id="getAnchor2DKeyframes" class="callable">
+  <span class="name"><a href="../mapview/MapCameraKeyframeTrack/getAnchor2DKeyframes.html">getAnchor2DKeyframes</a></span><span class="signature">(<wbr>)
+    <span class="returntype parameter">&#8594; List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../animation/Anchor2DKeyframe-class.html">Anchor2DKeyframe</a></span>&gt;</span>?</span>
+  </span>
+  
+
+</dt>
+<dd>
+  Returns <code>List&lt;Anchor2DKeyframe&gt;?</code>. a copy of the anchor 2d keyframes or nothing if this is not an anchor 2d keyframe track.
+  
+
+</dd>
+
+        <dt id="getGeoCoordinatesKeyframes" class="callable">
+  <span class="name"><a href="../mapview/MapCameraKeyframeTrack/getGeoCoordinatesKeyframes.html">getGeoCoordinatesKeyframes</a></span><span class="signature">(<wbr>)
+    <span class="returntype parameter">&#8594; List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../animation/GeoCoordinatesKeyframe-class.html">GeoCoordinatesKeyframe</a></span>&gt;</span>?</span>
+  </span>
+  
+
+</dt>
+<dd>
+  Returns <code>List&lt;GeoCoordinatesKeyframe&gt;?</code>. a copy of the geo coordinates keyframes or nothing if this is not a geo coordinates keyframe track.
+  
+
+</dd>
+
+        <dt id="getGeoOrientationKeyframes" class="callable">
+  <span class="name"><a href="../mapview/MapCameraKeyframeTrack/getGeoOrientationKeyframes.html">getGeoOrientationKeyframes</a></span><span class="signature">(<wbr>)
+    <span class="returntype parameter">&#8594; List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../animation/GeoOrientationKeyframe-class.html">GeoOrientationKeyframe</a></span>&gt;</span>?</span>
+  </span>
+  
+
+</dt>
+<dd>
+  Returns <code>List&lt;GeoOrientationKeyframe&gt;?</code>. a copy of the geo orientation keyframes or nothing if this is not a geo orientation keyframe track.
+  
+
+</dd>
+
+        <dt id="getPoint2DKeyframes" class="callable">
+  <span class="name"><a href="../mapview/MapCameraKeyframeTrack/getPoint2DKeyframes.html">getPoint2DKeyframes</a></span><span class="signature">(<wbr>)
+    <span class="returntype parameter">&#8594; List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../animation/Point2DKeyframe-class.html">Point2DKeyframe</a></span>&gt;</span>?</span>
+  </span>
+  
+
+</dt>
+<dd>
+  Returns <code>List&lt;Point2DKeyframe&gt;?</code>. a copy of the point 2d keyframes or nothing if this is not a point 2d keyframe track.
+  
+
+</dd>
+
+        <dt id="getScalarKeyframes" class="callable">
+  <span class="name"><a href="../mapview/MapCameraKeyframeTrack/getScalarKeyframes.html">getScalarKeyframes</a></span><span class="signature">(<wbr>)
+    <span class="returntype parameter">&#8594; List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../animation/ScalarKeyframe-class.html">ScalarKeyframe</a></span>&gt;</span>?</span>
+  </span>
+  
+
+</dt>
+<dd>
+  Returns <code>List&lt;ScalarKeyframe&gt;?</code>. a copy of the scalar keyframes or nothing if this is not a scalar keyframe track.
+  
+
+</dd>
+
+        <dt id="noSuchMethod" class="callable inherited">
+  <span class="name"><a href="../mapview/MapCameraKeyframeTrack/noSuchMethod.html">noSuchMethod</a></span><span class="signature">(<wbr><span class="parameter" id="noSuchMethod-param-invocation"><span class="type-annotation">Invocation</span> <span class="parameter-name">invocation</span></span>)
+    <span class="returntype parameter">&#8594; dynamic</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  Invoked when a nonexistent method or property is accessed.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="toString" class="callable inherited">
+  <span class="name"><a href="../mapview/MapCameraKeyframeTrack/toString.html">toString</a></span><span class="signature">(<wbr>)
+    <span class="returntype parameter">&#8594; String</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  A string representation of this object.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor inherited"
+      id="operators">
+    <h2>Operators</h2>
+    <dl class="callables">
+        <dt id="operator ==" class="callable inherited">
+  <span class="name"><a href="../mapview/MapCameraKeyframeTrack/operator_equals.html">operator ==</a></span><span class="signature">(<wbr><span class="parameter" id="==-param-other"><span class="type-annotation">Object</span> <span class="parameter-name">other</span></span>)
+    <span class="returntype parameter">&#8594; bool</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  The equality operator.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+    
+  <section class="summary offset-anchor" id="static-methods">
+    <h2>Static Methods</h2>
+    <dl class="callables">
+        <dt id="fieldOfViewWithEasing" class="callable">
+  <span class="name"><a href="../mapview/MapCameraKeyframeTrack/fieldOfViewWithEasing.html">fieldOfViewWithEasing</a></span><span class="signature">(<wbr><span class="parameter" id="fieldOfViewWithEasing-param-keyframes"><span class="type-annotation">List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../animation/ScalarKeyframe-class.html">ScalarKeyframe</a></span>&gt;</span></span> <span class="parameter-name">keyframes</span>, </span><span class="parameter" id="fieldOfViewWithEasing-param-easing"><span class="type-annotation"><a href="../animation/Easing-class.html">Easing</a></span> <span class="parameter-name">easing</span>, </span><span class="parameter" id="fieldOfViewWithEasing-param-interpolationMode"><span class="type-annotation"><a href="../animation/KeyframeInterpolationMode.html">KeyframeInterpolationMode</a></span> <span class="parameter-name">interpolationMode</span></span>)
+    <span class="returntype parameter">&#8594; <a href="../mapview/MapCameraKeyframeTrack-class.html">MapCameraKeyframeTrack</a></span>
+  </span>
+  
+
+</dt>
+<dd>
+  Creates a map camera field-of-view keyframe track.
+  
+
+</dd>
+
+        <dt id="lookAtDistanceWithKind" class="callable">
+  <span class="name"><a href="../mapview/MapCameraKeyframeTrack/lookAtDistanceWithKind.html">lookAtDistanceWithKind</a></span><span class="signature">(<wbr><span class="parameter" id="lookAtDistanceWithKind-param-distanceKind"><span class="type-annotation"><a href="../mapview/MapMeasureKind.html">MapMeasureKind</a></span> <span class="parameter-name">distanceKind</span>, </span><span class="parameter" id="lookAtDistanceWithKind-param-keyframes"><span class="type-annotation">List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../animation/ScalarKeyframe-class.html">ScalarKeyframe</a></span>&gt;</span></span> <span class="parameter-name">keyframes</span>, </span><span class="parameter" id="lookAtDistanceWithKind-param-easing"><span class="type-annotation"><a href="../animation/Easing-class.html">Easing</a></span> <span class="parameter-name">easing</span>, </span><span class="parameter" id="lookAtDistanceWithKind-param-interpolationMode"><span class="type-annotation"><a href="../animation/KeyframeInterpolationMode.html">KeyframeInterpolationMode</a></span> <span class="parameter-name">interpolationMode</span></span>)
+    <span class="returntype parameter">&#8594; <a href="../mapview/MapCameraKeyframeTrack-class.html">MapCameraKeyframeTrack</a></span>
+  </span>
+  
+
+</dt>
+<dd>
+  Creates a map camera look-at distance keyframe track.
+  
+
+</dd>
+
+        <dt id="lookAtOrientationWithEasing" class="callable">
+  <span class="name"><a href="../mapview/MapCameraKeyframeTrack/lookAtOrientationWithEasing.html">lookAtOrientationWithEasing</a></span><span class="signature">(<wbr><span class="parameter" id="lookAtOrientationWithEasing-param-keyframes"><span class="type-annotation">List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../animation/GeoOrientationKeyframe-class.html">GeoOrientationKeyframe</a></span>&gt;</span></span> <span class="parameter-name">keyframes</span>, </span><span class="parameter" id="lookAtOrientationWithEasing-param-easing"><span class="type-annotation"><a href="../animation/Easing-class.html">Easing</a></span> <span class="parameter-name">easing</span>, </span><span class="parameter" id="lookAtOrientationWithEasing-param-interpolationMode"><span class="type-annotation"><a href="../animation/KeyframeInterpolationMode.html">KeyframeInterpolationMode</a></span> <span class="parameter-name">interpolationMode</span></span>)
+    <span class="returntype parameter">&#8594; <a href="../mapview/MapCameraKeyframeTrack-class.html">MapCameraKeyframeTrack</a></span>
+  </span>
+  
+
+</dt>
+<dd>
+  Creates a map camera look-at orientation keyframe track.
+  
+
+</dd>
+
+        <dt id="lookAtTargetWithEasing" class="callable">
+  <span class="name"><a href="../mapview/MapCameraKeyframeTrack/lookAtTargetWithEasing.html">lookAtTargetWithEasing</a></span><span class="signature">(<wbr><span class="parameter" id="lookAtTargetWithEasing-param-keyframes"><span class="type-annotation">List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../animation/GeoCoordinatesKeyframe-class.html">GeoCoordinatesKeyframe</a></span>&gt;</span></span> <span class="parameter-name">keyframes</span>, </span><span class="parameter" id="lookAtTargetWithEasing-param-easing"><span class="type-annotation"><a href="../animation/Easing-class.html">Easing</a></span> <span class="parameter-name">easing</span>, </span><span class="parameter" id="lookAtTargetWithEasing-param-interpolationMode"><span class="type-annotation"><a href="../animation/KeyframeInterpolationMode.html">KeyframeInterpolationMode</a></span> <span class="parameter-name">interpolationMode</span></span>)
+    <span class="returntype parameter">&#8594; <a href="../mapview/MapCameraKeyframeTrack-class.html">MapCameraKeyframeTrack</a></span>
+  </span>
+  
+
+</dt>
+<dd>
+  Creates a map camera look-at target keyframe track.
+  
+
+</dd>
+
+        <dt id="normalizedPrincipalPointWithEasing" class="callable">
+  <span class="name"><a href="../mapview/MapCameraKeyframeTrack/normalizedPrincipalPointWithEasing.html">normalizedPrincipalPointWithEasing</a></span><span class="signature">(<wbr><span class="parameter" id="normalizedPrincipalPointWithEasing-param-keyframes"><span class="type-annotation">List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../animation/Anchor2DKeyframe-class.html">Anchor2DKeyframe</a></span>&gt;</span></span> <span class="parameter-name">keyframes</span>, </span><span class="parameter" id="normalizedPrincipalPointWithEasing-param-easing"><span class="type-annotation"><a href="../animation/Easing-class.html">Easing</a></span> <span class="parameter-name">easing</span>, </span><span class="parameter" id="normalizedPrincipalPointWithEasing-param-interpolationMode"><span class="type-annotation"><a href="../animation/KeyframeInterpolationMode.html">KeyframeInterpolationMode</a></span> <span class="parameter-name">interpolationMode</span></span>)
+    <span class="returntype parameter">&#8594; <a href="../mapview/MapCameraKeyframeTrack-class.html">MapCameraKeyframeTrack</a></span>
+  </span>
+  
+
+</dt>
+<dd>
+  Creates a map camera principal point keyframe track.
+  
+
+</dd>
+
+        <dt id="principalPointWithEasing" class="callable">
+  <span class="name"><a href="../mapview/MapCameraKeyframeTrack/principalPointWithEasing.html">principalPointWithEasing</a></span><span class="signature">(<wbr><span class="parameter" id="principalPointWithEasing-param-keyframes"><span class="type-annotation">List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../animation/Point2DKeyframe-class.html">Point2DKeyframe</a></span>&gt;</span></span> <span class="parameter-name">keyframes</span>, </span><span class="parameter" id="principalPointWithEasing-param-easing"><span class="type-annotation"><a href="../animation/Easing-class.html">Easing</a></span> <span class="parameter-name">easing</span>, </span><span class="parameter" id="principalPointWithEasing-param-interpolationMode"><span class="type-annotation"><a href="../animation/KeyframeInterpolationMode.html">KeyframeInterpolationMode</a></span> <span class="parameter-name">interpolationMode</span></span>)
+    <span class="returntype parameter">&#8594; <a href="../mapview/MapCameraKeyframeTrack-class.html">MapCameraKeyframeTrack</a></span>
+  </span>
+  
+
+</dt>
+<dd>
+  Creates a map camera principal point keyframe track.
+  
+
+</dd>
+
+    </dl>
+  </section>
+    
+
+
+  </div> <!-- /.main-content -->
+
+  <div id="dartdoc-sidebar-left" class="sidebar sidebar-offcanvas-left">
+    <!-- The search input and breadcrumbs below are only responsively visible at low resolutions. -->
+<header id="header-search-sidebar" class="hidden-l">
+  <form class="search-sidebar" role="search">
+    <input type="text" id="search-sidebar" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+</header>
+
+<ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
+    <li><a href="../index.html">here_sdk</a></li>
+    <li><a href="../mapview/mapview-library.html">mapview</a></li>
+    <li class="self-crumb">MapCameraKeyframeTrack class</li>
+</ol>
+
+
+    <h5>mapview library</h5>
+    <div id="dartdoc-sidebar-left-content"></div>
+  </div>
+
+  <div id="dartdoc-sidebar-right" class="sidebar sidebar-offcanvas-right">
+  </div><!--/.sidebar-offcanvas-->
+
+</main>
+
+<footer>
+  <span class="no-break">
+    here_sdk
+      4.28.2
+  </span>
+
+  
+</footer>
+
+
+
+<script src="../static-assets/highlight.pack.js?v1"></script>
+<script src="../static-assets/docs.dart.js"></script>
+
+
+
+</body>
+
+</html>
+

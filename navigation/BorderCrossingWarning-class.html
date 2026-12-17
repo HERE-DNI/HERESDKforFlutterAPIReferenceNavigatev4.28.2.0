@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
+  <meta name="description" content="API docs for the BorderCrossingWarning class from the navigation library, for the Dart programming language.">
+  <title>BorderCrossingWarning class - navigation library - Dart API</title>
+
+
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  
+  <link rel="stylesheet" href="../static-assets/github.css?v1">
+  <link rel="stylesheet" href="../static-assets/styles.css?v1">
+  <link rel="icon" href="../static-assets/favicon.png?v1">
+
+  
+</head>
+
+
+<body data-base-href="../" data-using-base-href="false" class="light-theme">
+
+<div id="overlay-under-drawer"></div>
+
+<header id="title">
+  <span id="sidenav-left-toggle" class="material-symbols-outlined" role="button" tabindex="0">menu</span>
+  <ol class="breadcrumbs gt-separated dark hidden-xs">
+    <li><a href="../index.html">here_sdk</a></li>
+    <li><a href="../navigation/navigation-library.html">navigation.dart</a></li>
+    <li class="self-crumb">BorderCrossingWarning class</li>
+  </ol>
+  <div class="self-name">BorderCrossingWarning</div>
+  <form class="search navbar-right" role="search">
+    <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+  <div class="toggle" id="theme-button" title="Toggle brightness">
+    <label for="theme">
+      <input type="checkbox" id="theme" value="light-theme">
+      <span id="dark-theme-button" class="material-symbols-outlined">
+        dark_mode
+      </span>
+      <span id="light-theme-button" class="material-symbols-outlined">
+        light_mode
+      </span>
+    </label>
+  </div>
+</header>
+<main>
+
+<div
+    id="dartdoc-main-content"
+    class="main-content"
+    data-above-sidebar="navigation&#47;navigation-library-sidebar.html"
+    data-below-sidebar="navigation&#47;BorderCrossingWarning-class-sidebar.html">
+    <div>
+<h1><span class="kind-class">BorderCrossingWarning</span> class 
+ 
+</h1></div>
+
+    
+<section class="desc markdown">
+  <p>A border crossing.</p>
+<p>The main field describing the border crossing is <code>BorderCrossingWarning.type</code> specifying whether the border crossing
+is given for a country border or a state border. The <code>BorderCrossingWarning.type</code> must be known.
+The country and state codes are contained in <code>BorderCrossingWarning.administrativeRules</code> along with other information such as speed
+limits, u-turn regulations or pre-trip planning information contained by the <a href="../mapdata/AdministrativeRules-class.html">AdministrativeRules</a>.</p>
+<p>Use <code>BorderCrossingWarningListener</code> to get notifications about upcoming country or state border crossings.</p>
+</section>
+
+
+
+    
+  <section class="summary offset-anchor" id="constructors">
+    <h2>Constructors</h2>
+
+    <dl class="constructor-summary-list">
+        <dt id="BorderCrossingWarning" class="callable">
+          <span class="name"><a class="deprecated" href="../navigation/BorderCrossingWarning/BorderCrossingWarning.html">BorderCrossingWarning</a></span><span class="signature">(<span class="parameter" id="-param-id"><span class="type-annotation">int</span> <span class="parameter-name">id</span>, </span><span class="parameter" id="-param-distanceToBorderCrossingInMeters"><span class="type-annotation">double</span> <span class="parameter-name">distanceToBorderCrossingInMeters</span>, </span><span class="parameter" id="-param-type"><span class="type-annotation"><a href="../navigation/BorderCrossingType.html">BorderCrossingType</a></span> <span class="parameter-name">type</span>, </span><span class="parameter" id="-param-administrativeRules"><span class="type-annotation"><a href="../mapdata/AdministrativeRules-class.html">AdministrativeRules</a></span> <span class="parameter-name">administrativeRules</span>, </span><span class="parameter" id="-param-distanceType"><span class="type-annotation"><a class="deprecated" href="../navigation/DistanceType.html">DistanceType</a></span> <span class="parameter-name">distanceType</span>, </span><span class="parameter" id="-param-commercialVehicleRegulations"><span class="type-annotation"><a href="../mapdata/AdministrativeCommercialVehicleRules-class.html">AdministrativeCommercialVehicleRules</a>?</span> <span class="parameter-name">commercialVehicleRegulations</span></span>)</span>
+        </dt>
+        <dd>
+          Creates a new instance.
+        </dd>
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor"
+      id="instance-properties">
+    <h2>Properties</h2>
+    <dl class="properties">
+        <dt id="administrativeRules" class="property">
+  <span class="name"><a href="../navigation/BorderCrossingWarning/administrativeRules.html">administrativeRules</a></span>
+  <span class="signature">&#8596; <a href="../mapdata/AdministrativeRules-class.html">AdministrativeRules</a></span>
+  
+
+</dt>
+<dd>
+  The administrative rules for the country or state after the border crossing. It contains information regarding
+rules such as driving side, speed limits, various sticker requirements, toll costs and others.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="commercialVehicleRegulations" class="property">
+  <span class="name"><a href="../navigation/BorderCrossingWarning/commercialVehicleRegulations.html">commercialVehicleRegulations</a></span>
+  <span class="signature">&#8596; <a href="../mapdata/AdministrativeCommercialVehicleRules-class.html">AdministrativeCommercialVehicleRules</a>?</span>
+  
+
+</dt>
+<dd>
+  Commercial vehicle regulations for the administrative region after the border crossing.
+Contains access restrictions, speed limits, and drive/rest rules applicable to commercial vehicles.
+This field is only populated when crossing into a region with specific commercial vehicle regulations.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="distanceToBorderCrossingInMeters" class="property">
+  <span class="name"><a class="deprecated" href="../navigation/BorderCrossingWarning/distanceToBorderCrossingInMeters.html">distanceToBorderCrossingInMeters</a></span>
+  <span class="signature">&#8596; double</span>
+  
+
+</dt>
+<dd>
+  Distance to the border crossing in meters.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="distanceType" class="property">
+  <span class="name"><a class="deprecated" href="../navigation/BorderCrossingWarning/distanceType.html">distanceType</a></span>
+  <span class="signature">&#8596; <a class="deprecated" href="../navigation/DistanceType.html">DistanceType</a></span>
+  
+
+</dt>
+<dd>
+  The distance type for the warning, e.g. a warning for a new border crossing ahead or a warning for
+passing a border crossing. Since the border crossing warning is given relative to a single position on
+the route, <a href="../navigation/DistanceType.html">DistanceType.reached</a> will never be given for this warning.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="hashCode" class="property">
+  <span class="name"><a href="../navigation/BorderCrossingWarning/hashCode.html">hashCode</a></span>
+  <span class="signature">&#8594; int</span>
+  
+
+</dt>
+<dd>
+  The hash code for this object.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="id" class="property">
+  <span class="name"><a href="../navigation/BorderCrossingWarning/id.html">id</a></span>
+  <span class="signature">&#8596; int</span>
+  
+
+</dt>
+<dd>
+  Unique identifier for this specific border crossing warning instance.
+Each warning type (truck restrictions, speed warnings, etc.) maintains its own independent ID namespace.
+Use this ID to track, update, or dismiss individual warning instances of this type.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="runtimeType" class="property inherited">
+  <span class="name"><a href="../navigation/BorderCrossingWarning/runtimeType.html">runtimeType</a></span>
+  <span class="signature">&#8594; Type</span>
+  
+
+</dt>
+<dd class="inherited">
+  A representation of the runtime type of the object.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="type" class="property">
+  <span class="name"><a href="../navigation/BorderCrossingWarning/type.html">type</a></span>
+  <span class="signature">&#8596; <a href="../navigation/BorderCrossingType.html">BorderCrossingType</a></span>
+  
+
+</dt>
+<dd>
+  Type of border crossing.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor inherited"
+      id="instance-methods">
+    <h2>Methods</h2>
+    <dl class="callables">
+        <dt id="noSuchMethod" class="callable inherited">
+  <span class="name"><a href="../navigation/BorderCrossingWarning/noSuchMethod.html">noSuchMethod</a></span><span class="signature">(<wbr><span class="parameter" id="noSuchMethod-param-invocation"><span class="type-annotation">Invocation</span> <span class="parameter-name">invocation</span></span>)
+    <span class="returntype parameter">&#8594; dynamic</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  Invoked when a nonexistent method or property is accessed.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="toString" class="callable inherited">
+  <span class="name"><a href="../navigation/BorderCrossingWarning/toString.html">toString</a></span><span class="signature">(<wbr>)
+    <span class="returntype parameter">&#8594; String</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  A string representation of this object.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor"
+      id="operators">
+    <h2>Operators</h2>
+    <dl class="callables">
+        <dt id="operator ==" class="callable">
+  <span class="name"><a href="../navigation/BorderCrossingWarning/operator_equals.html">operator ==</a></span><span class="signature">(<wbr><span class="parameter" id="==-param-other"><span class="type-annotation">Object</span> <span class="parameter-name">other</span></span>)
+    <span class="returntype parameter">&#8594; bool</span>
+  </span>
+  
+
+</dt>
+<dd>
+  The equality operator.
+  
+
+</dd>
+
+    </dl>
+  </section>
+    
+    
+    
+
+
+  </div> <!-- /.main-content -->
+
+  <div id="dartdoc-sidebar-left" class="sidebar sidebar-offcanvas-left">
+    <!-- The search input and breadcrumbs below are only responsively visible at low resolutions. -->
+<header id="header-search-sidebar" class="hidden-l">
+  <form class="search-sidebar" role="search">
+    <input type="text" id="search-sidebar" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+</header>
+
+<ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
+    <li><a href="../index.html">here_sdk</a></li>
+    <li><a href="../navigation/navigation-library.html">navigation</a></li>
+    <li class="self-crumb">BorderCrossingWarning class</li>
+</ol>
+
+
+    <h5>navigation library</h5>
+    <div id="dartdoc-sidebar-left-content"></div>
+  </div>
+
+  <div id="dartdoc-sidebar-right" class="sidebar sidebar-offcanvas-right">
+  </div><!--/.sidebar-offcanvas-->
+
+</main>
+
+<footer>
+  <span class="no-break">
+    here_sdk
+      4.28.2
+  </span>
+
+  
+</footer>
+
+
+
+<script src="../static-assets/highlight.pack.js?v1"></script>
+<script src="../static-assets/docs.dart.js"></script>
+
+
+
+</body>
+
+</html>
+

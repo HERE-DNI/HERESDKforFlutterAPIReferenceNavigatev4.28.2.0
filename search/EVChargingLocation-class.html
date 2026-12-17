@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
+  <meta name="description" content="API docs for the EVChargingLocation class from the search library, for the Dart programming language.">
+  <title>EVChargingLocation class - search library - Dart API</title>
+
+
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  
+  <link rel="stylesheet" href="../static-assets/github.css?v1">
+  <link rel="stylesheet" href="../static-assets/styles.css?v1">
+  <link rel="icon" href="../static-assets/favicon.png?v1">
+
+  
+</head>
+
+
+<body data-base-href="../" data-using-base-href="false" class="light-theme">
+
+<div id="overlay-under-drawer"></div>
+
+<header id="title">
+  <span id="sidenav-left-toggle" class="material-symbols-outlined" role="button" tabindex="0">menu</span>
+  <ol class="breadcrumbs gt-separated dark hidden-xs">
+    <li><a href="../index.html">here_sdk</a></li>
+    <li><a href="../search/search-library.html">search.dart</a></li>
+    <li class="self-crumb">EVChargingLocation class</li>
+  </ol>
+  <div class="self-name">EVChargingLocation</div>
+  <form class="search navbar-right" role="search">
+    <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+  <div class="toggle" id="theme-button" title="Toggle brightness">
+    <label for="theme">
+      <input type="checkbox" id="theme" value="light-theme">
+      <span id="dark-theme-button" class="material-symbols-outlined">
+        dark_mode
+      </span>
+      <span id="light-theme-button" class="material-symbols-outlined">
+        light_mode
+      </span>
+    </label>
+  </div>
+</header>
+<main>
+
+<div
+    id="dartdoc-main-content"
+    class="main-content"
+    data-above-sidebar="search&#47;search-library-sidebar.html"
+    data-below-sidebar="search&#47;EVChargingLocation-class-sidebar.html">
+    <div>
+<h1><span class="kind-class">EVChargingLocation</span> class 
+    <a href="https://dart.dev/language/class-modifiers#abstract" class="feature feature-abstract" title="This type can not be directly constructed.">abstract</a>
+ 
+</h1></div>
+
+    
+<section class="desc markdown">
+  <p>An electric vehicle (EV) charging location.</p>
+<p>The semantics generally follow the OCPI 2.2.1 standard.</p>
+<p>Known EV-specific acronyms:</p>
+<ul>
+<li>EV: Electric Vehicle</li>
+<li>OCPI: Open Charge Point Interface (a standard with a rather wide adoption worldwide, <a href="https://evroaming.org/">https://evroaming.org/</a>)</li>
+<li>CPO: Charge Point Operator (company that runs the EV charging location)</li>
+<li>eMSP: e-Mobility Service Provider (customer-facing company)</li>
+<li>EVSE: Electric Vehicle Supply Equipment (the actual charger that can charge one car at a time)</li>
+</ul>
+<p>A charging location includes a collection of one or more EV supply equipment (EVSE) instances.
+Typically, the charging location is the exact location of the group of EVSEs,
+simplified to a single point, but it can also be the entrance of a parking structure
+which contains these EVSEs.
+Each EVSE supports more precise position, where applicable.</p>
+<p><strong>Note:</strong> This is a <strong>beta</strong> release of this feature and may contain bugs or exhibit unexpected behaviour. Related APIs are subject to change without a deprecation process.</p>
+</section>
+
+
+
+    
+  <section class="summary offset-anchor" id="constructors">
+    <h2>Constructors</h2>
+
+    <dl class="constructor-summary-list">
+        <dt id="EVChargingLocation" class="callable">
+          <span class="name"><a href="../search/EVChargingLocation/EVChargingLocation.html">EVChargingLocation</a></span><span class="signature">()</span>
+        </dt>
+        <dd>
+          
+        </dd>
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor"
+      id="instance-properties">
+    <h2>Properties</h2>
+    <dl class="properties">
+        <dt id="connectorGroups" class="property">
+  <span class="name"><a href="../search/EVChargingLocation/connectorGroups.html">connectorGroups</a></span>
+  <span class="signature">&#8594; List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../search/EVChargingConnectorGroup-class.html">EVChargingConnectorGroup</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  Connector groups for the location.
+Provides an overview of the charging connectors in the location by type and power.
+Available only if <code>EVChargingLocationFeature.CONNECTOR_GROUPS</code> is included in
+<code>EVSearchOptions.additional_features</code>, otherwise empty.
+Gets the connector groups for the location.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="cpoID" class="property">
+  <span class="name"><a href="../search/EVChargingLocation/cpoID.html">cpoID</a></span>
+  <span class="signature">&#8594; String?</span>
+  
+
+</dt>
+<dd>
+  CPO's own ID for the location.
+This ID may be relevant for some clients to map the charging location data to their own
+or 3rd party systems.
+Available only if <code>EVChargingLocationFeature.LOCATION_INFO</code> is included in
+<code>EVSearchOptions.additional_features</code>, otherwise <code>null</code>.
+Gets the CPO's own ID for the location.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="eMobilityServiceProviders" class="property">
+  <span class="name"><a href="../search/EVChargingLocation/eMobilityServiceProviders.html">eMobilityServiceProviders</a></span>
+  <span class="signature">&#8594; List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../search/EVChargingOperator-class.html">EVChargingOperator</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  eMSPs with a roaming agreement enabling access to the EV charging location.
+Available only if <code>EVChargingLocationFeature.EMSPS</code> is included in
+<code>EVSearchOptions.additional_features</code>, otherwise empty.
+Gets the list of eMSPs with a roaming agreement enabling access to the EV charging location.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="energyMix" class="property">
+  <span class="name"><a href="../search/EVChargingLocation/energyMix.html">energyMix</a></span>
+  <span class="signature">&#8594; <a href="../search/EnergyMix-class.html">EnergyMix</a>?</span>
+  
+
+</dt>
+<dd>
+  Details on the energy supplied at the charging location.
+Available only if <code>EVChargingLocationFeature.LOCATION_INFO</code> is included in
+<code>EVSearchOptions.additional_features</code>, otherwise <code>null</code>.
+Gets the details on the energy supplied at the charging location.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="evChargingOperator" class="property">
+  <span class="name"><a href="../search/EVChargingLocation/evChargingOperator.html">evChargingOperator</a></span>
+  <span class="signature">&#8594; <a href="../search/EVChargingOperator-class.html">EVChargingOperator</a>?</span>
+  
+
+</dt>
+<dd>
+  Operator of the charging point, if available.
+Gets the operator of the charging point, if available.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="evChargingSubOperator" class="property">
+  <span class="name"><a href="../search/EVChargingLocation/evChargingSubOperator.html">evChargingSubOperator</a></span>
+  <span class="signature">&#8594; <a href="../search/EVChargingOperator-class.html">EVChargingOperator</a>?</span>
+  
+
+</dt>
+<dd>
+  Suboperator of the charging point, if available.
+Gets the suboperator of the charging point, if available.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="evses" class="property">
+  <span class="name"><a href="../search/EVChargingLocation/evses.html">evses</a></span>
+  <span class="signature">&#8594; List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../search/EVSEInfo-class.html">EVSEInfo</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  List of EVSEs at the charging station.
+Available only if <code>EVChargingLocationFeature.EVSES</code> is included in
+<code>EVSearchOptions.additional_features</code>, otherwise empty.
+Gets the list of EVSEs at the charging station.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="facilityTypes" class="property">
+  <span class="name"><a href="../search/EVChargingLocation/facilityTypes.html">facilityTypes</a></span>
+  <span class="signature">&#8594; List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../search/FacilityType.html">FacilityType</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  Facilities available at the charging location, for example hotel, wifi, parking lot etc.
+Available only if <code>EVChargingLocationFeature.NEARBY</code> is included in
+<code>EVSearchOptions.additional_features</code>, otherwise empty.
+Gets the list of facilities available at the charging location, for example
+hotel, wifi, parking lot etc.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="hashCode" class="property inherited">
+  <span class="name"><a href="../search/EVChargingLocation/hashCode.html">hashCode</a></span>
+  <span class="signature">&#8594; int</span>
+  
+
+</dt>
+<dd class="inherited">
+  The hash code for this object.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="hasMoreNearbyPlaces" class="property">
+  <span class="name"><a href="../search/EVChargingLocation/hasMoreNearbyPlaces.html">hasMoreNearbyPlaces</a></span>
+  <span class="signature">&#8594; bool</span>
+  
+
+</dt>
+<dd>
+  ALPHA Boolean flag indicating whether there are additional nearby places beyond
+those included in the nearbyPlaces list. If true, it means some places were filtered
+out due to the 10-per-category limit, and clients could search for more places
+using the HERE SDK Search API's.
+Available only if <code>EVChargingLocationFeature.NEARBY</code> is included in
+<code>EVSearchOptions.additional_features</code>, otherwise false.
+Gets a boolean flag indicating whether there are additional nearby places beyond
+those included in the nearbyPlaces list.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="id" class="property">
+  <span class="name"><a href="../search/EVChargingLocation/id.html">id</a></span>
+  <span class="signature">&#8594; String</span>
+  
+
+</dt>
+<dd>
+  A unique identifier of the charging location.
+Gets the unique identifier of the charging location.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="name" class="property">
+  <span class="name"><a href="../search/EVChargingLocation/name.html">name</a></span>
+  <span class="signature">&#8594; String?</span>
+  
+
+</dt>
+<dd>
+  Display name of the charging location, if available.
+Gets the display name of the charging location, if available.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="nearbyPlaces" class="property">
+  <span class="name"><a href="../search/EVChargingLocation/nearbyPlaces.html">nearbyPlaces</a></span>
+  <span class="signature">&#8594; List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../search/NearbyPlace-class.html">NearbyPlace</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  ALPHA List of HERE Places within walking distance from the EV charging location,
+providing conveniences for the EV driver and passengers while the vehicle is charging.
+The list is populated only for DC fast charging locations and is sorted by the distance
+from the charging location, nearest first. The list is limited to a maximum of 10 places
+per category, showing the closest ones.
+Available only if <code>EVChargingLocationFeature.NEARBY</code> is included in
+<code>EVSearchOptions.additional_features</code>, otherwise empty.
+Gets the list of HERE Places within walking distance from the EV charging location,
+providing conveniences for the EV driver and passengers while the vehicle is charging.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="openingHours" class="property">
+  <span class="name"><a href="../search/EVChargingLocation/openingHours.html">openingHours</a></span>
+  <span class="signature">&#8594; <a href="../search/EVChargingOpeningHours-class.html">EVChargingOpeningHours</a>?</span>
+  
+
+</dt>
+<dd>
+  The times when the EVSEs at the charging location can be accessed for charging.
+Available only if <code>EVChargingLocationFeature.LOCATION_INFO</code> is included in
+<code>EVSearchOptions.additional_features</code>, otherwise <code>null</code>.
+Gets the times when the EVSEs at the charging location can be accessed for charging.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="parkingType" class="property">
+  <span class="name"><a href="../search/EVChargingLocation/parkingType.html">parkingType</a></span>
+  <span class="signature">&#8594; <a href="../search/ParkingType.html">ParkingType</a>?</span>
+  
+
+</dt>
+<dd>
+  The type of parking at the charging location.
+Available only if <code>EVChargingLocationFeature.LOCATION_INFO</code> is included in
+<code>EVSearchOptions.additional_features</code>, otherwise <code>null</code>.
+Gets the type of parking at the charging location.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="restrictions" class="property">
+  <span class="name"><a href="../search/EVChargingLocation/restrictions.html">restrictions</a></span>
+  <span class="signature">&#8594; List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../search/EVAccessRestrictionReason.html">EVAccessRestrictionReason</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  Reason(s) for restricted access.
+Gets the list of restrictions.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="runtimeType" class="property inherited">
+  <span class="name"><a href="../search/EVChargingLocation/runtimeType.html">runtimeType</a></span>
+  <span class="signature">&#8594; Type</span>
+  
+
+</dt>
+<dd class="inherited">
+  A representation of the runtime type of the object.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="supportedVehicles" class="property">
+  <span class="name"><a href="../search/EVChargingLocation/supportedVehicles.html">supportedVehicles</a></span>
+  <span class="signature">&#8594; List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../search/EVChargingVehicleCategory.html">EVChargingVehicleCategory</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  List of vehicle categories this charging location can support. For example, the same location
+can be suitable for charging passenger cars and motorcycles.
+There may be some further restrictions specified in other attributes, for example the available
+connector types may not be suitable for all vehicles in the supported category.
+Gets the list of vehicle categories this charging location can support. For example,
+the same location can be suitable for charging passenger cars and motorcycles.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="supportPhoneNumber" class="property">
+  <span class="name"><a href="../search/EVChargingLocation/supportPhoneNumber.html">supportPhoneNumber</a></span>
+  <span class="signature">&#8594; String?</span>
+  
+
+</dt>
+<dd>
+  The phone number that EV drivers should call when need assistance at the charge location, in E.164 format.
+Available only if <code>EVChargingLocationFeature.LOCATION_INFO</code> is included in
+<code>EVSearchOptions.additional_features</code>, otherwise <code>null</code>.
+Gets the phone number that EV drivers should call when need assistance at the charge location.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="tariffs" class="property">
+  <span class="name"><a href="../search/EVChargingLocation/tariffs.html">tariffs</a></span>
+  <span class="signature">&#8594; List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../search/EVChargingTariff-class.html">EVChargingTariff</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  List of tariffs or price plans for the connectors of the charging station.
+Tariffs are typically connector-type specific. Hence, they are always linked with connectors
+and/or connector groups, by indexes to this list.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="timeZone" class="property">
+  <span class="name"><a href="../search/EVChargingLocation/timeZone.html">timeZone</a></span>
+  <span class="signature">&#8594; String?</span>
+  
+
+</dt>
+<dd>
+  The time zone of the charging location. Based on IANA tzdata's TZ-values.
+Available only if <code>EVChargingLocationFeature.LOCATION_INFO</code> is included in
+<code>EVSearchOptions.additional_features</code>, otherwise <code>null</code>.
+Gets the time zone of the charging location. Based on IANA tzdata's TZ-values.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="truckRestrictions" class="property">
+  <span class="name"><a href="../search/EVChargingLocation/truckRestrictions.html">truckRestrictions</a></span>
+  <span class="signature">&#8594; <a href="../search/EVChargingTruckRestriction-class.html">EVChargingTruckRestriction</a>?</span>
+  
+
+</dt>
+<dd>
+  Access restrictions for trucks and light commercial vehicles.
+Restricted, only available to customers having a specific contract with HERE
+and if requested by including <code>EVChargingLocationFeature.TRUCK_RESTRICTIONS</code> in
+<code>EVSearchOptions.additional_features</code>, otherwise <code>null</code>.
+Gets the access restrictions for trucks and light commercial vehicles.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor inherited"
+      id="instance-methods">
+    <h2>Methods</h2>
+    <dl class="callables">
+        <dt id="noSuchMethod" class="callable inherited">
+  <span class="name"><a href="../search/EVChargingLocation/noSuchMethod.html">noSuchMethod</a></span><span class="signature">(<wbr><span class="parameter" id="noSuchMethod-param-invocation"><span class="type-annotation">Invocation</span> <span class="parameter-name">invocation</span></span>)
+    <span class="returntype parameter">&#8594; dynamic</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  Invoked when a nonexistent method or property is accessed.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="toString" class="callable inherited">
+  <span class="name"><a href="../search/EVChargingLocation/toString.html">toString</a></span><span class="signature">(<wbr>)
+    <span class="returntype parameter">&#8594; String</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  A string representation of this object.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor inherited"
+      id="operators">
+    <h2>Operators</h2>
+    <dl class="callables">
+        <dt id="operator ==" class="callable inherited">
+  <span class="name"><a href="../search/EVChargingLocation/operator_equals.html">operator ==</a></span><span class="signature">(<wbr><span class="parameter" id="==-param-other"><span class="type-annotation">Object</span> <span class="parameter-name">other</span></span>)
+    <span class="returntype parameter">&#8594; bool</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  The equality operator.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+    
+    
+
+
+  </div> <!-- /.main-content -->
+
+  <div id="dartdoc-sidebar-left" class="sidebar sidebar-offcanvas-left">
+    <!-- The search input and breadcrumbs below are only responsively visible at low resolutions. -->
+<header id="header-search-sidebar" class="hidden-l">
+  <form class="search-sidebar" role="search">
+    <input type="text" id="search-sidebar" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+</header>
+
+<ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
+    <li><a href="../index.html">here_sdk</a></li>
+    <li><a href="../search/search-library.html">search</a></li>
+    <li class="self-crumb">EVChargingLocation class</li>
+</ol>
+
+
+    <h5>search library</h5>
+    <div id="dartdoc-sidebar-left-content"></div>
+  </div>
+
+  <div id="dartdoc-sidebar-right" class="sidebar sidebar-offcanvas-right">
+  </div><!--/.sidebar-offcanvas-->
+
+</main>
+
+<footer>
+  <span class="no-break">
+    here_sdk
+      4.28.2
+  </span>
+
+  
+</footer>
+
+
+
+<script src="../static-assets/highlight.pack.js?v1"></script>
+<script src="../static-assets/docs.dart.js"></script>
+
+
+
+</body>
+
+</html>
+

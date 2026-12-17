@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
+  <meta name="description" content="API docs for the SpeedLimit class from the navigation library, for the Dart programming language.">
+  <title>SpeedLimit class - navigation library - Dart API</title>
+
+
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  
+  <link rel="stylesheet" href="../static-assets/github.css?v1">
+  <link rel="stylesheet" href="../static-assets/styles.css?v1">
+  <link rel="icon" href="../static-assets/favicon.png?v1">
+
+  
+</head>
+
+
+<body data-base-href="../" data-using-base-href="false" class="light-theme">
+
+<div id="overlay-under-drawer"></div>
+
+<header id="title">
+  <span id="sidenav-left-toggle" class="material-symbols-outlined" role="button" tabindex="0">menu</span>
+  <ol class="breadcrumbs gt-separated dark hidden-xs">
+    <li><a href="../index.html">here_sdk</a></li>
+    <li><a href="../navigation/navigation-library.html">navigation.dart</a></li>
+    <li class="self-crumb">SpeedLimit class</li>
+  </ol>
+  <div class="self-name">SpeedLimit</div>
+  <form class="search navbar-right" role="search">
+    <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+  <div class="toggle" id="theme-button" title="Toggle brightness">
+    <label for="theme">
+      <input type="checkbox" id="theme" value="light-theme">
+      <span id="dark-theme-button" class="material-symbols-outlined">
+        dark_mode
+      </span>
+      <span id="light-theme-button" class="material-symbols-outlined">
+        light_mode
+      </span>
+    </label>
+  </div>
+</header>
+<main>
+
+<div
+    id="dartdoc-main-content"
+    class="main-content"
+    data-above-sidebar="navigation&#47;navigation-library-sidebar.html"
+    data-below-sidebar="navigation&#47;SpeedLimit-class-sidebar.html">
+    <div>
+<h1><span class="kind-class">SpeedLimit</span> class 
+ 
+</h1></div>
+
+    
+<section class="desc markdown">
+  <p>Represents the speed limit of the current road.</p>
+<p>Speed limits that are described as conditional can be time-dependent. For time-dependent speed limits,
+the HERE SDK internally reads the current device time and notifies only on speed limits
+that are currently active.</p>
+<p>It is recommended to use <a href="../navigation/SpeedLimit/effectiveSpeedLimitInMetersPerSecond.html">SpeedLimit.effectiveSpeedLimitInMetersPerSecond</a> when
+an application does not offer dedicated speed limit indicators for other cases, such as
+weather-dependent speed limits.</p>
+</section>
+
+
+
+    
+  <section class="summary offset-anchor" id="constructors">
+    <h2>Constructors</h2>
+
+    <dl class="constructor-summary-list">
+        <dt id="SpeedLimit" class="callable">
+          <span class="name"><a href="../navigation/SpeedLimit/SpeedLimit.html">SpeedLimit</a></span><span class="signature">()</span>
+        </dt>
+        <dd>
+          
+        </dd>
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor"
+      id="instance-properties">
+    <h2>Properties</h2>
+    <dl class="properties">
+        <dt id="advisorySpeedLimitInMetersPerSecond" class="property">
+  <span class="name"><a href="../navigation/SpeedLimit/advisorySpeedLimitInMetersPerSecond.html">advisorySpeedLimitInMetersPerSecond</a></span>
+  <span class="signature">&#8596; double?</span>
+  
+
+</dt>
+<dd>
+  A recommended speed limit that may not be indicated on the local road signs,
+but that serves to warn a driver that the road conditions may indicate a lower speed.
+Typically, the road condition is a curved road or a ramp but it may be due to a narrow road,
+narrow bridge, intersecting road, drainage dip, etc. In some cases, the advisory sign is on a
+different road than the one for which it applies (this can happen with ramps). In this case,
+the advisory speed is indicated for the road for which it is intended, even if the sign is
+further than 50 meters from the particular road.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="fogSpeedLimitInMetersPerSecond" class="property">
+  <span class="name"><a href="../navigation/SpeedLimit/fogSpeedLimitInMetersPerSecond.html">fogSpeedLimitInMetersPerSecond</a></span>
+  <span class="signature">&#8596; double?</span>
+  
+
+</dt>
+<dd>
+  A conditional speed limit as indicated on the local road signs.
+The road speed limit that is in effect only when the visibility decreases due to fog.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="hashCode" class="property">
+  <span class="name"><a href="../navigation/SpeedLimit/hashCode.html">hashCode</a></span>
+  <span class="signature">&#8594; int</span>
+  
+
+</dt>
+<dd>
+  The hash code for this object.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="optimalWeatherSpeedLimitInMetersPerSecond" class="property">
+  <span class="name"><a href="../navigation/SpeedLimit/optimalWeatherSpeedLimitInMetersPerSecond.html">optimalWeatherSpeedLimitInMetersPerSecond</a></span>
+  <span class="signature">&#8596; double?</span>
+  
+
+</dt>
+<dd>
+  A conditional speed limit as indicated on the local road signs.
+The road speed limit that is in effect only when the visibility is optimal due to weather
+conditions.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="rainSpeedLimitInMetersPerSecond" class="property">
+  <span class="name"><a href="../navigation/SpeedLimit/rainSpeedLimitInMetersPerSecond.html">rainSpeedLimitInMetersPerSecond</a></span>
+  <span class="signature">&#8596; double?</span>
+  
+
+</dt>
+<dd>
+  A conditional speed limit as indicated on the local road signs.
+The road speed limit that is in effect only when it is raining or there is water on the road.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="runtimeType" class="property inherited">
+  <span class="name"><a href="../navigation/SpeedLimit/runtimeType.html">runtimeType</a></span>
+  <span class="signature">&#8594; Type</span>
+  
+
+</dt>
+<dd class="inherited">
+  A representation of the runtime type of the object.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="schoolZoneSpeedLimitInMetersPerSecond" class="property">
+  <span class="name"><a href="../navigation/SpeedLimit/schoolZoneSpeedLimitInMetersPerSecond.html">schoolZoneSpeedLimitInMetersPerSecond</a></span>
+  <span class="signature">&#8596; double?</span>
+  
+
+</dt>
+<dd>
+  A conditional speed limit as indicated on the local road signs.
+School zone signs are often placed to slow drivers before reaching an intersection where
+children are crossing.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="snowSpeedLimitInMetersPerSecond" class="property">
+  <span class="name"><a href="../navigation/SpeedLimit/snowSpeedLimitInMetersPerSecond.html">snowSpeedLimitInMetersPerSecond</a></span>
+  <span class="signature">&#8596; double?</span>
+  
+
+</dt>
+<dd>
+  A conditional speed limit as indicated on the local road signs.
+The road speed limit that is in effect only when there is snow on the road.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="speedLimitInMetersPerSecond" class="property">
+  <span class="name"><a href="../navigation/SpeedLimit/speedLimitInMetersPerSecond.html">speedLimitInMetersPerSecond</a></span>
+  <span class="signature">&#8596; double?</span>
+  
+
+</dt>
+<dd>
+  Regular speed limit if available. In case of unbounded speed limit, the value is zero.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="timeDependentSpeedLimitInMetersPerSecond" class="property">
+  <span class="name"><a href="../navigation/SpeedLimit/timeDependentSpeedLimitInMetersPerSecond.html">timeDependentSpeedLimitInMetersPerSecond</a></span>
+  <span class="signature">&#8596; double?</span>
+  
+
+</dt>
+<dd>
+  A conditional speed limit as indicated on the local road signs.
+Speed limit that is in effect considering the current local time provided by the device's
+clock.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor"
+      id="instance-methods">
+    <h2>Methods</h2>
+    <dl class="callables">
+        <dt id="effectiveSpeedLimitInMetersPerSecond" class="callable">
+  <span class="name"><a href="../navigation/SpeedLimit/effectiveSpeedLimitInMetersPerSecond.html">effectiveSpeedLimitInMetersPerSecond</a></span><span class="signature">(<wbr>)
+    <span class="returntype parameter">&#8594; double?</span>
+  </span>
+  
+
+</dt>
+<dd>
+  Returns the effective (lowest) speed limit between <a href="../navigation/SpeedLimit/speedLimitInMetersPerSecond.html">SpeedLimit.speedLimitInMetersPerSecond</a>,
+<a href="../navigation/SpeedLimit/schoolZoneSpeedLimitInMetersPerSecond.html">SpeedLimit.schoolZoneSpeedLimitInMetersPerSecond</a>, <a href="../navigation/SpeedLimit/timeDependentSpeedLimitInMetersPerSecond.html">SpeedLimit.timeDependentSpeedLimitInMetersPerSecond</a>
+and <a href="../navigation/SpeedLimit/optimalWeatherSpeedLimitInMetersPerSecond.html">SpeedLimit.optimalWeatherSpeedLimitInMetersPerSecond</a>.
+  
+
+</dd>
+
+        <dt id="noSuchMethod" class="callable inherited">
+  <span class="name"><a href="../navigation/SpeedLimit/noSuchMethod.html">noSuchMethod</a></span><span class="signature">(<wbr><span class="parameter" id="noSuchMethod-param-invocation"><span class="type-annotation">Invocation</span> <span class="parameter-name">invocation</span></span>)
+    <span class="returntype parameter">&#8594; dynamic</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  Invoked when a nonexistent method or property is accessed.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="toString" class="callable inherited">
+  <span class="name"><a href="../navigation/SpeedLimit/toString.html">toString</a></span><span class="signature">(<wbr>)
+    <span class="returntype parameter">&#8594; String</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  A string representation of this object.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor"
+      id="operators">
+    <h2>Operators</h2>
+    <dl class="callables">
+        <dt id="operator ==" class="callable">
+  <span class="name"><a href="../navigation/SpeedLimit/operator_equals.html">operator ==</a></span><span class="signature">(<wbr><span class="parameter" id="==-param-other"><span class="type-annotation">Object</span> <span class="parameter-name">other</span></span>)
+    <span class="returntype parameter">&#8594; bool</span>
+  </span>
+  
+
+</dt>
+<dd>
+  The equality operator.
+  
+
+</dd>
+
+    </dl>
+  </section>
+    
+    
+    
+
+
+  </div> <!-- /.main-content -->
+
+  <div id="dartdoc-sidebar-left" class="sidebar sidebar-offcanvas-left">
+    <!-- The search input and breadcrumbs below are only responsively visible at low resolutions. -->
+<header id="header-search-sidebar" class="hidden-l">
+  <form class="search-sidebar" role="search">
+    <input type="text" id="search-sidebar" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+</header>
+
+<ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
+    <li><a href="../index.html">here_sdk</a></li>
+    <li><a href="../navigation/navigation-library.html">navigation</a></li>
+    <li class="self-crumb">SpeedLimit class</li>
+</ol>
+
+
+    <h5>navigation library</h5>
+    <div id="dartdoc-sidebar-left-content"></div>
+  </div>
+
+  <div id="dartdoc-sidebar-right" class="sidebar sidebar-offcanvas-right">
+  </div><!--/.sidebar-offcanvas-->
+
+</main>
+
+<footer>
+  <span class="no-break">
+    here_sdk
+      4.28.2
+  </span>
+
+  
+</footer>
+
+
+
+<script src="../static-assets/highlight.pack.js?v1"></script>
+<script src="../static-assets/docs.dart.js"></script>
+
+
+
+</body>
+
+</html>
+

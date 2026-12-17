@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
+  <meta name="description" content="API docs for the MapSceneLightsDirection constructor from Class MapSceneLightsDirection from the mapview library, for the Dart programming language.">
+  <title>MapSceneLightsDirection constructor - MapSceneLightsDirection - mapview library - Dart API</title>
+
+
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  
+  <link rel="stylesheet" href="../../static-assets/github.css?v1">
+  <link rel="stylesheet" href="../../static-assets/styles.css?v1">
+  <link rel="icon" href="../../static-assets/favicon.png?v1">
+
+  
+</head>
+
+
+<body data-base-href="../../" data-using-base-href="false" class="light-theme">
+
+<div id="overlay-under-drawer"></div>
+
+<header id="title">
+  <span id="sidenav-left-toggle" class="material-symbols-outlined" role="button" tabindex="0">menu</span>
+  <ol class="breadcrumbs gt-separated dark hidden-xs">
+    <li><a href="../../index.html">here_sdk</a></li>
+    <li><a href="../../mapview/mapview-library.html">mapview.dart</a></li>
+    <li><a href="../../mapview/MapSceneLightsDirection-class.html">MapSceneLightsDirection</a></li>
+    <li class="self-crumb">MapSceneLightsDirection constructor</li>
+  </ol>
+  <div class="self-name">MapSceneLightsDirection</div>
+  <form class="search navbar-right" role="search">
+    <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+  <div class="toggle" id="theme-button" title="Toggle brightness">
+    <label for="theme">
+      <input type="checkbox" id="theme" value="light-theme">
+      <span id="dark-theme-button" class="material-symbols-outlined">
+        dark_mode
+      </span>
+      <span id="light-theme-button" class="material-symbols-outlined">
+        light_mode
+      </span>
+    </label>
+  </div>
+</header>
+<main>
+
+  <div
+      id="dartdoc-main-content"
+      class="main-content"
+      data-above-sidebar="mapview&#47;MapSceneLightsDirection-class-sidebar.html"
+      data-below-sidebar="">
+      <div>
+<h1><span class="kind-constructor">MapSceneLightsDirection</span> constructor 
+</h1></div>
+
+    <section class="multi-line-signature">
+      
+      <span class="name ">MapSceneLightsDirection</span>(<wbr><ol class="parameter-list single-line"> <li><span class="parameter" id="-param-azimuth"><span class="type-annotation">double</span> <span class="parameter-name">azimuth</span>, </span></li>
+<li><span class="parameter" id="-param-altitude"><span class="type-annotation">double</span> <span class="parameter-name">altitude</span></span></li>
+</ol>)
+    </section>
+
+    
+<section class="desc markdown">
+  <p>Constructs a Direction from the values.</p>
+<ul>
+<li><code>azimuth</code> Direction azimuth value in degrees in the range [0, 360).
+The default value is 0.0.
+The azimuth range is half-open, meaning the maximum value is not included in the range.
+If the azimuth value falls outside the range, it is wrapped to stay within [0, 360).
+Specifically, values less than 0 will be increased by 360 until they fall within the range,
+and values greater than or equal to 360 will be reduced by 360 until they fall within the range.
+By convention, an azimuth of 0 degrees corresponds to North, and azimuth values increase clockwise.
+Thus, 90 degrees corresponds to East, 180 degrees to South, and 270 degrees to West.</li>
+<li><code>altitude</code> Direction altitude value in degrees in the range [0, 90].
+The default value is 0.0.
+The altitude value is clamped to this range.
+If the value falls outside its supported range, it will be adjusted to stay within the range.
+Specifically, values less than 0 will be set to 0, and values greater than 90 will be set to 90.
+Note: Unlike azimuth, altitude values are not wrapped around; they are clamped directly.
+For example, an altitude value of -10 will be adjusted to 0, and an altitude value of 100 will be adjusted to 90.
+When both azimuth and altitude values are provided, they are adjusted independently:
+For instance, (0, -10) is changed to (0, 0) rather than (180, 10).</li>
+</ul>
+</section>
+
+
+    
+<section class="summary source-code" id="source">
+  <h2><span>Implementation</span></h2>
+  <pre class="language-dart"><code class="language-dart">MapSceneLightsDirection(this.azimuth, this.altitude);</code></pre>
+</section>
+
+
+  </div> <!-- /.main-content -->
+
+  <div id="dartdoc-sidebar-left" class="sidebar sidebar-offcanvas-left">
+    <!-- The search input and breadcrumbs below are only responsively visible at low resolutions. -->
+<header id="header-search-sidebar" class="hidden-l">
+  <form class="search-sidebar" role="search">
+    <input type="text" id="search-sidebar" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+</header>
+
+<ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
+    <li><a href="../../index.html">here_sdk</a></li>
+    <li><a href="../../mapview/mapview-library.html">mapview</a></li>
+    <li><a href="../../mapview/MapSceneLightsDirection-class.html">MapSceneLightsDirection</a></li>
+    <li class="self-crumb">MapSceneLightsDirection constructor</li>
+</ol>
+
+
+    <h5>MapSceneLightsDirection class</h5>
+    <div id="dartdoc-sidebar-left-content"></div>
+  </div><!--/.sidebar-offcanvas-left-->
+
+  <div id="dartdoc-sidebar-right" class="sidebar sidebar-offcanvas-right">
+  </div><!--/.sidebar-offcanvas-->
+
+</main>
+
+<footer>
+  <span class="no-break">
+    here_sdk
+      4.28.2
+  </span>
+
+  
+</footer>
+
+
+
+<script src="../../static-assets/highlight.pack.js?v1"></script>
+<script src="../../static-assets/docs.dart.js"></script>
+
+
+
+</body>
+
+</html>
+

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
+  <meta name="description" content="API docs for the returnToRouteWithTraveledDistanceResult method from the RoutingInterface class, for the Dart programming language.">
+  <title>returnToRouteWithTraveledDistanceResult method - RoutingInterface class - routing library - Dart API</title>
+
+
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  
+  <link rel="stylesheet" href="../../static-assets/github.css?v1">
+  <link rel="stylesheet" href="../../static-assets/styles.css?v1">
+  <link rel="icon" href="../../static-assets/favicon.png?v1">
+
+  
+</head>
+
+
+<body data-base-href="../../" data-using-base-href="false" class="light-theme">
+
+<div id="overlay-under-drawer"></div>
+
+<header id="title">
+  <span id="sidenav-left-toggle" class="material-symbols-outlined" role="button" tabindex="0">menu</span>
+  <ol class="breadcrumbs gt-separated dark hidden-xs">
+    <li><a href="../../index.html">here_sdk</a></li>
+    <li><a href="../../routing/routing-library.html">routing.dart</a></li>
+    <li><a href="../../routing/RoutingInterface-class.html">RoutingInterface</a></li>
+    <li class="self-crumb">returnToRouteWithTraveledDistanceResult abstract method</li>
+  </ol>
+  <div class="self-name">returnToRouteWithTraveledDistanceResult</div>
+  <form class="search navbar-right" role="search">
+    <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+  <div class="toggle" id="theme-button" title="Toggle brightness">
+    <label for="theme">
+      <input type="checkbox" id="theme" value="light-theme">
+      <span id="dark-theme-button" class="material-symbols-outlined">
+        dark_mode
+      </span>
+      <span id="light-theme-button" class="material-symbols-outlined">
+        light_mode
+      </span>
+    </label>
+  </div>
+</header>
+<main>
+
+<div
+    id="dartdoc-main-content"
+    class="main-content"
+    data-above-sidebar="routing&#47;RoutingInterface-class-sidebar.html"
+    data-below-sidebar="">
+    <div>
+<h1><span class="kind-method">returnToRouteWithTraveledDistanceResult</span> abstract method 
+</h1></div>
+
+    <section class="multi-line-signature">
+      
+
+<span class="returntype"><a href="../../core.threading/TaskHandle-class.html">TaskHandle</a></span>
+<span class="name ">returnToRouteWithTraveledDistanceResult</span>(<wbr><ol class="parameter-list"> <li><span class="parameter" id="returnToRouteWithTraveledDistanceResult-param-route"><span class="type-annotation"><a href="../../routing/Route-class.html">Route</a></span> <span class="parameter-name">route</span>, </span></li>
+<li><span class="parameter" id="returnToRouteWithTraveledDistanceResult-param-startingPoint"><span class="type-annotation"><a href="../../routing/Waypoint-class.html">Waypoint</a></span> <span class="parameter-name">startingPoint</span>, </span></li>
+<li><span class="parameter" id="returnToRouteWithTraveledDistanceResult-param-lastTraveledSectionIndex"><span class="type-annotation">int</span> <span class="parameter-name">lastTraveledSectionIndex</span>, </span></li>
+<li><span class="parameter" id="returnToRouteWithTraveledDistanceResult-param-traveledDistanceOnLastSectionInMeters"><span class="type-annotation">int</span> <span class="parameter-name">traveledDistanceOnLastSectionInMeters</span>, </span></li>
+<li><span class="parameter" id="returnToRouteWithTraveledDistanceResult-param-callback"><span class="type-annotation"><a href="../../routing/CalculateRouteResultCallback.html">CalculateRouteResultCallback</a></span> <span class="parameter-name">callback</span>, </span></li>
+</ol>)
+
+      
+
+    </section>
+    
+<section class="desc markdown">
+  <p>Asynchronously calculates a new route that leads back to the original route.</p>
+<p>The part of
+the original route which was already traveled by the user is ignored.</p>
+<p><strong>Note:</strong> Stopover waypoints are guaranteed to be visited. Pass-through waypoints will
+be ignored.
+Additionally, the following route options are ignored:
+<a href="../../routing/RouteOptions/alternatives.html">RouteOptions.alternatives</a>, <a href="../../routing/RouteOptions/arrivalTime.html">RouteOptions.arrivalTime</a>, and
+<a href="../../routing/RouteOptions/optimizationMode.html">RouteOptions.optimizationMode</a>.
+Most route options are only applied to the newly calculated part back to the route.</p>
+<p>An application may use this method to submit a new
+starting point for a previously calculated route. This method tries to avoid a costly
+route re-calculation as much as possible. In case returning to the route without
+re-calculation is not possible, a new route is calculated, while trying to salvage
+the previous route as much as possible. However, a completely new route
+containing no part of the previous route is possible, too.</p>
+<p>Note that this function uses only a limited amount of map data around the new origin.
+Therefore, it may also work fine with temporarily cached map data. It may also copy some of the
+original route data into the new route.</p>
+<p>A typical use case is to await at least 3 <code>RouteDeviation</code> events before calling this method.</p>
+<ul>
+<li>Or alternatively, wait at least 10 seconds after getting the first deviation event.</li>
+<li>On top, the user experience can be improved by checking if the vehicle has moved at least
+50 meters since calling this method for the last time.</li>
+<li>Optionally, it may make sense to verify if the vehicle was ever following the route by checking if
+<code>RouteDeviation.lastLocationOnRoute</code> is set.</li>
+</ul>
+<p>Note that deviation events are sent each time a deviation is detected, i.e. for each new location
+update, regardless if the location has changed or not.
+More information can be found in the Developer Guide in the "Handle route deviations" section.</p>
+<ul>
+<li>
+<p><code>route</code> A <a href="../../routing/Route-class.html">Route</a> calculated using the online or offline route engine. For the offline case, It
+should not contain an indoor <a href="../../routing/Section-class.html">Section</a> as such routes will fail. For the online case, it
+should have <a href="../../routing/RouteHandle-class.html">RouteHandle</a>.</p>
+</li>
+<li>
+<p><code>startingPoint</code> The current location, for example, provided by a <code>RouteDeviation</code> event. The waypoint needs to be of
+type <a href="../../routing/WaypointType.html">WaypointType.stopover</a>. Otherwise, an <a href="../../routing/RoutingError.html">RoutingError.invalidParameter</a>
+error is generated.</p>
+</li>
+<li>
+<p><code>lastTraveledSectionIndex</code> Indicates the index of the last traveled route section. Traveled part of the route won't be reused.</p>
+</li>
+<li>
+<p><code>traveledDistanceOnLastSectionInMeters</code> Offset in meter to the last visited position on the route section defined by the last traveled section index.</p>
+</li>
+<li>
+<p><code>callback</code> Object that will be invoked after route calculation.
+It is always invoked on the main thread.</p>
+</li>
+</ul>
+<p>Returns <a href="../../core.threading/TaskHandle-class.html">TaskHandle</a>. Handle that will be used to manipulate the execution of the task.</p>
+</section>
+
+
+    
+<section class="summary source-code" id="source">
+  <h2><span>Implementation</span></h2>
+  <pre class="language-dart"><code class="language-dart">TaskHandle returnToRouteWithTraveledDistanceResult(Route route, Waypoint startingPoint, int lastTraveledSectionIndex, int traveledDistanceOnLastSectionInMeters, CalculateRouteResultCallback callback);</code></pre>
+</section>
+
+
+  </div> <!-- /.main-content -->
+
+  <div id="dartdoc-sidebar-left" class="sidebar sidebar-offcanvas-left">
+    <!-- The search input and breadcrumbs below are only responsively visible at low resolutions. -->
+<header id="header-search-sidebar" class="hidden-l">
+  <form class="search-sidebar" role="search">
+    <input type="text" id="search-sidebar" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+</header>
+
+<ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
+    <li><a href="../../index.html">here_sdk</a></li>
+    <li><a href="../../routing/routing-library.html">routing</a></li>
+    <li><a href="../../routing/RoutingInterface-class.html">RoutingInterface</a></li>
+    <li class="self-crumb">returnToRouteWithTraveledDistanceResult abstract method</li>
+</ol>
+
+
+    <h5>RoutingInterface class</h5>
+    <div id="dartdoc-sidebar-left-content"></div>
+  </div><!--/.sidebar-offcanvas-->
+
+  <div id="dartdoc-sidebar-right" class="sidebar sidebar-offcanvas-right">
+</div><!--/.sidebar-offcanvas-->
+
+</main>
+
+<footer>
+  <span class="no-break">
+    here_sdk
+      4.28.2
+  </span>
+
+  
+</footer>
+
+
+
+<script src="../../static-assets/highlight.pack.js?v1"></script>
+<script src="../../static-assets/docs.dart.js"></script>
+
+
+
+</body>
+
+</html>
+

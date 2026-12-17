@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
+  <meta name="description" content="API docs for the HereMapController class from the mapview library, for the Dart programming language.">
+  <title>HereMapController class - mapview library - Dart API</title>
+
+
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  
+  <link rel="stylesheet" href="../static-assets/github.css?v1">
+  <link rel="stylesheet" href="../static-assets/styles.css?v1">
+  <link rel="icon" href="../static-assets/favicon.png?v1">
+
+  
+</head>
+
+
+<body data-base-href="../" data-using-base-href="false" class="light-theme">
+
+<div id="overlay-under-drawer"></div>
+
+<header id="title">
+  <span id="sidenav-left-toggle" class="material-symbols-outlined" role="button" tabindex="0">menu</span>
+  <ol class="breadcrumbs gt-separated dark hidden-xs">
+    <li><a href="../index.html">here_sdk</a></li>
+    <li><a href="../mapview/mapview-library.html">mapview.dart</a></li>
+    <li class="self-crumb">HereMapController class</li>
+  </ol>
+  <div class="self-name">HereMapController</div>
+  <form class="search navbar-right" role="search">
+    <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+  <div class="toggle" id="theme-button" title="Toggle brightness">
+    <label for="theme">
+      <input type="checkbox" id="theme" value="light-theme">
+      <span id="dark-theme-button" class="material-symbols-outlined">
+        dark_mode
+      </span>
+      <span id="light-theme-button" class="material-symbols-outlined">
+        light_mode
+      </span>
+    </label>
+  </div>
+</header>
+<main>
+
+<div
+    id="dartdoc-main-content"
+    class="main-content"
+    data-above-sidebar="mapview&#47;mapview-library-sidebar.html"
+    data-below-sidebar="mapview&#47;HereMapController-class-sidebar.html">
+    <div>
+<h1><span class="kind-class">HereMapController</span> class 
+    <a href="https://dart.dev/language/class-modifiers#abstract" class="feature feature-abstract" title="This type can not be directly constructed.">abstract</a>
+ 
+</h1></div>
+
+    
+<section class="desc markdown">
+  <p>Allows interacting with the map displayed by <a href="../mapview/HereMap-class.html">HereMap</a> widget.</p>
+</section>
+
+
+    <section>
+      <dl class="dl-horizontal">
+        
+  <dt>Inheritance</dt>
+  <dd>
+    <ul class="gt-separated dark clazz-relationships">
+      <li>Object</li>
+        <li><a href="../mapview/MapViewBase-class.html">MapViewBase</a></li>
+      <li>HereMapController</li>
+    </ul>
+  </dd>
+
+        
+        
+
+
+
+        
+
+
+      </dl>
+    </section>
+
+    
+  <section class="summary offset-anchor" id="constructors">
+    <h2>Constructors</h2>
+
+    <dl class="constructor-summary-list">
+        <dt id="HereMapController" class="callable">
+          <span class="name"><a href="../mapview/HereMapController/HereMapController.html">HereMapController</a></span><span class="signature">(<span class="parameter" id="-param-id"><span class="type-annotation">int</span> <span class="parameter-name">id</span></span>)</span>
+        </dt>
+        <dd>
+          
+            <div class="constructor-modifier features">factory</div>
+        </dd>
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor"
+      id="instance-properties">
+    <h2>Properties</h2>
+    <dl class="properties">
+        <dt id="camera" class="property inherited">
+  <span class="name"><a href="../mapview/MapViewBase/camera.html">camera</a></span>
+  <span class="signature">&#8594; <a href="../mapview/MapCamera-class.html">MapCamera</a></span>
+  
+
+</dt>
+<dd class="inherited">
+  The camera to control the view for the map.
+Gets the camera to control the view for the map.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="frameRate" class="property inherited">
+  <span class="name"><a href="../mapview/MapViewBase/frameRate.html">frameRate</a></span>
+  <span class="signature">&#8596; int</span>
+  
+
+</dt>
+<dd class="inherited">
+  Maximum render frame rate in frames per second.
+Gets maximum render frame rate in frames per second.
+  <div class="features"><span class="feature">getter/setter pair</span><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="gestures" class="property inherited">
+  <span class="name"><a href="../mapview/MapViewBase/gestures.html">gestures</a></span>
+  <span class="signature">&#8594; <a href="../gestures/Gestures-class.html">Gestures</a></span>
+  
+
+</dt>
+<dd class="inherited">
+  The gestures control object for setting up the capture of gestures.
+Gets the gestures control object.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="hashCode" class="property inherited">
+  <span class="name"><a href="../mapview/MapViewBase/hashCode.html">hashCode</a></span>
+  <span class="signature">&#8594; int</span>
+  
+
+</dt>
+<dd class="inherited">
+  The hash code for this object.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="hereMapControllerCore" class="property inherited">
+  <span class="name"><a href="../mapview/MapViewBase/hereMapControllerCore.html">hereMapControllerCore</a></span>
+  <span class="signature">&#8594; <a href="../mapview/HereMapControllerCore-class.html">HereMapControllerCore</a></span>
+  
+
+</dt>
+<dd class="inherited">
+  Here Map associated with this map view.
+Gets the <a href="../mapview/HereMapControllerCore-class.html">HereMapControllerCore</a> associated with this map view.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="isValid" class="property inherited">
+  <span class="name"><a href="../mapview/MapViewBase/isValid.html">isValid</a></span>
+  <span class="signature">&#8594; bool</span>
+  
+
+</dt>
+<dd class="inherited">
+  Indicates whether this instance is valid.
+It will be made invalid when the corresponding <code>SDKNativeEngine</code> is destroyed.
+Returns <code>true</code> if this instance is valid, <code>false</code> otherwise. It will be made
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="mapContext" class="property inherited">
+  <span class="name"><a href="../mapview/MapViewBase/mapContext.html">mapContext</a></span>
+  <span class="signature">&#8594; <a href="../mapview/MapContext-class.html">MapContext</a></span>
+  
+
+</dt>
+<dd class="inherited">
+  Map context associated with this map view.
+Gets the map context associated with this map view.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="mapScene" class="property inherited">
+  <span class="name"><a href="../mapview/MapViewBase/mapScene.html">mapScene</a></span>
+  <span class="signature">&#8594; <a href="../mapview/MapScene-class.html">MapScene</a></span>
+  
+
+</dt>
+<dd class="inherited">
+  Map scene associated with this map view.
+Gets the map scene associated with this map view.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="pixelScale" class="property inherited">
+  <span class="name"><a href="../mapview/MapViewBase/pixelScale.html">pixelScale</a></span>
+  <span class="signature">&#8594; double</span>
+  
+
+</dt>
+<dd class="inherited">
+  The pixel scale factor used by this <code>MapView</code>.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="runtimeType" class="property inherited">
+  <span class="name"><a href="../mapview/MapViewBase/runtimeType.html">runtimeType</a></span>
+  <span class="signature">&#8594; Type</span>
+  
+
+</dt>
+<dd class="inherited">
+  A representation of the runtime type of the object.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="viewportSize" class="property inherited">
+  <span class="name"><a href="../mapview/MapViewBase/viewportSize.html">viewportSize</a></span>
+  <span class="signature">&#8594; <a href="../core/Size2D-class.html">Size2D</a></span>
+  
+
+</dt>
+<dd class="inherited">
+  The size of this map view in physical pixels.
+If internally the map view's render surface is not attached yet
+(see: <a href="../mapview/MapViewLifecycleListener-class.html">MapViewLifecycleListener</a>), or after the map view has been destroyed
+then a <code>Size2D</code> with zero width and height is returned.
+Gets the size of this map view in physical pixels.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="watermarkSize" class="property inherited">
+  <span class="name"><a href="../mapview/MapViewBase/watermarkSize.html">watermarkSize</a></span>
+  <span class="signature">&#8594; <a href="../core/Size2D-class.html">Size2D</a></span>
+  
+
+</dt>
+<dd class="inherited">
+  Provides the size of the watermark in physical pixels.
+Returns the watermark size in physical pixels.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="widgetPins" class="property">
+  <span class="name"><a href="../mapview/HereMapController/widgetPins.html">widgetPins</a></span>
+  <span class="signature">&#8594; List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../mapview/WidgetPin-class.html">WidgetPin</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  Gets a list of currently added widget pins.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor"
+      id="instance-methods">
+    <h2>Methods</h2>
+    <dl class="callables">
+        <dt id="addLifecycleListener" class="callable inherited">
+  <span class="name"><a href="../mapview/MapViewBase/addLifecycleListener.html">addLifecycleListener</a></span><span class="signature">(<wbr><span class="parameter" id="addLifecycleListener-param-lifecycleListener"><span class="type-annotation"><a href="../mapview/MapViewLifecycleListener-class.html">MapViewLifecycleListener</a></span> <span class="parameter-name">lifecycleListener</span></span>)
+    <span class="returntype parameter">&#8594; void</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  Adds a <a href="../mapview/MapViewLifecycleListener-class.html">MapViewLifecycleListener</a> to this map view.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="geoToViewCoordinates" class="callable inherited">
+  <span class="name"><a href="../mapview/MapViewBase/geoToViewCoordinates.html">geoToViewCoordinates</a></span><span class="signature">(<wbr><span class="parameter" id="geoToViewCoordinates-param-geoCoordinates"><span class="type-annotation"><a href="../core/GeoCoordinates-class.html">GeoCoordinates</a></span> <span class="parameter-name">geoCoordinates</span></span>)
+    <span class="returntype parameter">&#8594; <a href="../core/Point2D-class.html">Point2D</a>?</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  Converts geographical coordinates to view coordinates (in pixels).
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="noSuchMethod" class="callable inherited">
+  <span class="name"><a href="../mapview/MapViewBase/noSuchMethod.html">noSuchMethod</a></span><span class="signature">(<wbr><span class="parameter" id="noSuchMethod-param-invocation"><span class="type-annotation">Invocation</span> <span class="parameter-name">invocation</span></span>)
+    <span class="returntype parameter">&#8594; dynamic</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  Invoked when a nonexistent method or property is accessed.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="pause" class="callable">
+  <span class="name"><a href="../mapview/HereMapController/pause.html">pause</a></span><span class="signature">(<wbr>)
+    <span class="returntype parameter">&#8594; void</span>
+  </span>
+  
+
+</dt>
+<dd>
+  Pauses the map widget.
+  
+
+</dd>
+
+        <dt id="pick" class="callable inherited">
+  <span class="name"><a href="../mapview/MapViewBase/pick.html">pick</a></span><span class="signature">(<wbr><span class="parameter" id="pick-param-filter"><span class="type-annotation"><a href="../mapview/MapSceneMapPickFilter-class.html">MapSceneMapPickFilter</a>?</span> <span class="parameter-name">filter</span>, </span><span class="parameter" id="pick-param-viewArea"><span class="type-annotation"><a href="../core/Rectangle2D-class.html">Rectangle2D</a></span> <span class="parameter-name">viewArea</span>, </span><span class="parameter" id="pick-param-callback"><span class="type-annotation"><a href="../mapview/MapViewBaseMapPickCallback.html">MapViewBaseMapPickCallback</a></span> <span class="parameter-name">callback</span></span>)
+    <span class="returntype parameter">&#8594; void</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  Returns all map content located inside the specified pick area.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="pinWidget" class="callable">
+  <span class="name"><a href="../mapview/HereMapController/pinWidget.html">pinWidget</a></span><span class="signature">(<wbr><span class="parameter" id="pinWidget-param-widget"><span class="type-annotation">Widget</span> <span class="parameter-name">widget</span>, </span><span class="parameter" id="pinWidget-param-coordinates"><span class="type-annotation"><a href="../core/GeoCoordinates-class.html">GeoCoordinates</a></span> <span class="parameter-name">coordinates</span>, {</span><span class="parameter" id="pinWidget-param-anchor"><span class="type-annotation"><a href="../core/Anchor2D-class.html">Anchor2D</a>?</span> <span class="parameter-name">anchor</span></span>})
+    <span class="returntype parameter">&#8594; <a href="../mapview/WidgetPin-class.html">WidgetPin</a>?</span>
+  </span>
+  
+
+</dt>
+<dd>
+  Pins a <code>Widget</code> to the MapView and returns a proxy object that can be used to
+control the pinning.
+  
+
+</dd>
+
+        <dt id="removeLifecycleListener" class="callable inherited">
+  <span class="name"><a href="../mapview/MapViewBase/removeLifecycleListener.html">removeLifecycleListener</a></span><span class="signature">(<wbr><span class="parameter" id="removeLifecycleListener-param-lifecycleListener"><span class="type-annotation"><a href="../mapview/MapViewLifecycleListener-class.html">MapViewLifecycleListener</a></span> <span class="parameter-name">lifecycleListener</span></span>)
+    <span class="returntype parameter">&#8594; void</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  Removes a <a href="../mapview/MapViewLifecycleListener-class.html">MapViewLifecycleListener</a> from this map view.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="resume" class="callable">
+  <span class="name"><a href="../mapview/HereMapController/resume.html">resume</a></span><span class="signature">(<wbr>)
+    <span class="returntype parameter">&#8594; void</span>
+  </span>
+  
+
+</dt>
+<dd>
+  Resumes the map widget.
+  
+
+</dd>
+
+        <dt id="setWatermarkLocation" class="callable inherited">
+  <span class="name"><a href="../mapview/MapViewBase/setWatermarkLocation.html">setWatermarkLocation</a></span><span class="signature">(<wbr><span class="parameter" id="setWatermarkLocation-param-anchor"><span class="type-annotation"><a href="../core/Anchor2D-class.html">Anchor2D</a></span> <span class="parameter-name">anchor</span>, </span><span class="parameter" id="setWatermarkLocation-param-offset"><span class="type-annotation"><a href="../core/Point2D-class.html">Point2D</a></span> <span class="parameter-name">offset</span></span>)
+    <span class="returntype parameter">&#8594; void</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  Sets the position of the HERE logo watermark within the map view.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="takeScreenshot" class="callable">
+  <span class="name"><a href="../mapview/HereMapController/takeScreenshot.html">takeScreenshot</a></span><span class="signature">(<wbr><span class="parameter" id="takeScreenshot-param-callback"><span class="type-annotation"><a href="../mapview/TakeScreenshotCallback.html">TakeScreenshotCallback</a></span> <span class="parameter-name">callback</span></span>)
+    <span class="returntype parameter">&#8594; void</span>
+  </span>
+  
+
+</dt>
+<dd>
+  Asynchronously retrieves a screenshot of the map view.
+  
+
+</dd>
+
+        <dt id="toString" class="callable inherited">
+  <span class="name"><a href="../mapview/MapViewBase/toString.html">toString</a></span><span class="signature">(<wbr>)
+    <span class="returntype parameter">&#8594; String</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  A string representation of this object.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="unpinWidget" class="callable">
+  <span class="name"><a href="../mapview/HereMapController/unpinWidget.html">unpinWidget</a></span><span class="signature">(<wbr><span class="parameter" id="unpinWidget-param-widget"><span class="type-annotation">Widget</span> <span class="parameter-name">widget</span></span>)
+    <span class="returntype parameter">&#8594; void</span>
+  </span>
+  
+
+</dt>
+<dd>
+  Removes a <a href="../mapview/WidgetPin-class.html">WidgetPin</a> from the MapView by specifying the corresponding <code>Widget</code>.
+Trying to unpin a widget that was not pinned or has been unpinned before has no effect.
+All pinned widgets equal to <code>widget</code> will be removed.
+  
+
+</dd>
+
+        <dt id="viewToGeoCoordinates" class="callable inherited">
+  <span class="name"><a href="../mapview/MapViewBase/viewToGeoCoordinates.html">viewToGeoCoordinates</a></span><span class="signature">(<wbr><span class="parameter" id="viewToGeoCoordinates-param-viewCoordinates"><span class="type-annotation"><a href="../core/Point2D-class.html">Point2D</a></span> <span class="parameter-name">viewCoordinates</span></span>)
+    <span class="returntype parameter">&#8594; <a href="../core/GeoCoordinates-class.html">GeoCoordinates</a>?</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  Converts view coordinates (in pixels) to geographical coordinates.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor inherited"
+      id="operators">
+    <h2>Operators</h2>
+    <dl class="callables">
+        <dt id="operator ==" class="callable inherited">
+  <span class="name"><a href="../mapview/MapViewBase/operator_equals.html">operator ==</a></span><span class="signature">(<wbr><span class="parameter" id="==-param-other"><span class="type-annotation">Object</span> <span class="parameter-name">other</span></span>)
+    <span class="returntype parameter">&#8594; bool</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  The equality operator.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+  <section class="summary offset-anchor" id="static-properties">
+    <h2>Static Properties</h2>
+
+    <dl class="properties">
+        <dt id="primaryLanguage" class="property">
+  <span class="name"><a href="../mapview/HereMapController/primaryLanguage.html">primaryLanguage</a></span>
+  <span class="signature">&#8596; <a href="../core/LanguageCode.html">LanguageCode</a>?</span>
+  
+
+</dt>
+<dd>
+  The code of desired primary map display language.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="secondaryLanguage" class="property">
+  <span class="name"><a href="../mapview/HereMapController/secondaryLanguage.html">secondaryLanguage</a></span>
+  <span class="signature">&#8596; <a href="../core/LanguageCode.html">LanguageCode</a>?</span>
+  
+
+</dt>
+<dd>
+  The code of desired secondary map display language.
+Note: This feature is in beta state and thus there can be bugs and unexpected behavior.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="shadowQuality" class="property">
+  <span class="name"><a href="../mapview/HereMapController/shadowQuality.html">shadowQuality</a></span>
+  <span class="signature">&#8596; <a href="../mapview/ShadowQuality.html">ShadowQuality</a></span>
+  
+
+</dt>
+<dd>
+  The current shadow quality.
+Default shadow quality is <a href="../mapview/ShadowQuality.html">ShadowQuality.medium</a>.
+Note: This feature is in beta state and thus there can be bugs and unexpected behavior.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+    
+
+
+  </div> <!-- /.main-content -->
+
+  <div id="dartdoc-sidebar-left" class="sidebar sidebar-offcanvas-left">
+    <!-- The search input and breadcrumbs below are only responsively visible at low resolutions. -->
+<header id="header-search-sidebar" class="hidden-l">
+  <form class="search-sidebar" role="search">
+    <input type="text" id="search-sidebar" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+</header>
+
+<ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
+    <li><a href="../index.html">here_sdk</a></li>
+    <li><a href="../mapview/mapview-library.html">mapview</a></li>
+    <li class="self-crumb">HereMapController class</li>
+</ol>
+
+
+    <h5>mapview library</h5>
+    <div id="dartdoc-sidebar-left-content"></div>
+  </div>
+
+  <div id="dartdoc-sidebar-right" class="sidebar sidebar-offcanvas-right">
+  </div><!--/.sidebar-offcanvas-->
+
+</main>
+
+<footer>
+  <span class="no-break">
+    here_sdk
+      4.28.2
+  </span>
+
+  
+</footer>
+
+
+
+<script src="../static-assets/highlight.pack.js?v1"></script>
+<script src="../static-assets/docs.dart.js"></script>
+
+
+
+</body>
+
+</html>
+

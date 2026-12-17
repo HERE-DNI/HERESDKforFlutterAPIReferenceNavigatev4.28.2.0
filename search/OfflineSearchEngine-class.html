@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
+  <meta name="description" content="API docs for the OfflineSearchEngine class from the search library, for the Dart programming language.">
+  <title>OfflineSearchEngine class - search library - Dart API</title>
+
+
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  
+  <link rel="stylesheet" href="../static-assets/github.css?v1">
+  <link rel="stylesheet" href="../static-assets/styles.css?v1">
+  <link rel="icon" href="../static-assets/favicon.png?v1">
+
+  
+</head>
+
+
+<body data-base-href="../" data-using-base-href="false" class="light-theme">
+
+<div id="overlay-under-drawer"></div>
+
+<header id="title">
+  <span id="sidenav-left-toggle" class="material-symbols-outlined" role="button" tabindex="0">menu</span>
+  <ol class="breadcrumbs gt-separated dark hidden-xs">
+    <li><a href="../index.html">here_sdk</a></li>
+    <li><a href="../search/search-library.html">search.dart</a></li>
+    <li class="self-crumb">OfflineSearchEngine class</li>
+  </ol>
+  <div class="self-name">OfflineSearchEngine</div>
+  <form class="search navbar-right" role="search">
+    <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+  <div class="toggle" id="theme-button" title="Toggle brightness">
+    <label for="theme">
+      <input type="checkbox" id="theme" value="light-theme">
+      <span id="dark-theme-button" class="material-symbols-outlined">
+        dark_mode
+      </span>
+      <span id="light-theme-button" class="material-symbols-outlined">
+        light_mode
+      </span>
+    </label>
+  </div>
+</header>
+<main>
+
+<div
+    id="dartdoc-main-content"
+    class="main-content"
+    data-above-sidebar="search&#47;search-library-sidebar.html"
+    data-below-sidebar="search&#47;OfflineSearchEngine-class-sidebar.html">
+    <div>
+<h1><span class="kind-class">OfflineSearchEngine</span> class 
+    <a href="https://dart.dev/language/class-modifiers#abstract" class="feature feature-abstract" title="This type can not be directly constructed.">abstract</a>
+ 
+</h1></div>
+
+    
+<section class="desc markdown">
+  <p>The OfflineSearchEngine works without internet and unlocks the search and geocoding
+capabilities of HERE services to provide developers with unmatched flexibility
+to create differentiating location-enabled applications.</p>
+<p>It provides the same interfaces as the SearchEngine, but the results may slightly
+differ as the results are taken from already downloaded map data instead of initiating
+a new request to a HERE backend service. This way the data may be, for example, older
+compared to the data you may receive when using the SearchEngine. On the other hand,
+this class provides results faster as no online connection is necessary.</p>
+<p>In comparison to the SearchEngine, there are a few limitations:</p>
+<ul>
+<li>The IDs of POIs are different and may differ among different map versions.</li>
+<li>The implementation is different and the resources are limited, so the results can differ.</li>
+<li>OfflineSearchEngine sometimes doesn't return the requested number of results.</li>
+</ul>
+<p>Note: You can search only within persistent map data (downloaded via MapDownloader) or existing cached data.
+However, cached data may be incomplete, which can result in searches returning partial or incomplete information.
+Therefore, it is recommended to use persistent map data.
+Make sure that at least <a href="../core.engine/LayerConfigurationFeature.html">LayerConfigurationFeature.offlineSearch</a> is enabled.
+For EV rich attributes also enable <a href="../core.engine/LayerConfigurationFeature.html">LayerConfigurationFeature.ev</a>,
+for truck rich attributes also enable <a href="../core.engine/LayerConfigurationFeature.html">LayerConfigurationFeature.truckServiceAttributes</a>,
+for fuel station rich attributes also enable <a href="../core.engine/LayerConfigurationFeature.html">LayerConfigurationFeature.fuelStationAttributes</a>
+in <a href="../core.engine/SDKOptions/layerConfiguration.html">SDKOptions.layerConfiguration</a>.</p>
+</section>
+
+
+    <section>
+      <dl class="dl-horizontal">
+        
+
+        
+  <dt>Implemented types</dt>
+  <dd>
+    <ul class="comma-separated clazz-relationships">
+        <li><a href="../search/SearchInterface-class.html">SearchInterface</a></li>
+    </ul>
+  </dd>
+        
+
+
+
+        
+
+
+      </dl>
+    </section>
+
+    
+  <section class="summary offset-anchor" id="constructors">
+    <h2>Constructors</h2>
+
+    <dl class="constructor-summary-list">
+        <dt id="OfflineSearchEngine" class="callable">
+          <span class="name"><a href="../search/OfflineSearchEngine/OfflineSearchEngine.html">OfflineSearchEngine</a></span><span class="signature">()</span>
+        </dt>
+        <dd>
+          Creates a new instance of this class.
+            <div class="constructor-modifier features">factory</div>
+        </dd>
+        <dt id="OfflineSearchEngine.withSdkEngine" class="callable">
+          <span class="name"><a href="../search/OfflineSearchEngine/OfflineSearchEngine.withSdkEngine.html">OfflineSearchEngine.withSdkEngine</a></span><span class="signature">(<span class="parameter" id="withSdkEngine-param-sdkEngine"><span class="type-annotation"><a href="../core.engine/SDKNativeEngine-class.html">SDKNativeEngine</a></span> <span class="parameter-name">sdkEngine</span></span>)</span>
+        </dt>
+        <dd>
+          Creates a new instance of this class.
+            <div class="constructor-modifier features">factory</div>
+        </dd>
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor inherited"
+      id="instance-properties">
+    <h2>Properties</h2>
+    <dl class="properties">
+        <dt id="hashCode" class="property inherited">
+  <span class="name"><a href="../search/SearchInterface/hashCode.html">hashCode</a></span>
+  <span class="signature">&#8594; int</span>
+  
+
+</dt>
+<dd class="inherited">
+  The hash code for this object.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="runtimeType" class="property inherited">
+  <span class="name"><a href="../search/SearchInterface/runtimeType.html">runtimeType</a></span>
+  <span class="signature">&#8594; Type</span>
+  
+
+</dt>
+<dd class="inherited">
+  A representation of the runtime type of the object.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor"
+      id="instance-methods">
+    <h2>Methods</h2>
+    <dl class="callables">
+        <dt id="attach" class="callable">
+  <span class="name"><a href="../search/OfflineSearchEngine/attach.html">attach</a></span><span class="signature">(<wbr><span class="parameter" id="attach-param-dataSource"><span class="type-annotation"><a href="../search/MyPlaces-class.html">MyPlaces</a></span> <span class="parameter-name">dataSource</span>, </span><span class="parameter" id="attach-param-callback"><span class="type-annotation"><a href="../core.threading/OnTaskCompleted.html">OnTaskCompleted</a></span> <span class="parameter-name">callback</span></span>)
+    <span class="returntype parameter">&#8594; <a href="../core.threading/TaskHandle-class.html">TaskHandle</a></span>
+  </span>
+  
+
+</dt>
+<dd>
+  Attach data source into SearchEngine instance.
+  
+
+</dd>
+
+        <dt id="noSuchMethod" class="callable inherited">
+  <span class="name"><a href="../search/SearchInterface/noSuchMethod.html">noSuchMethod</a></span><span class="signature">(<wbr><span class="parameter" id="noSuchMethod-param-invocation"><span class="type-annotation">Invocation</span> <span class="parameter-name">invocation</span></span>)
+    <span class="returntype parameter">&#8594; dynamic</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  Invoked when a nonexistent method or property is accessed.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="searchByAddress" class="callable inherited">
+  <span class="name"><a href="../search/SearchInterface/searchByAddress.html">searchByAddress</a></span><span class="signature">(<wbr><span class="parameter" id="searchByAddress-param-query"><span class="type-annotation"><a href="../search/AddressQuery-class.html">AddressQuery</a></span> <span class="parameter-name">query</span>, </span><span class="parameter" id="searchByAddress-param-options"><span class="type-annotation"><a href="../search/SearchOptions-class.html">SearchOptions</a></span> <span class="parameter-name">options</span>, </span><span class="parameter" id="searchByAddress-param-callback"><span class="type-annotation"><a href="../search/SearchCallback.html">SearchCallback</a></span> <span class="parameter-name">callback</span></span>)
+    <span class="returntype parameter">&#8594; <a href="../core.threading/TaskHandle-class.html">TaskHandle</a></span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  Performs an asynchronous address query search for <a href="../search/Place-class.html">Place</a> instances.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="searchByAddressElements" class="callable">
+  <span class="name"><a href="../search/OfflineSearchEngine/searchByAddressElements.html">searchByAddressElements</a></span><span class="signature">(<wbr><span class="parameter" id="searchByAddressElements-param-query"><span class="type-annotation"><a href="../search/StructuredQuery-class.html">StructuredQuery</a></span> <span class="parameter-name">query</span>, </span><span class="parameter" id="searchByAddressElements-param-options"><span class="type-annotation"><a href="../search/SearchOptions-class.html">SearchOptions</a></span> <span class="parameter-name">options</span>, </span><span class="parameter" id="searchByAddressElements-param-callback"><span class="type-annotation"><a href="../search/SearchCallback.html">SearchCallback</a></span> <span class="parameter-name">callback</span></span>)
+    <span class="returntype parameter">&#8594; <a href="../core.threading/TaskHandle-class.html">TaskHandle</a></span>
+  </span>
+  
+
+</dt>
+<dd>
+  Performs an asynchronous request to search for places.
+  
+
+</dd>
+
+        <dt id="searchByCategory" class="callable inherited">
+  <span class="name"><a href="../search/SearchInterface/searchByCategory.html">searchByCategory</a></span><span class="signature">(<wbr><span class="parameter" id="searchByCategory-param-query"><span class="type-annotation"><a href="../search/CategoryQuery-class.html">CategoryQuery</a></span> <span class="parameter-name">query</span>, </span><span class="parameter" id="searchByCategory-param-options"><span class="type-annotation"><a href="../search/SearchOptions-class.html">SearchOptions</a></span> <span class="parameter-name">options</span>, </span><span class="parameter" id="searchByCategory-param-callback"><span class="type-annotation"><a href="../search/SearchCallback.html">SearchCallback</a></span> <span class="parameter-name">callback</span></span>)
+    <span class="returntype parameter">&#8594; <a href="../core.threading/TaskHandle-class.html">TaskHandle</a></span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  Performs an asynchronous category search for <a href="../search/Place-class.html">Place</a> instances.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="searchByCoordinates" class="callable inherited">
+  <span class="name"><a href="../search/SearchInterface/searchByCoordinates.html">searchByCoordinates</a></span><span class="signature">(<wbr><span class="parameter" id="searchByCoordinates-param-coordinates"><span class="type-annotation"><a href="../core/GeoCoordinates-class.html">GeoCoordinates</a></span> <span class="parameter-name">coordinates</span>, </span><span class="parameter" id="searchByCoordinates-param-options"><span class="type-annotation"><a href="../search/SearchOptions-class.html">SearchOptions</a></span> <span class="parameter-name">options</span>, </span><span class="parameter" id="searchByCoordinates-param-callback"><span class="type-annotation"><a href="../search/SearchCallback.html">SearchCallback</a></span> <span class="parameter-name">callback</span></span>)
+    <span class="returntype parameter">&#8594; <a href="../core.threading/TaskHandle-class.html">TaskHandle</a></span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  Performs an asynchronous search for <a href="../search/Place-class.html">Place</a> instances based on the given
+geographic coordinates.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="searchByPickedPlace" class="callable inherited">
+  <span class="name"><a href="../search/SearchInterface/searchByPickedPlace.html">searchByPickedPlace</a></span><span class="signature">(<wbr><span class="parameter" id="searchByPickedPlace-param-pickedPlace"><span class="type-annotation"><a href="../core/PickedPlace-class.html">PickedPlace</a></span> <span class="parameter-name">pickedPlace</span>, </span><span class="parameter" id="searchByPickedPlace-param-languageCode"><span class="type-annotation"><a href="../core/LanguageCode.html">LanguageCode</a>?</span> <span class="parameter-name">languageCode</span>, </span><span class="parameter" id="searchByPickedPlace-param-callback"><span class="type-annotation"><a href="../search/PlaceIdSearchCallback.html">PlaceIdSearchCallback</a></span> <span class="parameter-name">callback</span></span>)
+    <span class="returntype parameter">&#8594; <a href="../core.threading/TaskHandle-class.html">TaskHandle</a></span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  Performs an asynchronous search for a <a href="../search/Place-class.html">Place</a> based on the content found in <a href="../core/PickedPlace-class.html">PickedPlace</a>.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="searchByPlaceId" class="callable inherited">
+  <span class="name"><a href="../search/SearchInterface/searchByPlaceId.html">searchByPlaceId</a></span><span class="signature">(<wbr><span class="parameter" id="searchByPlaceId-param-query"><span class="type-annotation"><a href="../search/PlaceIdQuery-class.html">PlaceIdQuery</a></span> <span class="parameter-name">query</span>, </span><span class="parameter" id="searchByPlaceId-param-languageCode"><span class="type-annotation"><a href="../core/LanguageCode.html">LanguageCode</a>?</span> <span class="parameter-name">languageCode</span>, </span><span class="parameter" id="searchByPlaceId-param-callback"><span class="type-annotation"><a href="../search/PlaceIdSearchCallback.html">PlaceIdSearchCallback</a></span> <span class="parameter-name">callback</span></span>)
+    <span class="returntype parameter">&#8594; <a href="../core.threading/TaskHandle-class.html">TaskHandle</a></span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  Performs an asynchronous search for a <a href="../search/Place-class.html">Place</a> based on its ID and
+<a href="../core/LanguageCode.html">LanguageCode</a>.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="searchByText" class="callable inherited">
+  <span class="name"><a href="../search/SearchInterface/searchByText.html">searchByText</a></span><span class="signature">(<wbr><span class="parameter" id="searchByText-param-query"><span class="type-annotation"><a href="../search/TextQuery-class.html">TextQuery</a></span> <span class="parameter-name">query</span>, </span><span class="parameter" id="searchByText-param-options"><span class="type-annotation"><a href="../search/SearchOptions-class.html">SearchOptions</a></span> <span class="parameter-name">options</span>, </span><span class="parameter" id="searchByText-param-callback"><span class="type-annotation"><a href="../search/SearchCallback.html">SearchCallback</a></span> <span class="parameter-name">callback</span></span>)
+    <span class="returntype parameter">&#8594; <a href="../core.threading/TaskHandle-class.html">TaskHandle</a></span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  Performs an asynchronous text query search for <a href="../search/Place-class.html">Place</a> instances within a given <a href="../search/TextQueryArea-class.html">TextQueryArea</a>.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="suggestByAddressElements" class="callable">
+  <span class="name"><a href="../search/OfflineSearchEngine/suggestByAddressElements.html">suggestByAddressElements</a></span><span class="signature">(<wbr><span class="parameter" id="suggestByAddressElements-param-query"><span class="type-annotation"><a href="../search/StructuredQuery-class.html">StructuredQuery</a></span> <span class="parameter-name">query</span>, </span><span class="parameter" id="suggestByAddressElements-param-options"><span class="type-annotation"><a href="../search/SearchOptions-class.html">SearchOptions</a></span> <span class="parameter-name">options</span>, </span><span class="parameter" id="suggestByAddressElements-param-callback"><span class="type-annotation"><a href="../search/SuggestCallback.html">SuggestCallback</a></span> <span class="parameter-name">callback</span></span>)
+    <span class="returntype parameter">&#8594; <a href="../core.threading/TaskHandle-class.html">TaskHandle</a></span>
+  </span>
+  
+
+</dt>
+<dd>
+  Performs an asynchronous request to suggest places for a <a href="../search/StructuredQuery-class.html">StructuredQuery</a> built with address elements and
+returns candidate suggestions sorted by relevance.
+  
+
+</dd>
+
+        <dt id="suggestByText" class="callable inherited">
+  <span class="name"><a href="../search/SearchInterface/suggestByText.html">suggestByText</a></span><span class="signature">(<wbr><span class="parameter" id="suggestByText-param-query"><span class="type-annotation"><a href="../search/TextQuery-class.html">TextQuery</a></span> <span class="parameter-name">query</span>, </span><span class="parameter" id="suggestByText-param-options"><span class="type-annotation"><a href="../search/SearchOptions-class.html">SearchOptions</a></span> <span class="parameter-name">options</span>, </span><span class="parameter" id="suggestByText-param-callback"><span class="type-annotation"><a href="../search/SuggestCallback.html">SuggestCallback</a></span> <span class="parameter-name">callback</span></span>)
+    <span class="returntype parameter">&#8594; <a href="../core.threading/TaskHandle-class.html">TaskHandle</a></span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  Performs an asynchronous request to suggest places for text queries and
+returns suggestions sorted by relevance.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="toString" class="callable inherited">
+  <span class="name"><a href="../search/SearchInterface/toString.html">toString</a></span><span class="signature">(<wbr>)
+    <span class="returntype parameter">&#8594; String</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  A string representation of this object.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor inherited"
+      id="operators">
+    <h2>Operators</h2>
+    <dl class="callables">
+        <dt id="operator ==" class="callable inherited">
+  <span class="name"><a href="../search/SearchInterface/operator_equals.html">operator ==</a></span><span class="signature">(<wbr><span class="parameter" id="==-param-other"><span class="type-annotation">Object</span> <span class="parameter-name">other</span></span>)
+    <span class="returntype parameter">&#8594; bool</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  The equality operator.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+    
+  <section class="summary offset-anchor" id="static-methods">
+    <h2>Static Methods</h2>
+    <dl class="callables">
+        <dt id="setIndexOptions" class="callable">
+  <span class="name"><a href="../search/OfflineSearchEngine/setIndexOptions.html">setIndexOptions</a></span><span class="signature">(<wbr><span class="parameter" id="setIndexOptions-param-sdkEngine"><span class="type-annotation"><a href="../core.engine/SDKNativeEngine-class.html">SDKNativeEngine</a></span> <span class="parameter-name">sdkEngine</span>, </span><span class="parameter" id="setIndexOptions-param-options"><span class="type-annotation"><a href="../search/OfflineSearchIndexOptions-class.html">OfflineSearchIndexOptions</a></span> <span class="parameter-name">options</span>, </span><span class="parameter" id="setIndexOptions-param-listener"><span class="type-annotation"><a href="../search/OfflineSearchIndexListener-class.html">OfflineSearchIndexListener</a></span> <span class="parameter-name">listener</span></span>)
+    <span class="returntype parameter">&#8594; <a href="../search/OfflineSearchIndexError.html">OfflineSearchIndexError</a>?</span>
+  </span>
+  
+
+</dt>
+<dd>
+  Enables or disables indexing.
+  
+
+</dd>
+
+    </dl>
+  </section>
+    
+
+
+  </div> <!-- /.main-content -->
+
+  <div id="dartdoc-sidebar-left" class="sidebar sidebar-offcanvas-left">
+    <!-- The search input and breadcrumbs below are only responsively visible at low resolutions. -->
+<header id="header-search-sidebar" class="hidden-l">
+  <form class="search-sidebar" role="search">
+    <input type="text" id="search-sidebar" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+</header>
+
+<ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
+    <li><a href="../index.html">here_sdk</a></li>
+    <li><a href="../search/search-library.html">search</a></li>
+    <li class="self-crumb">OfflineSearchEngine class</li>
+</ol>
+
+
+    <h5>search library</h5>
+    <div id="dartdoc-sidebar-left-content"></div>
+  </div>
+
+  <div id="dartdoc-sidebar-right" class="sidebar sidebar-offcanvas-right">
+  </div><!--/.sidebar-offcanvas-->
+
+</main>
+
+<footer>
+  <span class="no-break">
+    here_sdk
+      4.28.2
+  </span>
+
+  
+</footer>
+
+
+
+<script src="../static-assets/highlight.pack.js?v1"></script>
+<script src="../static-assets/docs.dart.js"></script>
+
+
+
+</body>
+
+</html>
+

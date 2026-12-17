@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
+  <meta name="description" content="API docs for the PolylineSimplifierOptions.withMaxPointsAndTolerance constructor from Class PolylineSimplifierOptions from the core library, for the Dart programming language.">
+  <title>PolylineSimplifierOptions.withMaxPointsAndTolerance constructor - PolylineSimplifierOptions - core library - Dart API</title>
+
+
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  
+  <link rel="stylesheet" href="../../static-assets/github.css?v1">
+  <link rel="stylesheet" href="../../static-assets/styles.css?v1">
+  <link rel="icon" href="../../static-assets/favicon.png?v1">
+
+  
+</head>
+
+
+<body data-base-href="../../" data-using-base-href="false" class="light-theme">
+
+<div id="overlay-under-drawer"></div>
+
+<header id="title">
+  <span id="sidenav-left-toggle" class="material-symbols-outlined" role="button" tabindex="0">menu</span>
+  <ol class="breadcrumbs gt-separated dark hidden-xs">
+    <li><a href="../../index.html">here_sdk</a></li>
+    <li><a href="../../core/core-library.html">core.dart</a></li>
+    <li><a href="../../core/PolylineSimplifierOptions-class.html">PolylineSimplifierOptions</a></li>
+    <li class="self-crumb">PolylineSimplifierOptions.withMaxPointsAndTolerance constructor</li>
+  </ol>
+  <div class="self-name">PolylineSimplifierOptions.withMaxPointsAndTolerance</div>
+  <form class="search navbar-right" role="search">
+    <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+  <div class="toggle" id="theme-button" title="Toggle brightness">
+    <label for="theme">
+      <input type="checkbox" id="theme" value="light-theme">
+      <span id="dark-theme-button" class="material-symbols-outlined">
+        dark_mode
+      </span>
+      <span id="light-theme-button" class="material-symbols-outlined">
+        light_mode
+      </span>
+    </label>
+  </div>
+</header>
+<main>
+
+  <div
+      id="dartdoc-main-content"
+      class="main-content"
+      data-above-sidebar="core&#47;PolylineSimplifierOptions-class-sidebar.html"
+      data-below-sidebar="">
+      <div>
+<h1><span class="kind-constructor">PolylineSimplifierOptions.withMaxPointsAndTolerance</span> constructor 
+</h1></div>
+
+    <section class="multi-line-signature">
+      
+      <span class="name ">PolylineSimplifierOptions.withMaxPointsAndTolerance</span>(<wbr><ol class="parameter-list single-line"> <li><span class="parameter" id="withMaxPointsAndTolerance-param-maxPoints"><span class="type-annotation">int</span> <span class="parameter-name">maxPoints</span>, </span></li>
+<li><span class="parameter" id="withMaxPointsAndTolerance-param-simplificationToleranceInMeters"><span class="type-annotation">int</span> <span class="parameter-name">simplificationToleranceInMeters</span></span></li>
+</ol>)
+    </section>
+
+    
+<section class="desc markdown">
+  <p>Creates options with explicitly specified <a href="../../core/PolylineSimplifierOptions/maxPoints.html">PolylineSimplifierOptions.maxPoints</a> and <a href="../../core/PolylineSimplifierOptions/simplificationToleranceInMeters.html">PolylineSimplifierOptions.simplificationToleranceInMeters</a>.</p>
+<ul>
+<li><code>maxPoints</code> Sets the upper limit on the resulting collection for
+the <a href="../../core/PolylineSimplifier/simplify.html">PolylineSimplifier.simplify</a>. Lower
+value results in the lower accuracy of the resulting
+polyline. If <code>maxPoints</code> is less than <code>2</code>
+then resulting polyline will not have an upper limit
+on the size and only <a href="../../core/PolylineSimplifierOptions/simplificationToleranceInMeters.html">PolylineSimplifierOptions.simplificationToleranceInMeters</a>
+will be considered. When <code>maxPoints</code> is greater than
+size of the passed polyline then simplification algorithm
+will take into account only <a href="../../core/PolylineSimplifierOptions/simplificationToleranceInMeters.html">PolylineSimplifierOptions.simplificationToleranceInMeters</a>.</li>
+<li><code>simplificationToleranceInMeters</code> Sets the accuracy limit for the <a href="../../core/PolylineSimplifier/simplify.html">PolylineSimplifier.simplify</a>:</li>
+<li>higher tolerance results in more simplification (fewer points);</li>
+<li>lower tolerance keeps the line closer to its original shape.</li>
+</ul>
+<p>If removing a point produces polyline, which deviates from the
+original one more than <code>simplificationToleranceInMeters</code>, then
+this point is left in the collection.</p>
+<p>If specified tolerance will not allow to create a polyline
+conforming to <a href="../../core/PolylineSimplifierOptions/maxPoints.html">PolylineSimplifierOptions.maxPoints</a>, then <code>simplificationToleranceInMeters</code>
+is ignored.</p>
+<p>Default value is equal to <a href="../../core/PolylineSimplifierOptions/simplificationInMeters14ZoomLevel.html">PolylineSimplifierOptions.simplificationInMeters14ZoomLevel</a>.</p>
+</section>
+
+
+    
+<section class="summary source-code" id="source">
+  <h2><span>Implementation</span></h2>
+  <pre class="language-dart"><code class="language-dart">PolylineSimplifierOptions.withMaxPointsAndTolerance(this.maxPoints, this.simplificationToleranceInMeters);</code></pre>
+</section>
+
+
+  </div> <!-- /.main-content -->
+
+  <div id="dartdoc-sidebar-left" class="sidebar sidebar-offcanvas-left">
+    <!-- The search input and breadcrumbs below are only responsively visible at low resolutions. -->
+<header id="header-search-sidebar" class="hidden-l">
+  <form class="search-sidebar" role="search">
+    <input type="text" id="search-sidebar" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+</header>
+
+<ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
+    <li><a href="../../index.html">here_sdk</a></li>
+    <li><a href="../../core/core-library.html">core</a></li>
+    <li><a href="../../core/PolylineSimplifierOptions-class.html">PolylineSimplifierOptions</a></li>
+    <li class="self-crumb">PolylineSimplifierOptions.withMaxPointsAndTolerance constructor</li>
+</ol>
+
+
+    <h5>PolylineSimplifierOptions class</h5>
+    <div id="dartdoc-sidebar-left-content"></div>
+  </div><!--/.sidebar-offcanvas-left-->
+
+  <div id="dartdoc-sidebar-right" class="sidebar sidebar-offcanvas-right">
+  </div><!--/.sidebar-offcanvas-->
+
+</main>
+
+<footer>
+  <span class="no-break">
+    here_sdk
+      4.28.2
+  </span>
+
+  
+</footer>
+
+
+
+<script src="../../static-assets/highlight.pack.js?v1"></script>
+<script src="../../static-assets/docs.dart.js"></script>
+
+
+
+</body>
+
+</html>
+

@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
+  <meta name="description" content="API docs for the MapPolyline class from the mapview library, for the Dart programming language.">
+  <title>MapPolyline class - mapview library - Dart API</title>
+
+
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  
+  <link rel="stylesheet" href="../static-assets/github.css?v1">
+  <link rel="stylesheet" href="../static-assets/styles.css?v1">
+  <link rel="icon" href="../static-assets/favicon.png?v1">
+
+  
+</head>
+
+
+<body data-base-href="../" data-using-base-href="false" class="light-theme">
+
+<div id="overlay-under-drawer"></div>
+
+<header id="title">
+  <span id="sidenav-left-toggle" class="material-symbols-outlined" role="button" tabindex="0">menu</span>
+  <ol class="breadcrumbs gt-separated dark hidden-xs">
+    <li><a href="../index.html">here_sdk</a></li>
+    <li><a href="../mapview/mapview-library.html">mapview.dart</a></li>
+    <li class="self-crumb">MapPolyline class</li>
+  </ol>
+  <div class="self-name">MapPolyline</div>
+  <form class="search navbar-right" role="search">
+    <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+  <div class="toggle" id="theme-button" title="Toggle brightness">
+    <label for="theme">
+      <input type="checkbox" id="theme" value="light-theme">
+      <span id="dark-theme-button" class="material-symbols-outlined">
+        dark_mode
+      </span>
+      <span id="light-theme-button" class="material-symbols-outlined">
+        light_mode
+      </span>
+    </label>
+  </div>
+</header>
+<main>
+
+<div
+    id="dartdoc-main-content"
+    class="main-content"
+    data-above-sidebar="mapview&#47;mapview-library-sidebar.html"
+    data-below-sidebar="mapview&#47;MapPolyline-class-sidebar.html">
+    <div>
+<h1><span class="kind-class">MapPolyline</span> class 
+    <a href="https://dart.dev/language/class-modifiers#abstract" class="feature feature-abstract" title="This type can not be directly constructed.">abstract</a>
+ 
+</h1></div>
+
+    
+<section class="desc markdown">
+  <p>A visual representation of a line on the map.</p>
+<p>The geometry to be visualized is represented by an instance of <a href="../core/GeoPolyline-class.html">GeoPolyline</a>.</p>
+<p>Altitude component of <code>GeoPolyline</code>'s vertices is ignored.</p>
+</section>
+
+
+
+    
+  <section class="summary offset-anchor" id="constructors">
+    <h2>Constructors</h2>
+
+    <dl class="constructor-summary-list">
+        <dt id="MapPolyline.withRepresentation" class="callable">
+          <span class="name"><a href="../mapview/MapPolyline/MapPolyline.withRepresentation.html">MapPolyline.withRepresentation</a></span><span class="signature">(<span class="parameter" id="withRepresentation-param-geometry"><span class="type-annotation"><a href="../core/GeoPolyline-class.html">GeoPolyline</a></span> <span class="parameter-name">geometry</span>, </span><span class="parameter" id="withRepresentation-param-representation"><span class="type-annotation"><a href="../mapview/MapPolylineRepresentation-class.html">MapPolylineRepresentation</a></span> <span class="parameter-name">representation</span></span>)</span>
+        </dt>
+        <dd>
+          Creates a new <code>MapPolyline</code> instance with a specified visual representation.
+            <div class="constructor-modifier features">factory</div>
+        </dd>
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor"
+      id="instance-properties">
+    <h2>Properties</h2>
+    <dl class="properties">
+        <dt id="drawOrder" class="property">
+  <span class="name"><a href="../mapview/MapPolyline/drawOrder.html">drawOrder</a></span>
+  <span class="signature">&#8596; int</span>
+  
+
+</dt>
+<dd>
+  The draw order of the polyline.
+Gets the draw order of the polyline.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="drawOrderType" class="property">
+  <span class="name"><a href="../mapview/MapPolyline/drawOrderType.html">drawOrderType</a></span>
+  <span class="signature">&#8596; <a href="../mapview/DrawOrderType.html">DrawOrderType</a></span>
+  
+
+</dt>
+<dd>
+  The draw order type of the polyline.
+Gets the draw order type of the polyline.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="geometry" class="property">
+  <span class="name"><a href="../mapview/MapPolyline/geometry.html">geometry</a></span>
+  <span class="signature">&#8596; <a href="../core/GeoPolyline-class.html">GeoPolyline</a></span>
+  
+
+</dt>
+<dd>
+  The list of vertices that represent the geometry of the polyline.
+Gets the geometry of the polyline.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="hashCode" class="property inherited">
+  <span class="name"><a href="../mapview/MapPolyline/hashCode.html">hashCode</a></span>
+  <span class="signature">&#8594; int</span>
+  
+
+</dt>
+<dd class="inherited">
+  The hash code for this object.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="mapContentCategoriesToBlock" class="property">
+  <span class="name"><a href="../mapview/MapPolyline/mapContentCategoriesToBlock.html">mapContentCategoriesToBlock</a></span>
+  <span class="signature">&#8596; List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../mapview/MapContentCategory.html">MapContentCategory</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  List of map content categories this polyline should block.
+Gets list of map content categories this polyline should block.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="metadata" class="property">
+  <span class="name"><a href="../mapview/MapPolyline/metadata.html">metadata</a></span>
+  <span class="signature">&#8596; <a href="../core/Metadata-class.html">Metadata</a>?</span>
+  
+
+</dt>
+<dd>
+  The <code>Metadata</code> instance attached to this polyline.
+Gets the <code>Metadata</code> instance attached to this polyline.
+This will be <code>null</code> if nothing has been attached before.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="progress" class="property">
+  <span class="name"><a href="../mapview/MapPolyline/progress.html">progress</a></span>
+  <span class="signature">&#8596; double</span>
+  
+
+</dt>
+<dd>
+  The progress from the polyline's starting point, as a ratio of its total length clamped to
+the range [0, 1].
+Gets the progress of the polyline, 0 by default.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="progressColor" class="property">
+  <span class="name"><a href="../mapview/MapPolyline/progressColor.html">progressColor</a></span>
+  <span class="signature">&#8596; <a href="https://api.flutter.dev/flutter/dart-ui/Color-class.html">Color</a></span>
+  
+
+</dt>
+<dd>
+  The color used for the progress part of the polyline.
+Gets the progress color of the polyline, opaque white by default.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="progressGradientLength" class="property">
+  <span class="name"><a href="../mapview/MapPolyline/progressGradientLength.html">progressGradientLength</a></span>
+  <span class="signature">&#8596; <a href="../mapview/MapMeasureDependentRenderSize-class.html">MapMeasureDependentRenderSize</a></span>
+  
+
+</dt>
+<dd>
+  The maximum gradient length between <code>MapPolyline.lineColor' and 'MapPolyline.progressColor</code> in zoom level dependent pixels.
+Gets the maximum gradient length between <code>MapPolyline.lineColor' and 'MapPolyline.progressColor</code> in zoom level dependent pixels.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="progressOutlineColor" class="property">
+  <span class="name"><a href="../mapview/MapPolyline/progressOutlineColor.html">progressOutlineColor</a></span>
+  <span class="signature">&#8596; <a href="https://api.flutter.dev/flutter/dart-ui/Color-class.html">Color</a></span>
+  
+
+</dt>
+<dd>
+  The color used for outline of the progress part of the polyline.
+Gets the progress outline color of the polyline, opaque white by default.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="runtimeType" class="property inherited">
+  <span class="name"><a href="../mapview/MapPolyline/runtimeType.html">runtimeType</a></span>
+  <span class="signature">&#8594; Type</span>
+  
+
+</dt>
+<dd class="inherited">
+  A representation of the runtime type of the object.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="visibilityRanges" class="property">
+  <span class="name"><a href="../mapview/MapPolyline/visibilityRanges.html">visibilityRanges</a></span>
+  <span class="signature">&#8596; List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../mapview/MapMeasureRange-class.html">MapMeasureRange</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  The list of visibility ranges. The map polyline is visible only inside these map measure ranges.
+Gets the list of visibility ranges. The map polyline is visible only inside these map measure
+ranges. When empty (the default), the map polyline is visible without map measure restrictions.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor"
+      id="instance-methods">
+    <h2>Methods</h2>
+    <dl class="callables">
+        <dt id="cancelAnimation" class="callable">
+  <span class="name"><a href="../mapview/MapPolyline/cancelAnimation.html">cancelAnimation</a></span><span class="signature">(<wbr><span class="parameter" id="cancelAnimation-param-animation"><span class="type-annotation"><a href="../animation/MapPolylineAnimation-class.html">MapPolylineAnimation</a></span> <span class="parameter-name">animation</span></span>)
+    <span class="returntype parameter">&#8594; void</span>
+  </span>
+  
+
+</dt>
+<dd>
+  Cancels single ongoing animation of this map polyline.
+  
+
+</dd>
+
+        <dt id="noSuchMethod" class="callable inherited">
+  <span class="name"><a href="../mapview/MapPolyline/noSuchMethod.html">noSuchMethod</a></span><span class="signature">(<wbr><span class="parameter" id="noSuchMethod-param-invocation"><span class="type-annotation">Invocation</span> <span class="parameter-name">invocation</span></span>)
+    <span class="returntype parameter">&#8594; dynamic</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  Invoked when a nonexistent method or property is accessed.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="setRepresentation" class="callable">
+  <span class="name"><a href="../mapview/MapPolyline/setRepresentation.html">setRepresentation</a></span><span class="signature">(<wbr><span class="parameter" id="setRepresentation-param-representation"><span class="type-annotation"><a href="../mapview/MapPolylineRepresentation-class.html">MapPolylineRepresentation</a></span> <span class="parameter-name">representation</span></span>)
+    <span class="returntype parameter">&#8594; void</span>
+  </span>
+  
+
+</dt>
+<dd>
+  Changes the appearance of the <code>MapPolyline</code> instance.
+  
+
+</dd>
+
+        <dt id="startAnimation" class="callable">
+  <span class="name"><a href="../mapview/MapPolyline/startAnimation.html">startAnimation</a></span><span class="signature">(<wbr><span class="parameter" id="startAnimation-param-animation"><span class="type-annotation"><a href="../animation/MapPolylineAnimation-class.html">MapPolylineAnimation</a></span> <span class="parameter-name">animation</span>, </span><span class="parameter" id="startAnimation-param-listener"><span class="type-annotation"><a href="../animation/AnimationListener-class.html">AnimationListener</a></span> <span class="parameter-name">listener</span></span>)
+    <span class="returntype parameter">&#8594; void</span>
+  </span>
+  
+
+</dt>
+<dd>
+  Starts an animation of this map polyline.
+  
+
+</dd>
+
+        <dt id="toString" class="callable inherited">
+  <span class="name"><a href="../mapview/MapPolyline/toString.html">toString</a></span><span class="signature">(<wbr>)
+    <span class="returntype parameter">&#8594; String</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  A string representation of this object.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor inherited"
+      id="operators">
+    <h2>Operators</h2>
+    <dl class="callables">
+        <dt id="operator ==" class="callable inherited">
+  <span class="name"><a href="../mapview/MapPolyline/operator_equals.html">operator ==</a></span><span class="signature">(<wbr><span class="parameter" id="==-param-other"><span class="type-annotation">Object</span> <span class="parameter-name">other</span></span>)
+    <span class="returntype parameter">&#8594; bool</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  The equality operator.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+    
+    
+
+
+  </div> <!-- /.main-content -->
+
+  <div id="dartdoc-sidebar-left" class="sidebar sidebar-offcanvas-left">
+    <!-- The search input and breadcrumbs below are only responsively visible at low resolutions. -->
+<header id="header-search-sidebar" class="hidden-l">
+  <form class="search-sidebar" role="search">
+    <input type="text" id="search-sidebar" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+</header>
+
+<ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
+    <li><a href="../index.html">here_sdk</a></li>
+    <li><a href="../mapview/mapview-library.html">mapview</a></li>
+    <li class="self-crumb">MapPolyline class</li>
+</ol>
+
+
+    <h5>mapview library</h5>
+    <div id="dartdoc-sidebar-left-content"></div>
+  </div>
+
+  <div id="dartdoc-sidebar-right" class="sidebar sidebar-offcanvas-right">
+  </div><!--/.sidebar-offcanvas-->
+
+</main>
+
+<footer>
+  <span class="no-break">
+    here_sdk
+      4.28.2
+  </span>
+
+  
+</footer>
+
+
+
+<script src="../static-assets/highlight.pack.js?v1"></script>
+<script src="../static-assets/docs.dart.js"></script>
+
+
+
+</body>
+
+</html>
+

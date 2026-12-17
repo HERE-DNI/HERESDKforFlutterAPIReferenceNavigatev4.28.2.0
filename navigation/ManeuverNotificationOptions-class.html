@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, height=device-height, initial-scale=1, user-scalable=no">
+  <meta name="description" content="API docs for the ManeuverNotificationOptions class from the navigation library, for the Dart programming language.">
+  <title>ManeuverNotificationOptions class - navigation library - Dart API</title>
+
+
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet">
+  
+  <link rel="stylesheet" href="../static-assets/github.css?v1">
+  <link rel="stylesheet" href="../static-assets/styles.css?v1">
+  <link rel="icon" href="../static-assets/favicon.png?v1">
+
+  
+</head>
+
+
+<body data-base-href="../" data-using-base-href="false" class="light-theme">
+
+<div id="overlay-under-drawer"></div>
+
+<header id="title">
+  <span id="sidenav-left-toggle" class="material-symbols-outlined" role="button" tabindex="0">menu</span>
+  <ol class="breadcrumbs gt-separated dark hidden-xs">
+    <li><a href="../index.html">here_sdk</a></li>
+    <li><a href="../navigation/navigation-library.html">navigation.dart</a></li>
+    <li class="self-crumb">ManeuverNotificationOptions class</li>
+  </ol>
+  <div class="self-name">ManeuverNotificationOptions</div>
+  <form class="search navbar-right" role="search">
+    <input type="text" id="search-box" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+  <div class="toggle" id="theme-button" title="Toggle brightness">
+    <label for="theme">
+      <input type="checkbox" id="theme" value="light-theme">
+      <span id="dark-theme-button" class="material-symbols-outlined">
+        dark_mode
+      </span>
+      <span id="light-theme-button" class="material-symbols-outlined">
+        light_mode
+      </span>
+    </label>
+  </div>
+</header>
+<main>
+
+<div
+    id="dartdoc-main-content"
+    class="main-content"
+    data-above-sidebar="navigation&#47;navigation-library-sidebar.html"
+    data-below-sidebar="navigation&#47;ManeuverNotificationOptions-class-sidebar.html">
+    <div>
+<h1><span class="kind-class">ManeuverNotificationOptions</span> class 
+ 
+</h1></div>
+
+    
+<section class="desc markdown">
+  <p>A class containing all options to be used when generating maneuver notifications.</p>
+</section>
+
+
+
+    
+  <section class="summary offset-anchor" id="constructors">
+    <h2>Constructors</h2>
+
+    <dl class="constructor-summary-list">
+        <dt id="ManeuverNotificationOptions.withDefaults" class="callable">
+          <span class="name"><a href="../navigation/ManeuverNotificationOptions/ManeuverNotificationOptions.withDefaults.html">ManeuverNotificationOptions.withDefaults</a></span><span class="signature">()</span>
+        </dt>
+        <dd>
+          Creates a new instance of this class with default configurations.
+        </dd>
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor"
+      id="instance-properties">
+    <h2>Properties</h2>
+    <dl class="properties">
+        <dt id="arrivalNotificationOption" class="property">
+  <span class="name"><a href="../navigation/ManeuverNotificationOptions/arrivalNotificationOption.html">arrivalNotificationOption</a></span>
+  <span class="signature">&#8596; <a href="../navigation/ArrivalNotificationOption.html">ArrivalNotificationOption</a></span>
+  
+
+</dt>
+<dd>
+  A flag that indicates whether notification for destination and/or stopover reached maneuvers should be generated.
+Defaults to <code>ArrivalNotificationOption.BOTH</code>.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="directionInformationUsageForActionNotificationOption" class="property">
+  <span class="name"><a href="../navigation/ManeuverNotificationOptions/directionInformationUsageForActionNotificationOption.html">directionInformationUsageForActionNotificationOption</a></span>
+  <span class="signature">&#8596; <a href="../navigation/DirectionInformationUsageOption.html">DirectionInformationUsageOption</a></span>
+  
+
+</dt>
+<dd>
+  An option whether direction information should be used when generating notification with
+<a href="../navigation/ManeuverNotificationType.html">ManeuverNotificationType.action</a>. Defaults to <a href="../navigation/DirectionInformationUsageOption.html">DirectionInformationUsageOption.none</a>.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="enableDoubleNotification" class="property">
+  <span class="name"><a href="../navigation/ManeuverNotificationOptions/enableDoubleNotification.html">enableDoubleNotification</a></span>
+  <span class="signature">&#8596; bool</span>
+  
+
+</dt>
+<dd>
+  A flag that indicates whether combined maneuver notifications should be generated.
+Such double notifications can be useful when maneuvers are very close.
+<strong>Example:</strong> A combined message: 'After 300 meters turn left and then turn right.'.
+This way a user can better anticipate the next-next maneuver.
+Note that setting to <code>true</code> will make the notification longer as two maneuvers will be merged into one.
+When the next-next maneuver action takes place, the notification will be given as usual.
+<strong>Example:</strong> 'Now turn left and then then turn right.' will be followed by 'Now turn right.'.
+Defaults to <code>true</code>.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="enableHighwayExit" class="property">
+  <span class="name"><a href="../navigation/ManeuverNotificationOptions/enableHighwayExit.html">enableHighwayExit</a></span>
+  <span class="signature">&#8596; bool</span>
+  
+
+</dt>
+<dd>
+  A flag that indicates whether highway exit information should be used when generating notification.
+Defaults to <code>true</code>.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="enableLaneRecommendation" class="property">
+  <span class="name"><a href="../navigation/ManeuverNotificationOptions/enableLaneRecommendation.html">enableLaneRecommendation</a></span>
+  <span class="signature">&#8596; bool</span>
+  
+
+</dt>
+<dd>
+  A flag that indicates whether lane recommendation should be used when generating notifications.
+In case the flag is enabled, <em>only</em> the notification for the <a href="../navigation/ManeuverNotificationType.html">ManeuverNotificationType.distance</a>
+maneuver notification type will contain the lane recommendation. The lane recommandation will replace the
+direction information in the notification.
+<strong>Example:</strong> 'After 250 meters use the right two lanes and turn right.'.
+Defaults to <code>false</code>.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="enablePhoneme" class="property">
+  <span class="name"><a href="../navigation/ManeuverNotificationOptions/enablePhoneme.html">enablePhoneme</a></span>
+  <span class="signature">&#8596; bool</span>
+  
+
+</dt>
+<dd>
+  A flag that indicates whether phonemes in selected notification format for proper nouns (e.g. road names,
+road numbers, city names) should be used when generating notifications. Direction information comes usually
+in orthographic form and phoneme (e.g. Wall Street and "wɔːl"striːt). However, when the notification is
+synthesized by a TTS engine, the pronunciation of the orthographic form solely depends on its capability
+and phoneme set. The use of our phoneme data in the notification usually makes the pronunciation of
+direction information sound more natural.
+<strong>Note:</strong> For now, this property is functional for road name and road number information only.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="enableRoundaboutNotification" class="property">
+  <span class="name"><a href="../navigation/ManeuverNotificationOptions/enableRoundaboutNotification.html">enableRoundaboutNotification</a></span>
+  <span class="signature">&#8596; bool</span>
+  
+
+</dt>
+<dd>
+  A flag that indicates whether notification for roundabout-related maneuvers should be generated.
+Defaults to <code>true</code>.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="hashCode" class="property">
+  <span class="name"><a href="../navigation/ManeuverNotificationOptions/hashCode.html">hashCode</a></span>
+  <span class="signature">&#8594; int</span>
+  
+
+</dt>
+<dd>
+  The hash code for this object.
+  <div class="features"><span class="feature">no setter</span></div>
+
+</dd>
+
+        <dt id="includedNaturalGuidanceTypes" class="property">
+  <span class="name"><a href="../navigation/ManeuverNotificationOptions/includedNaturalGuidanceTypes.html">includedNaturalGuidanceTypes</a></span>
+  <span class="signature">&#8596; List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../navigation/NaturalGuidanceType.html">NaturalGuidanceType</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  List of <a href="../navigation/NaturalGuidanceType.html">NaturalGuidanceType</a> should be included in the notifications. Excluding
+all of them will disable natural guidance information in the notifications completely.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="includedNotificationTypes" class="property">
+  <span class="name"><a href="../navigation/ManeuverNotificationOptions/includedNotificationTypes.html">includedNotificationTypes</a></span>
+  <span class="signature">&#8596; List<span class="signature">&lt;<wbr><span class="type-parameter"><a href="../navigation/ManeuverNotificationType.html">ManeuverNotificationType</a></span>&gt;</span></span>
+  
+
+</dt>
+<dd>
+  List of <a href="../navigation/ManeuverNotificationType.html">ManeuverNotificationType</a> for which notifications should be generated. Excluding all of
+them will disable the maneuver notifications completely.
+By default, all types are included.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="language" class="property">
+  <span class="name"><a href="../navigation/ManeuverNotificationOptions/language.html">language</a></span>
+  <span class="signature">&#8596; <a href="../core/LanguageCode.html">LanguageCode</a></span>
+  
+
+</dt>
+<dd>
+  The language in which the notifications will be generated. When the specified language
+is not supported, the default language is used, which is English (American).
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="notificationFormatOption" class="property">
+  <span class="name"><a href="../navigation/ManeuverNotificationOptions/notificationFormatOption.html">notificationFormatOption</a></span>
+  <span class="signature">&#8596; <a href="../navigation/NotificationFormatOption.html">NotificationFormatOption</a></span>
+  
+
+</dt>
+<dd>
+  A formatting option for the phoneme that is included in the notification. By default, no phoneme is used
+and the <a href="../navigation/NotificationFormatOption.html">NotificationFormatOption.plain</a> orthographic form is included in the notification.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="runtimeType" class="property inherited">
+  <span class="name"><a href="../navigation/ManeuverNotificationOptions/runtimeType.html">runtimeType</a></span>
+  <span class="signature">&#8594; Type</span>
+  
+
+</dt>
+<dd class="inherited">
+  A representation of the runtime type of the object.
+  <div class="features"><span class="feature">no setter</span><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="textUsageOptions" class="property">
+  <span class="name"><a href="../navigation/ManeuverNotificationOptions/textUsageOptions.html">textUsageOptions</a></span>
+  <span class="signature">&#8596; <a href="../routing/TextUsageOptions-class.html">TextUsageOptions</a></span>
+  
+
+</dt>
+<dd>
+  An option whether street name, road number and sign post direction should be used when generating notification.
+Defaults to each attribute as <a href="../routing/LocalizedTextPreference.html">LocalizedTextPreference.useAlways</a>.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+        <dt id="unitSystem" class="property">
+  <span class="name"><a href="../navigation/ManeuverNotificationOptions/unitSystem.html">unitSystem</a></span>
+  <span class="signature">&#8596; <a href="../core/UnitSystem.html">UnitSystem</a></span>
+  
+
+</dt>
+<dd>
+  Defines the measurement system used for distances. Defaults to metric.
+  <div class="features"><span class="feature">getter/setter pair</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor inherited"
+      id="instance-methods">
+    <h2>Methods</h2>
+    <dl class="callables">
+        <dt id="noSuchMethod" class="callable inherited">
+  <span class="name"><a href="../navigation/ManeuverNotificationOptions/noSuchMethod.html">noSuchMethod</a></span><span class="signature">(<wbr><span class="parameter" id="noSuchMethod-param-invocation"><span class="type-annotation">Invocation</span> <span class="parameter-name">invocation</span></span>)
+    <span class="returntype parameter">&#8594; dynamic</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  Invoked when a nonexistent method or property is accessed.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+        <dt id="toString" class="callable inherited">
+  <span class="name"><a href="../navigation/ManeuverNotificationOptions/toString.html">toString</a></span><span class="signature">(<wbr>)
+    <span class="returntype parameter">&#8594; String</span>
+  </span>
+  
+
+</dt>
+<dd class="inherited">
+  A string representation of this object.
+  <div class="features"><span class="feature">inherited</span></div>
+
+</dd>
+
+    </dl>
+  </section>
+    
+  <section
+      class="summary offset-anchor"
+      id="operators">
+    <h2>Operators</h2>
+    <dl class="callables">
+        <dt id="operator ==" class="callable">
+  <span class="name"><a href="../navigation/ManeuverNotificationOptions/operator_equals.html">operator ==</a></span><span class="signature">(<wbr><span class="parameter" id="==-param-other"><span class="type-annotation">Object</span> <span class="parameter-name">other</span></span>)
+    <span class="returntype parameter">&#8594; bool</span>
+  </span>
+  
+
+</dt>
+<dd>
+  The equality operator.
+  
+
+</dd>
+
+    </dl>
+  </section>
+    
+    
+    
+
+
+  </div> <!-- /.main-content -->
+
+  <div id="dartdoc-sidebar-left" class="sidebar sidebar-offcanvas-left">
+    <!-- The search input and breadcrumbs below are only responsively visible at low resolutions. -->
+<header id="header-search-sidebar" class="hidden-l">
+  <form class="search-sidebar" role="search">
+    <input type="text" id="search-sidebar" autocomplete="off" disabled class="form-control typeahead" placeholder="Loading search...">
+  </form>
+</header>
+
+<ol class="breadcrumbs gt-separated dark hidden-l" id="sidebar-nav">
+    <li><a href="../index.html">here_sdk</a></li>
+    <li><a href="../navigation/navigation-library.html">navigation</a></li>
+    <li class="self-crumb">ManeuverNotificationOptions class</li>
+</ol>
+
+
+    <h5>navigation library</h5>
+    <div id="dartdoc-sidebar-left-content"></div>
+  </div>
+
+  <div id="dartdoc-sidebar-right" class="sidebar sidebar-offcanvas-right">
+  </div><!--/.sidebar-offcanvas-->
+
+</main>
+
+<footer>
+  <span class="no-break">
+    here_sdk
+      4.28.2
+  </span>
+
+  
+</footer>
+
+
+
+<script src="../static-assets/highlight.pack.js?v1"></script>
+<script src="../static-assets/docs.dart.js"></script>
+
+
+
+</body>
+
+</html>
+
